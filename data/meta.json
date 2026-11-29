@@ -1,7 +1,7 @@
 {
-  "totalPosts": 49546,
+  "totalPosts": 49558,
   "recentCount": 500,
-  "archivedCount": 49046,
+  "archivedCount": 49058,
   "archiveMonths": [
     "2026-11",
     "2026-10",
@@ -34,7 +34,7 @@
     {
       "name": "Sports",
       "slug": "sports",
-      "count": 4838
+      "count": 4846
     },
     {
       "name": "Health",
@@ -59,11 +59,11 @@
     {
       "name": "Space",
       "slug": "space",
-      "count": 710
+      "count": 714
     }
   ],
   "todayArticles": 161,
   "weekArticles": 1780,
-  "lastUpdated": "11/30/2026 1:22:50",
-  "generatedAt": "2026-11-29T19:53:34.140Z"
+  "lastUpdated": "11/30/2026 1:33:23",
+  "generatedAt": "2026-11-29T20:04:23.383Z"
 }
