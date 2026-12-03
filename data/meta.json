@@ -1,7 +1,7 @@
 {
-  "totalPosts": 50092,
+  "totalPosts": 50100,
   "recentCount": 500,
-  "archivedCount": 49592,
+  "archivedCount": 49600,
   "archiveMonths": [
     "2026-11",
     "2026-10",
@@ -29,12 +29,12 @@
     {
       "name": "Politics",
       "slug": "politics",
-      "count": 5056
+      "count": 5060
     },
     {
       "name": "Sports",
       "slug": "sports",
-      "count": 4887
+      "count": 4891
     },
     {
       "name": "Health",
@@ -64,6 +64,6 @@
   ],
   "todayArticles": 0,
   "weekArticles": 1354,
-  "lastUpdated": "12/3/2026 20:53:29",
-  "generatedAt": "2026-12-03T15:24:23.125Z"
+  "lastUpdated": "12/3/2026 21:03:09",
+  "generatedAt": "2026-12-03T15:34:14.632Z"
 }
