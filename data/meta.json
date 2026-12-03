@@ -1,7 +1,7 @@
 {
-  "totalPosts": 50062,
+  "totalPosts": 50069,
   "recentCount": 500,
-  "archivedCount": 49562,
+  "archivedCount": 49569,
   "archiveMonths": [
     "2026-11",
     "2026-10",
@@ -49,7 +49,7 @@
     {
       "name": "Business",
       "slug": "business",
-      "count": 1054
+      "count": 1061
     },
     {
       "name": "Environment",
@@ -64,6 +64,6 @@
   ],
   "todayArticles": 0,
   "weekArticles": 1354,
-  "lastUpdated": "12/3/2026 20:24:47",
-  "generatedAt": "2026-12-03T14:55:43.412Z"
+  "lastUpdated": "12/3/2026 20:33:41",
+  "generatedAt": "2026-12-03T15:04:40.114Z"
 }
