@@ -1,5 +1,31 @@
 [
   {
+    "id": "BLOG-20261204-450",
+    "title": "Europa Clipper completes Earth flyby on route to Jupiter",
+    "slug": "europa-clipper-completes-earth-flyby-on-route-to-jupiter",
+    "content": "NASA’s Europa Clipper completed a flyby of Earth on Thursday, Dec. 3, at an altitude of approximately 3,200 km. The spacecraft reached its closest approach to the planet at 20:14 UTC, west of Africa. This maneuver places the probe on a trajectory toward the Jupiter system, where it is scheduled to arrive in April 2030. The Earth flyby occurs roughly 40 months after the mission’s launch and serves as a critical step in the spacecraft’s journey to its primary destination.\n\nEuropa Clipper is a joint project between the Jet Propulsion Laboratory (JPL) and the Johns Hopkins University Applied Physics Laboratory. It is the heaviest NASA interplanetary spacecraft ever flown, with a total mass exceeding 6,000 kg, including 2,750 kg of propellant. The mission launched on Oct. 14, 2024, from the Kennedy Space Center Launch Complex 39A aboard a SpaceX Falcon Heavy rocket. Because the Falcon Heavy could not place the large spacecraft on a direct trajectory to Jupiter, mission planners designed a path involving flybys of Mars and Earth. The spacecraft successfully completed its first flyby of Mars on March 1, 2025, which adjusted its course for the subsequent Earth pass.\n\nDuring the December 3 flyby, all nine of Europa Clipper’s scientific instruments were active, providing an opportunity for calibration and data collection. The Europa Clipper Magnetometer calibrated itself using measurements of Earth’s magnetic field, while the Europa Thermal Imaging System (E-THEMIS) scanned Earth in infrared light every eight hours. The Europa-Ultraviolet Spectrograph imaged the planet in ultraviolet light, with images to be compared against those returned by the Lunar Reconnaissance Orbiter. Both spacecraft observed Earth’s geocorona, its outermost atmosphere, to study how atoms escape. Additionally, the Radar for Europa Assessment and Sounding: Ocean to Near-surface (REASON) instrument was active, and science teams used the high-gain antenna to gather gravity data by measuring the Doppler shift in radio signals between the spacecraft and Earth.\n\nUpon reaching Jupiter, Europa Clipper will enter orbit around the planet and conduct at least 49 flybys of the moon Europa. The spacecraft will not orbit Europa directly due to the intense radiation within Jupiter’s magnetosphere, which would limit the mission to only a few months. Instead, the flyby strategy allows the spacecraft to gather data over time and transmit it to Earth while outside the magnetosphere. The mission aims to measure Europa’s global ocean and surface, analyzing whether the subsurface ocean is habitable. The spacecraft’s next major event is scheduled for April 10, 2030, when it will fly by Jupiter’s moon Ganymede at an altitude of 500 km to slow down and enter Jovian orbit the following day.\n\nThe European Space Agency’s Juice spacecraft, launched in 2023, is also headed to the Jupiter system. Juice is scheduled to perform a final Earth flyby on Jan. 18, 2029, before arriving at Jupiter in July 2031. The two missions are expected to complement each other in their studies of the Jupiter system.",
+    "summary": "NASA's Europa Clipper passed 3,200 km above Earth on December 3 to adjust its trajectory toward the Jupiter system. The spacecraft will arrive at Jupiter in April 2030 to conduct at least 49 flybys of the moon Europa.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/5/2026 0:32:38",
+    "author": "NASASpaceFlight",
+    "isFeatured": false,
+    "sourceUrl": "https://www.nasaspaceflight.com/2026/12/europa-clipper-earth-flyby/"
+  },
+  {
+    "id": "BLOG-20261204-448",
+    "title": "Unistellar Odyssey Pro Smart Telescope Hits Lowest Price Since 2024 After Cyber Monday",
+    "slug": "unistellar-odyssey-pro-smart-telescope-hits-lowest-price-since-2024-after-cyber",
+    "content": "The Unistellar Odyssey Pro smart telescope is currently on sale at B&H Photo for $1,970, the lowest price the unit has reached since July 2024 when it dropped to $1,799. The deal is part of the brand’s ongoing Black Friday promotion, which offers a 20 % discount on the entire smart telescope range and on accessories such as solar filters and backpacks. The sale is expected to end soon, and the offer is still available through the official Unistellar store and Amazon.\n\nThe Odyssey Pro is a compact Newtonian reflector with a 3.3‑inch (85 mm) aperture and a 12.6‑inch (320 mm) focal length. It features a 4.1 MP Sony sensor, a 5‑hour battery life, and a fully motorized alt‑azimuth mount. The telescope weighs 8.8 lb (4 kg) and includes 64 GB of internal storage and a celestial database of more than 5,000 objects. The Pro model adds a Nikon‑made eyepiece and the same 4.1 MP sensor as the non‑Pro version, while the standard Odyssey offers the same optics without the Nikon eyepiece.\n\nUsers can set up the telescope quickly, then select a target on a smartphone app. The “enhanced vision mode” captures multiple exposures and stacks them automatically, producing detailed images of deep‑space objects such as the Ring Nebula, Hercules globular cluster, and the Triangulum galaxy. The telescope also supports solar imaging when paired with a separate solar filter, and the eQuinox 2 model can safely capture solar eclipses.\n\nIn independent reviews the Odyssey Pro earned four and a half stars out of five, praised for its deep‑space views, color rendition, automation, and portability. Some reviewers noted that the battery life could be longer, but overall the consensus rating is 4.5 stars from Space and Digital Camera World.\n\nProspective buyers are encouraged to take advantage of the Cyber Monday and Black Friday deals if they want a quick‑set‑up telescope that can be controlled from a smartphone and delivers high‑quality astrophotography with minimal effort. The telescope is not suited for users who require manual controls or higher‑resolution imaging; in that case the Unistellar eVscope 2 may be a better choice.",
+    "summary": "Unistellar Odyssey Pro Smart Telescope Hits Lowest Price Since 2024 After Cyber Monday.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/5/2026 0:32:16",
+    "author": "Space.com",
+    "isFeatured": false,
+    "sourceUrl": "https://www.space.com/stargazing/skywatching-kit/our-best-smart-telescope-for-versatility-is-great-for-beginners-now-at-its-lowest-price-since-2024-on-cyber-monday"
+  },
+  {
     "id": "BLOG-20261204-446",
     "title": "Antennae Galaxies Show Heart Shape in Dark Energy Camera Image",
     "slug": "antennae-galaxies-show-heart-shape-in-dark-energy-camera-image",
@@ -6472,31 +6498,5 @@
     "author": "Science Daily",
     "isFeatured": false,
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm"
-  },
-  {
-    "id": "BLOG-20261202-132",
-    "title": "Viagra may block cancer spread by limiting cholesterol, study finds",
-    "slug": "viagra-may-block-cancer-spread-by-limiting-cholesterol-study-finds",
-    "content": "Scientists report that Viagra may impede cancer spread by blocking cancer cells’ access to cholesterol, a key resource for forming new tumors in distant organs. They also found that pairing Viagra with statins could strengthen this effect, and medical‑record data show a promising association with better cancer survival.",
-    "summary": "Researchers found that Viagra may prevent cancer from spreading by restricting cancer cells’ access to cholesterol, which is needed for forming new tumors in distant organs. They also observed that combining Viagra with statins may boost this effect, with medical records showing links to improved cancer survival.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/2/2026 17:54:31",
-    "author": "Science Daily",
-    "isFeatured": false,
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm"
-  },
-  {
-    "id": "BLOG-20261202-131",
-    "title": "Experimental drug keeps mice slim on high‑fat, high‑sugar diet",
-    "slug": "experimental-drug-keeps-mice-slim-on-high-fat-high-sugar-diet",
-    "content": "Researchers have created an experimental drug that keeps mice slim and healthy even when they consume a lifelong diet high in sugar and fat. The drug functions by limiting magnesium transport into mitochondria, which releases a “hidden brake” on metabolism and lets cells process fats and sugars more efficiently. This discovery could pave the way for new treatments for obesity, fatty liver disease, and other related metabolic conditions.",
-    "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug limits magnesium transport into mitochondria, releasing a metabolic brake and could lead to new treatments for obesity, fatty liver disease and related metabolic conditions.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/2/2026 17:54:22",
-    "author": "Science Daily",
-    "isFeatured": false,
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm"
   }
 ]
