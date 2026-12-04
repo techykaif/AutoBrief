@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20261202-085",
+    "title": "Best Buy says Blu‑ray discs returning to most stores, CEO Jason Bonfig reports",
+    "slug": "best-buy-says-blu-ray-discs-returning-to-most-stores-ceo-jason-bonfig-reports",
+    "content": "Best Buy announced that Blu‑ray discs will return to most of its stores, a move the retailer attributes to growing interest from collectors. The decision was confirmed by CEO Jason Bonfig during the company’s most recent earnings call with investors. Bonfig said the retailer’s online marketplace, which began allowing third‑party sellers to list Blu‑rays and DVDs in 2025, revealed an “emerging demand” for the format, prompting the renewed in‑store offering.",
+    "summary": "Best Buy is selling Blu‑ray discs again after CEO Jason Bonfig said collectors' interest is growing. He said the company's online marketplace, where third‑party sellers began selling Blu‑rays and DVDs in 2025, helped identify emerging demand.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/2/2026 17:33:02",
+    "author": "Ars Technica",
+    "isFeatured": false,
+    "sourceUrl": "https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/"
+  },
+  {
+    "id": "BLOG-20261202-084",
+    "title": "Nvidia CEO Jensen Huang denies giving secret info to Alice Huang in closed-door testimony",
+    "slug": "nvidia-ceo-jensen-huang-denies-giving-secret-info-to-alice-huang-in-closed-door",
+    "content": "Nvidia CEO Jensen Huang told US lawmakers today that he doesn't believe he gave any secret information to Alice Huang and that he did not believe she was a spy when he had a relationship with her. \"I do not believe that I ever provided sensitive or confidential information about Nvidia or anything else to Alice Huang,\" the Nvidia CEO said in his opening statement, which was provided to news organizations. \"During my interactions with Alice Huang, I did not believe she was a Chinese intelligence asset or a spy, and I never received what is known as a defensive intelligence briefing about her from the US government.\" Jensen Huang is speaking today to leaders of the House Foreign Affairs Committee and the Select Committee on China. Instead of giving public testimony, Huang is speaking to lawmakers in a closed-door transcribed interview, a press release said. The interview with Huang involves only the Republican chair and top Democrat of each committee, rather than all the committees' members. Read full article Comments",
+    "summary": "Nvidia CEO Jensen Huang denies giving secret info to Alice Huang in closed-door testimony.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/2/2026 17:32:57",
+    "author": "Ars Technica",
+    "isFeatured": false,
+    "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/"
+  },
+  {
+    "id": "BLOG-20261202-083",
+    "title": "Google releases Android 17 update with foldable multitasking handle and new theming",
+    "slug": "google-releases-android-17-update-with-foldable-multitasking-handle-and-new-them",
+    "content": "Google announced two Android updates, one confined to devices running Android 17 and another that will reach a broader set of phones and tablets. The December Android 17 update introduces a handful of new features, though details on one—foldable multitasking improvements—remain sparse beyond a brief blog mention.\n\nFor foldable devices, the update adds a top‑window handle that mirrors a feature Samsung has offered, allowing users to enter split‑screen mode more quickly. The Bubbles interface also receives a new shortcut that opens bubbles in full‑screen mode. Additionally, the update expands theming options: supported devices can select from four hue presets—natural, soft, bright and bold—and adjust an intensity slider to fine‑tune color appearance. Google notes that while the theming changes are part of the Android 17 rollout, they are expected to be most prominent on Pixel devices, as other OEMs typically use their own theming systems.",
+    "summary": "Google announced two Android updates, one limited to Android 17 devices and another rolling out to a wider range of phones and tablets. The Android 17 update adds a top window handle for easier foldable multitasking, a full-screen shortcut for Bubbles, and expanded theming with selectable color hues and an intensity slider.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/2/2026 17:32:50",
+    "author": "Ars Technica",
+    "isFeatured": false,
+    "sourceUrl": "https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/"
+  },
+  {
     "id": "BLOG-20261202-082",
     "title": "Anthropic AI paper details theoretical attack on MLWE, not practical cryptography break",
     "slug": "anthropic-ai-paper-details-theoretical-attack-on-mlwe-not-practical-cryptography",
