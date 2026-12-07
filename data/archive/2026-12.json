@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20261204-089",
+    "title": "Nvidia CEO Jensen Huang says “I don’t recall” in congressional testimony",
+    "slug": "nvidia-ceo-jensen-huang-says-i-don-t-recall-in-congressional-testimony",
+    "content": "This week’s “Uncanny Valley” episode addresses the Nvidia CEO’s congressional hearings—highlighted by Jensen Huang’s “I don’t recall” testimony—examines false rumors that Anthropic broke encryption, and reports on the recent earthquakes and storms that struck Los Angeles. The show bundles these three topics into its current discussion.",
+    "summary": "Jensen Huang testified before Congress and stated he did not recall certain details. The Uncanny Valley podcast also discussed false rumors about Anthropic breaking encryption and recent earthquakes and storms in Los Angeles.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/4/2026 14:52:53",
+    "author": "Wired",
+    "isFeatured": false,
+    "sourceUrl": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/"
+  },
+  {
+    "id": "BLOG-20261204-087",
+    "title": "UN Human Rights Council receives complaint accusing OpenAI of climate‑related human rights harms",
+    "slug": "un-human-rights-council-receives-complaint-accusing-openai-of-climate-related-hu",
+    "content": "A complaint has been lodged with the United Nations Human Rights Council alleging that OpenAI is failing to prevent “human rights harms” linked to the climate impact of its energy‑intensive AI data centers. The filing asserts that OpenAI is not taking adequate action to prevent or mitigate the human‑rights harms its activities and services contribute to through climate change.\n\nThe complaint further claims that OpenAI’s plan to expand data‑center capacity through the end of the decade could generate climate pollution comparable to the combined annual emissions of Ireland and Norway, thereby increasing the risk of climate‑related disasters. The filing was submitted by international groups.",
+    "summary": "UN Human Rights Council receives complaint accusing OpenAI of climate‑related human rights harms.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/4/2026 14:52:47",
+    "author": "The Verge",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+  },
+  {
+    "id": "BLOG-20261204-086",
+    "title": "Google Nest WiFi Pro router on sale for $69.99 at Best Buy",
+    "slug": "google-nest-wifi-pro-router-on-sale-for-69-99-at-best-buy",
+    "content": "Google’s Nest WiFi Pro mesh router is now being offered at a steep discount through Best Buy. The unit is listed for $69.99, a reduction from its regular single‑unit price of $199.99, representing roughly one‑third of the usual cost.\n\nThe router’s appeal rests on its straightforward setup, which is handled through the Google Home app, a point highlighted by colleague Jennifer Pattison Tuohy at the product’s debut. Despite its simplicity, the device can broadcast up to 2,400 Mbps on both the 5 GHz and 6 GHz bands and 600 Mbps on the 2.4 GHz band, and each station includes two gigabit Ethernet ports.\n\nIn addition to speed, the Nest WiFi Pro supports Thread and Matter, enabling easy integration with existing smart‑home ecosystems, and it does not require any subscription fees to unlock its full feature set. Google states that a single unit can cover up to 2,200 square feet, though testing found that three base stations worked better for a split‑level house with many smart devices.\n\nVisually, the router departs from the angular designs of many modern routers, opting for a sleek, glossy cylindrical shape that fits comfortably on a bookshelf or beside décor items. The discounted price and feature set make the Nest WiFi Pro a notable option for users seeking fast, reliable home Wi‑Fi without complex configuration.",
+    "summary": "The Google Nest WiFi Pro router looks right at home on a bookshelf. | Photo: Jennifer Pattison Tuohy / The Verge When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/4/2026 14:52:40",
+    "author": "The Verge",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026"
+  },
+  {
     "id": "BLOG-20261204-085",
     "title": "Twitch names Verily CEO Stephen Gillett as new chief executive",
     "slug": "twitch-names-verily-ceo-stephen-gillett-as-new-chief-executive",
