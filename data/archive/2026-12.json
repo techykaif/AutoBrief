@@ -1,5 +1,57 @@
 [
   {
+    "id": "BLOG-20261204-368",
+    "title": "US loses 6,000 jobs in November, first decline since July",
+    "slug": "us-loses-6-000-jobs-in-november-first-decline-since-july",
+    "content": "New U.S. labor data released on Friday shows the economy lost 6,000 jobs in November, marking the first job decline since July. The unemployment rate fell slightly to 4.0 %.  \n\nThe Department of Labor also revised employment figures for the previous two months downward. September’s new jobs are now reported at 3,000 instead of the earlier 60,000, and October’s new jobs are 144,000 rather than 165,000, a combined adjustment of 78,000 fewer jobs than previously reported.",
+    "summary": "The Labor Department reported that the US economy shed 6,000 jobs in November, the first monthly loss since July, while the unemployment rate fell to 4.0%. The department also revised down prior months' job gains, cutting September's increase to 3,000 from 60,000 and October's to 144,000 from 165,000, a combined reduction of 78,000 jobs.",
+    "category": "Business",
+    "categorySlug": "business",
+    "publishedAt": "12/4/2026 23:52:12",
+    "author": "Guardian Business",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november"
+  },
+  {
+    "id": "BLOG-20261204-362",
+    "title": "Brain Anticipates Musical Timing With Thousands of Neurons",
+    "slug": "brain-anticipates-musical-timing-with-thousands-of-neurons",
+    "content": "The brain anticipates the timing of familiar sounds, such as music, by predicting when specific notes will occur. This internal timing mechanism allows individuals to immediately detect when a musician misses a beat, even in the absence of sound.",
+    "summary": "When listening to a familiar song, your brain predicts the next note and its timing. If a beat is missed, you instantly notice the error even without a sound.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/4/2026 23:43:21",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-brain-internal-clock-thousands-neurons.html"
+  },
+  {
+    "id": "BLOG-20261204-361",
+    "title": "Chalmers Study Shows Connected Green Spaces Increase Bird Diversity in Dense Urban Areas",
+    "slug": "chalmers-study-shows-connected-green-spaces-increase-bird-diversity-in-dense-urb",
+    "content": "A new study from Chalmers University of Technology in Sweden indicates that dense urban neighborhoods can support a rich diversity of bird species. The researchers found that this biodiversity is achievable regardless of building height or neighborhood density, provided there is sufficient green space well connected to surrounding green areas.\n\nThe study also documented an unexpected visitor: a stock dove observed in a small inner-city park in Gothenburg. This species was not recorded at any other location included in the research.",
+    "summary": "A new study from Chalmers University of Technology found that dense urban neighborhoods can support a rich diversity of bird species if green space is sufficient and well connected to surrounding areas. The study also recorded a stock dove in a small inner-city park in Gothenburg, a species not seen at other study sites.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/4/2026 23:43:14",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-green-spaces-bird-species-dense.html"
+  },
+  {
+    "id": "BLOG-20261204-360",
+    "title": "Iguana antiviral protein cuts dengue replication 10,000-fold in human cells",
+    "slug": "iguana-antiviral-protein-cuts-dengue-replication-10-000-fold-in-human-cells",
+    "content": "Researchers have identified a new class of virus-fighting proteins in iguanas and other reptiles. One such protein reduces dengue virus replication in human cells by a factor of 10,000. This discovery may illuminate how dengue, yellow fever, and Zika viruses replicate, potentially aiding the development of new strategies to combat these diseases.",
+    "summary": "Researchers discovered a new class of virus-fighting proteins in iguanas and other reptiles. One of these proteins reduces dengue virus replication in human cells by a factor of 10,000, and the family could reveal how dengue, yellow fever, and Zika viruses replicate and help develop new strategies to stop them.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/4/2026 23:43:07",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-iguana-antiviral-protein-humans-dengue.html"
+  },
+  {
     "id": "BLOG-20261204-358",
     "title": "Fish Lake sediments reveal 60,000 years of environmental history",
     "slug": "fish-lake-sediments-reveal-60-000-years-of-environmental-history",
