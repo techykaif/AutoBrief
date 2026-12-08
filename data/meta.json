@@ -1,7 +1,7 @@
 {
-  "totalPosts": 50915,
+  "totalPosts": 50930,
   "recentCount": 500,
-  "archivedCount": 50415,
+  "archivedCount": 50430,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -25,7 +25,7 @@
     {
       "name": "Science",
       "slug": "science",
-      "count": 6739
+      "count": 6740
     },
     {
       "name": "Politics",
@@ -40,7 +40,7 @@
     {
       "name": "Health",
       "slug": "health",
-      "count": 3387
+      "count": 3395
     },
     {
       "name": "Entertainment",
@@ -50,12 +50,12 @@
     {
       "name": "Business",
       "slug": "business",
-      "count": 1077
+      "count": 1080
     },
     {
       "name": "Environment",
       "slug": "environment",
-      "count": 776
+      "count": 779
     },
     {
       "name": "Space",
@@ -65,6 +65,6 @@
   ],
   "todayArticles": 0,
   "weekArticles": 1162,
-  "lastUpdated": "12/8/2026 9:24:01",
-  "generatedAt": "2026-12-08T03:54:56.282Z"
+  "lastUpdated": "12/8/2026 9:33:53",
+  "generatedAt": "2026-12-08T04:04:43.332Z"
 }
