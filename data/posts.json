@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20261209-186",
+    "title": "American satellites reveal interior of China’s Shenlong space plane",
+    "slug": "american-satellites-reveal-interior-of-china-s-shenlong-space-plane",
+    "content": "Private American satellite imagery has revealed new details about the interior of China’s Shenlong space plane. On December 8, Vantor, a Colorado-based geospatial intelligence company, released photos captured by its WorldView satellites. These images show the vehicle’s payload bay doors open, offering a view of the interior that had not been previously seen. Vantor CEO Dan Smoot noted in a LinkedIn post that the imagery displays a deployed solar array, a component inside the bay, and an area that appears unoccupied.\n\nThe Shenlong is described as being broadly similar to the United States’ X-37B reusable space plane, which is built by Boeing and operated by the Space Force. While the X-37B has completed eight missions in low Earth orbit, including one that launched in August 2025, its payloads and activities remain classified. Military officials have stated that the X-37B is not a space weapon but is primarily used to test new sensors and technology in the space environment. Although Shenlong is considered more mysterious, it also appears to function as an orbital testbed, having conducted proximity tests and rendezvous with objects it deployed during previous missions.\n\nSpecific measurements were derived from the newly released images. An oblique view captured by the WorldView-3 satellite on November 30, 2026, allowed analysts to measure the payload bay’s depth at approximately one meter. This photograph, taken from a distance of 75.2 miles (121 kilometers), has a resolution of 2.4 inches (6.1 centimeters) per pixel and shows the solar arrays extended. A separate top-down view captured by the WorldView-2 satellite on November 23 provided additional dimensions. Taken from 121.8 miles (196 km) away with a resolution of 4.6 inches (11.8 cm) per pixel, this image reveals that the solar array is about 9.2 feet (2.8 m) on a side and the payload bay is roughly 8.2 feet long by 3.3 feet wide (2.5 by 1 m). Vantor indicated that the solar array likely folds up for storage within the payload bay.\n\nVantor utilized its new AI-powered software product, Space Sentry, to analyze these images along with other data, including photos of China’s Shiyan-33 satellite. The Shiyan-33 is believed to have participated in a recent test involving firing a projectile at a ground-launched missile. According to a blog post announcing the software, Space Sentry connects collection planning with automated analysis, alerts, and reporting. The tool combines non-Earth imagery with tracking information and other sensor data to flag meaningful changes in an object’s behavior. Vantor stated that this capability helps plan follow-up collections and enables persistent monitoring.\n\nThe company emphasized that such monitoring capabilities will become increasingly useful as Earth orbit grows more crowded and contested. By comparing new observations with an object’s normal pattern of life, the software aims to reduce manual work and shorten the time required to generate actionable intelligence from satellite collections.",
+    "summary": "Private company Vantor released images from its WorldView satellites that show the interior of China’s Shenlong space plane, revealing an open payload bay, a deployed solar array, and an unoccupied area. The oblique images taken on November 30, 2026 allowed analysts to measure the bay’s depth at roughly one meter.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/9/2026 8:02:11",
+    "author": "Space.com",
+    "isFeatured": false,
+    "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/american-satellites-capture-interior-of-chinas-mysterious-shenlong-space-plane-photos"
+  },
+  {
+    "id": "BLOG-20261209-185",
+    "title": "NASA's Galileo spacecraft flies by Earth on Dec. 8, 1990 before heading to Jupiter",
+    "slug": "nasa-s-galileo-spacecraft-flies-by-earth-on-dec-8-1990-before-heading-to-jupiter",
+    "content": "On December 8, 1990, NASA’s Galileo spacecraft performed its first Earth flyby while en route to Jupiter. Galileo, the first probe to study Jupiter and its moons for an extended period, had been launched on December 7, 1995, and arrived at Jupiter five years later. The Earth flyby was not part of the original mission plan; the spacecraft had been intended for a direct 3.5‑year trip to Jupiter using a canceled three‑stage “Inertial Upper Stage” booster. Because that booster was unavailable, Galileo was launched on the space shuttle Atlantis with a two‑stage booster, and engineers devised a flight path that used planetary gravity assists to reach Jupiter.\n\nGalileo’s 1990 Earth encounter was its second planetary encounter. In February of that year the probe had already flown by Venus to gain a gravity boost. After the December 1990 flyby, Galileo visited asteroid Gaspra in October 1991, returned to Earth on December 8, 1992, and later encountered asteroid Ida in August 1993. These gravity assists provided the speed needed for the extended journey to Jupiter.\n\nOnce in orbit, Galileo studied Jupiter’s moons, rings, and atmosphere for eight years, even dropping a probe into the gas giant. The mission was extended three times, and in 2003 NASA intentionally directed Galileo into Jupiter’s atmosphere to prevent contamination of the planet’s moons. The Earth flyby remains a notable example of how gravity assists can compensate for limited launch power in deep‑space missions.",
+    "summary": "On Dec. 8, 1990, NASA's Galileo spacecraft flew by Earth on its way to Jupiter.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/9/2026 8:02:03",
+    "author": "Space.com",
+    "isFeatured": false,
+    "sourceUrl": "https://www.space.com/space-exploration/on-this-day-in-space-december-8-2026"
+  },
+  {
+    "id": "BLOG-20261209-184",
+    "title": "Perseverance Sets Record for Longest Drive on Another World at 28.10 Miles",
+    "slug": "perseverance-sets-record-for-longest-drive-on-another-world-at-28-10-miles",
+    "content": "NASA’s Perseverance rover set a new record for the greatest distance ever driven on another world. On Oct. 11, 2026, the rover covered 28.10 miles (45.22 kilometers), surpassing the previous record of 28.06 miles (45.16 kilometers) held by the Opportunity rover, which explored Mars from 2004 to 2018. Perseverance reached the milestone on the 2,006th Martian day, or sol, of its mission, completing the distance in 5½ years—an achievement that Opportunity took almost 15 years to achieve.\n\nThe record‑breaking drive was captured in a video made up of images taken by one of Perseverance’s navigation cameras. The footage documents the day’s drive of about 300 feet (91 meters) and is speeded up more than 200 times. The video and accompanying images illustrate the landscape the rover traversed to set the new record.\n\nPerseverance is managed for NASA by Caltech, while NASA’s Jet Propulsion Laboratory in Southern California built the rover and operates its missions on behalf of the agency’s Science Mission Directorate as part of NASA’s Mars Exploration Program portfolio. For more information about the rover, visit https://science.nasa.gov/mission/mars-2020-perseverance.",
+    "summary": "Perseverance Sets Record for Longest Drive on Another World at 28.10 Miles.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/9/2026 8:01:57",
+    "author": "NASA Breaking News",
+    "isFeatured": false,
+    "sourceUrl": "https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/"
+  },
+  {
     "id": "BLOG-20261209-180",
     "title": "La Monte Young, minimalist composer and conceptual artist, dies at 91",
     "slug": "la-monte-young-minimalist-composer-and-conceptual-artist-dies-at-91",
@@ -6459,44 +6498,5 @@
     "author": "Science Daily",
     "isFeatured": false,
     "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005907.htm"
-  },
-  {
-    "id": "BLOG-20261207-052",
-    "title": "Scientists decode four-letter combination of 400-year-old shipwreck lock",
-    "slug": "scientists-decode-four-letter-combination-of-400-year-old-shipwreck-lock",
-    "content": "Scientists employed advanced CT scanning technology to decipher the four‑letter combination of a lock recovered from a shipwreck that is more than 400 years old. The breakthrough resolves a longstanding mystery about the lock’s code, while prompting new questions regarding the treasure it once secured and the code’s significance.",
-    "summary": "Scientists used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising new questions about the treasure the lock once protected and the meaning behind its code.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/7/2026 8:42:27",
-    "author": "Science Daily",
-    "isFeatured": false,
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
-  },
-  {
-    "id": "BLOG-20261207-049",
-    "title": "OpenAI and Anthropic report weaknesses in internet cryptography",
-    "slug": "openai-and-anthropic-report-weaknesses-in-internet-cryptography",
-    "content": "OpenAI and Anthropic issued a joint statement confirming that researchers at each company independently discovered weaknesses in the mathematics underlying today’s internet‑security cryptography while testing unreleased models. The firms said the flaws are baked into current cryptographic systems.\n\nBoth companies reported that they promptly disclosed the vulnerabilities to the U.S. government and noted that they were identified as the “frontier SI companies” in the NSA’s December 2 announcement urging an accelerated shift to post‑quantum cryptography standards.",
-    "summary": "OpenAI and Anthropic said they each independently identified weaknesses in the mathematics of current internet cryptographic systems. They disclosed the flaws to the US government and said they are the “frontier SI companies” referenced in the NSA’s December 2 announcement recommending accelerating the transition to post‑quantum cryptography standards.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/7/2026 8:42:19",
-    "author": "The Verge",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-  },
-  {
-    "id": "BLOG-20261207-044",
-    "title": "Storage Hunter Simulator Review: Open‑World Job Game Lets Players Auction Junk",
-    "slug": "storage-hunter-simulator-review-open-world-job-game-lets-players-auction-junk",
-    "content": "PC, Playstation 5, Xbox; Raccoons Studio/Astragon Entertainment The latest in the job simulator cottage industry lets you live out your 2010s reality TV fantasy as you buy, sort, sell and expand in a surreally shabby open world The reality TV show Storage Hunters was my guilty pleasure during the early 2010s: a ridiculous carnival attraction, based around the practice of auctioning abndoned storage units to a rabble of eccentric misfits. Alongside its rival show, Storage Wars, it took the reality format away from talent shows and celebrity lifestyles, and into grittier territory – inspired perhaps by the 2008 financial crisis. The hope was that behind every corrugated iron door there may be a fortune hiding amid the piles of clothes and broken furniture. It was grimly fascinating viewing. Now it’s back as fresh meat in the insatiable job simulator market, a genre that has become its own cottage industry since the success of Euro Truck Simulator, Farming Simulator and PowerWash Simulator. Released a while ago on PC, but now updated for Xbox and PlayStation 5, Storage Hunter Simulator puts you in the role of a young storage auction newbie living in a rural open world consisting mostly of junk yards, pawn shops and, naturally, storage facilities.",
-    "summary": "Storage Hunter Simulator, developed by Raccoons Studio/Astragon Entertainment, was released on PC and later updated for Xbox and PlayStation 5. The game puts players in a rural open world of junk yards, pawn shops and storage facilities where they buy, sort, sell and expand storage units.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/7/2026 8:42:06",
-    "author": "Guardian Technology",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review"
   }
 ]

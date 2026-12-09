@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20261207-052",
+    "title": "Scientists decode four-letter combination of 400-year-old shipwreck lock",
+    "slug": "scientists-decode-four-letter-combination-of-400-year-old-shipwreck-lock",
+    "content": "Scientists employed advanced CT scanning technology to decipher the four‑letter combination of a lock recovered from a shipwreck that is more than 400 years old. The breakthrough resolves a longstanding mystery about the lock’s code, while prompting new questions regarding the treasure it once secured and the code’s significance.",
+    "summary": "Scientists used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising new questions about the treasure the lock once protected and the meaning behind its code.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/7/2026 8:42:27",
+    "author": "Science Daily",
+    "isFeatured": false,
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261201005910.htm"
+  },
+  {
+    "id": "BLOG-20261207-049",
+    "title": "OpenAI and Anthropic report weaknesses in internet cryptography",
+    "slug": "openai-and-anthropic-report-weaknesses-in-internet-cryptography",
+    "content": "OpenAI and Anthropic issued a joint statement confirming that researchers at each company independently discovered weaknesses in the mathematics underlying today’s internet‑security cryptography while testing unreleased models. The firms said the flaws are baked into current cryptographic systems.\n\nBoth companies reported that they promptly disclosed the vulnerabilities to the U.S. government and noted that they were identified as the “frontier SI companies” in the NSA’s December 2 announcement urging an accelerated shift to post‑quantum cryptography standards.",
+    "summary": "OpenAI and Anthropic said they each independently identified weaknesses in the mathematics of current internet cryptographic systems. They disclosed the flaws to the US government and said they are the “frontier SI companies” referenced in the NSA’s December 2 announcement recommending accelerating the transition to post‑quantum cryptography standards.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/7/2026 8:42:19",
+    "author": "The Verge",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+  },
+  {
+    "id": "BLOG-20261207-044",
+    "title": "Storage Hunter Simulator Review: Open‑World Job Game Lets Players Auction Junk",
+    "slug": "storage-hunter-simulator-review-open-world-job-game-lets-players-auction-junk",
+    "content": "PC, Playstation 5, Xbox; Raccoons Studio/Astragon Entertainment The latest in the job simulator cottage industry lets you live out your 2010s reality TV fantasy as you buy, sort, sell and expand in a surreally shabby open world The reality TV show Storage Hunters was my guilty pleasure during the early 2010s: a ridiculous carnival attraction, based around the practice of auctioning abndoned storage units to a rabble of eccentric misfits. Alongside its rival show, Storage Wars, it took the reality format away from talent shows and celebrity lifestyles, and into grittier territory – inspired perhaps by the 2008 financial crisis. The hope was that behind every corrugated iron door there may be a fortune hiding amid the piles of clothes and broken furniture. It was grimly fascinating viewing. Now it’s back as fresh meat in the insatiable job simulator market, a genre that has become its own cottage industry since the success of Euro Truck Simulator, Farming Simulator and PowerWash Simulator. Released a while ago on PC, but now updated for Xbox and PlayStation 5, Storage Hunter Simulator puts you in the role of a young storage auction newbie living in a rural open world consisting mostly of junk yards, pawn shops and, naturally, storage facilities.",
+    "summary": "Storage Hunter Simulator, developed by Raccoons Studio/Astragon Entertainment, was released on PC and later updated for Xbox and PlayStation 5. The game puts players in a rural open world of junk yards, pawn shops and storage facilities where they buy, sort, sell and expand storage units.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/7/2026 8:42:06",
+    "author": "Guardian Technology",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/games/2026/dec/05/storage-hunter-simulator-review"
+  },
+  {
     "id": "BLOG-20261207-043",
     "title": "JTX Sprint-9 Pro review highlights powerful, easy-to-use treadmill",
     "slug": "jtx-sprint-9-pro-review-highlights-powerful-easy-to-use-treadmill",
