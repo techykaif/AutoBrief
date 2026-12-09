@@ -1,5 +1,57 @@
 [
   {
+    "id": "BLOG-20261207-210",
+    "title": "Kyushu University develops sugar‑linked lipid nanoparticle to target mRNA cancer vaccines",
+    "slug": "kyushu-university-develops-sugar-linked-lipid-nanoparticle-to-target-mrna-cancer",
+    "content": "Researchers at Kyushu University and collaborating institutions have developed a new nanoparticle designed to improve the delivery of mRNA vaccines. This nanoparticle is modified with a synthetic sugar-linked lipid that allows it to be more readily recognized by immune cells. The study, published in the journal Advanced Science, details this novel approach to enhancing vaccine targeting.\n\nIn tests conducted on mice with triple-negative breast cancer, the nanoparticles demonstrated the ability to slow tumor growth and extend survival. The findings highlight the potential of this synthetic sugar modification to direct mRNA cancer vaccines specifically to immune cells, offering a new strategy for therapeutic development.",
+    "summary": "Researchers at Kyushu University and collaborating institutions developed a nanoparticle modified with a synthetic sugar‑linked lipid that is more readily recognized by immune cells. In mouse tests of triple‑negative breast cancer, the nanoparticles slowed tumor growth and extended survival, and the study was published in Advanced Science.",
+    "category": "Health",
+    "categorySlug": "health",
+    "publishedAt": "12/7/2026 19:23:48",
+    "author": "Medical Xpress",
+    "isFeatured": false,
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-synthetic-sugar-mrna-cancer-vaccines.html"
+  },
+  {
+    "id": "BLOG-20261207-209",
+    "title": "USC Lab‑grown pericytes restore blood‑brain barrier in mice",
+    "slug": "usc-lab-grown-pericytes-restore-blood-brain-barrier-in-mice",
+    "content": "USC researchers found that pericytes grown from human stem cells possess molecular machinery similar to cultured primary human brain pericytes isolated from brain tissue.  \n\nWhen these stem cell–derived pericytes were transplanted into mouse brains, they behaved like natural pericytes and helped protect neurons.",
+    "summary": "Lab‑grown pericytes derived from human stem cells have molecular machinery similar to cultured primary human brain pericytes. When transplanted into mouse brains, they function like natural pericytes, helping protect neurons.",
+    "category": "Health",
+    "categorySlug": "health",
+    "publishedAt": "12/7/2026 19:23:41",
+    "author": "Medical Xpress",
+    "isFeatured": false,
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-lab-grown-pericytes-blood-brain.html"
+  },
+  {
+    "id": "BLOG-20261207-208",
+    "title": "Surgeon Sijbrand Hofker reports removal of 10‑kilo tumor from patient’s abdomen",
+    "slug": "surgeon-sijbrand-hofker-reports-removal-of-10-kilo-tumor-from-patient-s-abdomen",
+    "content": "A 10‑kilogram tumor was removed from a patient’s intestinal tract in a medical feat.  \n\nSurgeon Sijbrand Hofker explained the enormous abnormality was discovered by chance when the patient, admitted for pneumonia, showed no symptoms, and a doctor felt a mass occupying virtually the entire abdominal cavity.",
+    "summary": "Surgeon Sijbrand Hofker explained that a 10‑kilo tumor was discovered by chance during a physical examination of a patient admitted for pneumonia, and the mass occupied virtually the entire abdominal cavity. The tumor was removed, freeing the patient’s intestinal tract, according to the surgeon.",
+    "category": "Health",
+    "categorySlug": "health",
+    "publishedAt": "12/7/2026 19:23:33",
+    "author": "Medical Xpress",
+    "isFeatured": false,
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-patient-intestinal-tract-freed-kilo.html"
+  },
+  {
+    "id": "BLOG-20261207-206",
+    "title": "Q&A: Induced pluripotent stem cells open future of medicine",
+    "slug": "q-a-induced-pluripotent-stem-cells-open-future-of-medicine",
+    "content": "Two decades have passed since the inception of induced pluripotent stem cells (iPSCs), which can become any type of cell in the body. Professor Yamanaka Shinya at Kyoto University was awarded a Nobel Prize for making the discovery.\n\nResearch is being conducted in Japan and abroad to explore practical applications of iPSCs in regenerative medicine and drug discovery.",
+    "summary": "Induced pluripotent stem cells, which can become any cell type, have been studied for two decades. Professor Yamanaka Shinya of Kyoto University, who received a Nobel Prize for discovering them, is leading research into regenerative medicine and drug discovery worldwide.",
+    "category": "Health",
+    "categorySlug": "health",
+    "publishedAt": "12/7/2026 19:23:24",
+    "author": "Medical Xpress",
+    "isFeatured": false,
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-future-medicine-pluripotent-stem-cells.html"
+  },
+  {
     "id": "BLOG-20261207-204",
     "title": "New muscle‑recording tech lets hand‑paralyzed man control cursor with thumb and finger movements",
     "slug": "new-muscle-recording-tech-lets-hand-paralyzed-man-control-cursor-with-thumb-and",

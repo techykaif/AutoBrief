@@ -1,7 +1,7 @@
 {
-  "totalPosts": 51304,
+  "totalPosts": 51308,
   "recentCount": 500,
-  "archivedCount": 50804,
+  "archivedCount": 50808,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -45,7 +45,7 @@
     {
       "name": "Entertainment",
       "slug": "entertainment",
-      "count": 1171
+      "count": 1175
     },
     {
       "name": "Business",
@@ -65,6 +65,6 @@
   ],
   "todayArticles": 115,
   "weekArticles": 1397,
-  "lastUpdated": "12/9/2026 19:23:52",
-  "generatedAt": "2026-12-09T13:54:55.552Z"
+  "lastUpdated": "12/9/2026 19:32:55",
+  "generatedAt": "2026-12-09T14:03:54.145Z"
 }
