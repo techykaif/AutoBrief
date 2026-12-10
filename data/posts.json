@@ -1,5 +1,31 @@
 [
   {
+    "id": "BLOG-20261210-225",
+    "title": "JWST Detects Three Candidate Exomoons Around Young Planet STORM 58",
+    "slug": "jwst-detects-three-candidate-exomoons-around-young-planet-storm-58",
+    "content": "Astronomers using the James Webb Space Telescope (JWST) may have identified three candidate exomoons orbiting a Jupiter-sized world in the Orion Nebula. This potential discovery is significant because, despite the confirmation of over 6,000 extrasolar planets, no moon beyond the solar system has yet been confirmed. The team behind the research targeted the Orion Nebula to search for exomoons around infant exoplanets, reasoning that young planets are still hot and bright from their formation, making them detectable by infrared telescopes like the JWST.\n\nThe study, co-led by Andrew Vanderburg of Harvard University’s Department of Astronomy and Mary Anne Limbach of the University of Michigan's Department of Astronomy, utilized the transit technique to monitor light for subtle dips caused by transiting moons. Unlike traditional exoplanet detection, which relies on planets crossing the face of a parent star, this approach applied the transit method to free-floating planets in stellar nurseries. This novel strategy allowed the researchers to focus on isolated planets and attempt to spot multiple moons simultaneously, bypassing the need for precise orbital configurations relative to a star.\n\nThe researchers reported three candidate exomoons circling a suspected planet designated STORM 58, which is eight times more massive than Jupiter. Located in the Orion Nebula, a stellar nursery approximately 1,500 light-years away, STORM 58 is positioned near three newborn stars, meaning it may be orbiting one of them rather than being a free-floating world. The planet has a surface temperature of 3,590 degrees Fahrenheit (1,980 degrees Celsius), which is potentially hot enough to bathe its moons in a red glow.\n\nThe candidate exomoons are described as being wrapped in an envelope of hydrogen gas that bloats them to between three and seven times the size of Earth. Despite their large volume, the team suggests their masses are probably not much greater than that of Earth, as greater mass would likely cause gravitational instability leading to collisions or ejection. Vanderburg noted that if these objects are indeed moons, they are \"big and puffy\" and will likely lose their atmospheric envelopes over time. The moons are observed orbiting STORM 58 at speeds of around 100,000 miles per hour (45 kilometers per second), completing an orbit between one and five Earth days.\n\nWith an estimated age of just one million years, these objects represent the youngest candidate exomoons discovered to date. Limbach suggested that studying these young moons could provide insights into the early evolution of Earth, which may have accreted nebular gas and grown to a Jupiter-like radius before losing its gaseous envelope. The findings were published on December 9 in The Astrophysical Journal Letters. The team plans to apply for additional telescope time to formally confirm that these candidates are indeed exomoons.",
+    "summary": "Astronomers using the James Webb Space Telescope have identified three newborn exomoon candidates orbiting the Jupiter-sized object STORM 58 in the Orion Nebula. These candidate moons, which are estimated to be 1 million years old, are wrapped in hydrogen gas envelopes that bloat them to three to seven times the size of Earth.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/10/2026 11:12:31",
+    "author": "Space.com",
+    "isFeatured": false,
+    "sourceUrl": "https://www.space.com/astronomy/exoplanets/the-james-webb-space-telescope-may-have-just-discovered-the-1st-known-moons-outside-of-our-solar-system"
+  },
+  {
+    "id": "BLOG-20261210-224",
+    "title": "BepiColombo's ESA and JAXA orbiters separate in Mercury orbit",
+    "slug": "bepicolombo-s-esa-and-jaxa-orbiters-separate-in-mercury-orbit",
+    "content": "The two spacecraft comprising the BepiColombo mission, a joint effort by the European Space Agency (ESA) and the Japanese Aerospace Exploration Agency (JAXA), separated in orbit around Mercury on December 9. This landmark event, which occurred around 5:47 p.m. EST (2247 GMT) after the probes had been joined for more than eight years, was confirmed by ESA via social media. The mission consists of the ESA’s Mercury Planetary Orbiter (MPO) and JAXA’s Mercury Magnetospheric Orbiter (MMO), also known as Mio.\n\nBepiColombo launched from French Guiana aboard an Ariane 5 rocket in October 2018, aiming to study the solar system’s innermost planet. The journey to Mercury proved complex due to the sun’s powerful gravity, which accelerates approaching spacecraft to high velocities that must be shed for capture by Mercury’s weak gravitational pull. No mission had successfully orbited Mercury until NASA’s MESSENGER spacecraft arrived in March 2011. Consequently, BepiColombo’s trek involved nine planetary flybys over an eight-year span—one of Earth, two of Venus, and six of Mercury—extending beyond the original seven-year plan due to a power system issue with the mission’s thrusters.\n\nThe arrival phase at Mercury has been a drawn-out process lasting approximately six months, beginning on September 3 when the MMO-Mio stack separated from their power and propulsion module. The duo entered orbit around Mercury on November 21 following a crucial engine burn that was cut short by a software glitch, though both spacecraft remained in good health and a decent orbital position. Following the recent separation, Mio is scheduled to slip into its final highly elliptical polar orbit shortly.\n\nIn contrast, MMO has additional steps to complete before reaching its final destination. On December 16, the orbiter will shed Mio’s sunshield and begin heading toward a less elliptical polar orbit. If all proceeds according to plan, MMO will reach this orbit on March 10, 2027. Once both probes are in their final positions, they will begin their science mission one month later, gathering complementary data from their distinct vantage points.\n\nESA officials stated that the mission will investigate all aspects of Mercury, including the structure and dynamics of its magnetosphere, its interaction with the solar wind, its internal structure featuring a large iron core, and the origin of its magnetic field. The collected data is intended to help scientists understand the origin and evolution of planets located close to their parent stars, as well as the overall evolution of the solar system.",
+    "summary": "Two voyaging spacecraft that had been joined at the hip for more than eight years finally went their own ways. The two probes of the BepiColombo mission, a joint effort of the European Space Agency (ESA) and the Japanese Aerospace Exploration Agency ( JAXA ), separated in orbit around Mercury this evening (Dec.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/10/2026 11:12:18",
+    "author": "Space.com",
+    "isFeatured": false,
+    "sourceUrl": "https://www.space.com/space-exploration/missions/watch-live-bepicolombos-2-orbiters-to-separate-at-mercury-today"
+  },
+  {
     "id": "BLOG-20261210-221",
     "title": "NASA taps Italian Space Agency to build Moon Base habitat module",
     "slug": "nasa-taps-italian-space-agency-to-build-moon-base-habitat-module",
@@ -6472,31 +6498,5 @@
     "author": "Guardian Sport",
     "isFeatured": false,
     "sourceUrl": "https://www.theguardian.com/sport/blog/2026/dec/07/sandpaper-weighs-heavy-on-australia-head-of-crunch-new-zealand-series"
-  },
-  {
-    "id": "BLOG-20261208-172",
-    "title": "Heather Knight announces retirement from all cricket",
-    "slug": "heather-knight-announces-retirement-from-all-cricket",
-    "content": "‘Thanks for the memories, it’s been a lot of fun,’ she wrote Knight made 320 international appearances for England The former England captain Heather Knight has announced her retirement from professional cricket. The 35-year-old, who quit international cricket in July, made the announcement on Instagram, writing: “Boots officially hung up, on to the next chapter.” Knight’s final match ended in defeat as her Sydney Thunder side lost to Sydney Sixers in the Women’s Big Bash League on 28 November – after which she had been given a guard of honour by the Sixers and was embraced by her teammates.",
-    "summary": "Former England captain Heather Knight has announced her retirement from professional cricket, citing 320 international appearances. Her final match ended in a defeat for Sydney Thunder against Sydney Sixers on 28 November, after which she received a guard of honour from the Sixers and was embraced by teammates.",
-    "category": "Sports",
-    "categorySlug": "sports",
-    "publishedAt": "12/8/2026 9:53:01",
-    "author": "Guardian Sport",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/sport/2026/dec/07/pioneer-captain-record-breaker-heather-knight-retires-from-all-cricket"
-  },
-  {
-    "id": "BLOG-20261208-171",
-    "title": "Diallo faces battle to convince doubters after late entrance to race against Infantino | Nick Ames",
-    "slug": "diallo-faces-battle-to-convince-doubters-after-late-entrance-to-race-against-inf",
-    "content": "Philippe Diallo, the French Football Federation president, made his first full address to Uefa’s 55 national associations to outline his manifesto for the upcoming Fifa election. He plans to challenge current Fifa president Gianni Infantino in next March’s vote. During the speech, which took place just before the Euro 2028 qualifying draw in Belfast, Diallo emphasized that the governing body should utilize its resources more efficiently, rejecting a \"one-size-fits-all\" approach in favor of a tailored strategy.\n\nThe French FA chief’s remarks, which addressed football’s \"moral crisis\" and proposed steps to increase transparency in Fifa’s operations, were met with quiet satisfaction among his peers. However, the article notes that Diallo was a late and unexpected candidate, selected through his allies at Uefa to contest Infantino’s tenure. Despite the positive reception of his initial address, Diallo faces significant hurdles. He will require substantial support from outside Uefa to overcome the well-established political machine of his opponent, a task described as requiring a superhuman feat of politicking.",
-    "summary": "Diallo faces battle to convince doubters after late entrance to race against Infantino | Nick Ames.",
-    "category": "Sports",
-    "categorySlug": "sports",
-    "publishedAt": "12/8/2026 9:52:54",
-    "author": "Guardian Sport",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/football/2026/dec/07/philippe-diallo-faces-battle-late-entrance-race-against-gianni-infantino-fifa-presidency"
   }
 ]
