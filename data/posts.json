@@ -1,5 +1,31 @@
 [
   {
+    "id": "BLOG-20261212-227",
+    "title": "Europa Clipper probe looks back at Earth on its way to Jupiter system | Space photo of the day for Dec. 11, 2026",
+    "slug": "europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-phot",
+    "content": "NASA’s Europa Clipper spacecraft captured images of Earth on December 3, 2026, during a gravity assist maneuver that boosted its trajectory toward the Jupiter system. The flyby occurred over two years after the probe’s launch, with the spacecraft passing just 2,006 miles (3,228 kilometers) above the planet. This maneuver served multiple purposes, including testing instruments, gathering science data, and adjusting the probe’s speed and path for its journey across the solar system.\n\nDuring the flyby, the mission team utilized the E-THEMIS (Europa Clipper Thermal Emission Imaging System) instrument to scan Earth every eight hours. These overlapping observations were compiled into infrared images that display Earth’s heat radiation alongside a longer-wavelength view of temperature variations across the globe. The images provide a unique perspective of the home world as the probe departs for its distant destination.\n\nThe gravity assist is a critical step in the Europa Clipper’s mission to reach the Jupiter system. The spacecraft is scheduled to arrive in orbit around Jupiter in April 2030, where it will conduct nearly 50 close flybys of the moon Europa. Scientists have gathered substantial evidence suggesting that Europa harbors a subsurface ocean beneath its icy shell, a location considered a strong candidate for supporting alien life. Although the Europa Clipper is not specifically designed as a life-hunting mission, its data will help assess the moon’s habitability and potentially lead to future scientific breakthroughs.",
+    "summary": "NASA's Europa Clipper mission captured these images of Earth during its gravity assist maneuver on Dec. 3, 2026.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/12/2026 10:32:16",
+    "author": "Space.com",
+    "isFeatured": false,
+    "sourceUrl": "https://www.space.com/astronomy/earth/europa-clipper-probe-looks-back-at-earth-on-its-way-to-jupiter-system-space-photo-of-the-day-for-dec-11-2026"
+  },
+  {
+    "id": "BLOG-20261212-225",
+    "title": "Voyager 1 resumes data transmission from interstellar space after month-long silence",
+    "slug": "voyager-1-resumes-data-transmission-from-interstellar-space-after-month-long-sil",
+    "content": "NASA’s Voyager 1 probe, which had been silent for almost a month, has resumed sending data back to Earth. The spacecraft stopped transmitting science and engineering information on November 14, just days before it would reach a distance of one light‑day from Earth. Although the carrier signal—a long‑distance “dial tone”—remained, mission managers confirmed the probe was still operational and began working on a solution.\n\nThe probe’s telemetry returned after the team reset its flight data subsystem (FDS), an onboard computer that packages engineering and science data for transmission. NASA attributes the glitch to a possible error in Voyager 1’s FDS state vectors, the set of parameters that describe the configuration and operation of the spacecraft’s instruments and systems. The agency is still investigating the exact cause of the most recent breakdown.\n\nVoyager 1’s history shows similar interruptions in 1981 and 2023, when the probe stopped sending science and engineering data but continued to transmit a carrier signal. NASA and its Jet Propulsion Laboratory examined records from those earlier events—particularly the 1981 incident—to guide the current fix. The spacecraft is now being instructed to beam a full readout of its FDS memory to help investigators pinpoint the problem.\n\nWhile confirming the probe’s health, Voyager 1 remains in an operational mode that does not return science data. At 6.1 billion miles (25.9 billion kilometers) from Earth, the probe’s communications take more than 24 hours to reach the planet, making such troubleshooting a lengthy process.",
+    "summary": "Voyager 1, now 6.1 billion miles from Earth, has begun sending engineering data back after a month of silence. NASA said the telemetry resumed after the team reset the spacecraft’s flight data subsystem and investigators are probing the cause of the glitch.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/12/2026 10:32:00",
+    "author": "Space.com",
+    "isFeatured": false,
+    "sourceUrl": "https://www.space.com/space-exploration/voyager/nasas-voyager-1-probe-phones-home-from-interstellar-space-after-4-weeks-of-silence"
+  },
+  {
     "id": "BLOG-20261212-219",
     "title": "British Library manuscript shows Shakespeare quoted soon after 1600 publication",
     "slug": "british-library-manuscript-shows-shakespeare-quoted-soon-after-1600-publication",
@@ -6472,31 +6498,5 @@
     "author": "Ars Technica",
     "isFeatured": false,
     "sourceUrl": "https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/"
-  },
-  {
-    "id": "BLOG-20261209-255",
-    "title": "Ramsey Avery Designs Contrasting Sets for Whalefall and Ramayana",
-    "slug": "ramsey-avery-designs-contrasting-sets-for-whalefall-and-ramayana",
-    "content": "The trailer for Ramayana Part 1 was released just one month after the teaser for Whalefall. Although the two films share a release window, their stories and tones diverge sharply. Whalefall is a tightly focused thriller about a young scuba diver who is swallowed alive by a whale and must survive while confronting a troubled relationship with his late father. In contrast, Ramayana is a live‑action adaptation of the Hindu Sanskrit epic by Valmiki, featuring a large ensemble cast and a sweeping, grand scope that reflects the sacred nature of the text chronicling Prince Rama’s life.\n\nBoth films were shaped by the same production designer, Ramsey Avery, whose résumé includes The Lord of the Rings: The Rings of Power, Captain America: Brave New World, Star Trek Into Darkness, and 10 Cloverfield Lane. For Whalefall, Avery oversaw the design and construction of practical sets, including a 30‑foot whale head with an operational tongue and large models of a whale stomach, mouth, and esophagus—all built to be compatible with water.\n\nRamayana presented different challenges, demanding lavish sets, motion capture, cutting‑edge special effects, and CGI to fully capture the fantastical creatures and settings, including the celestial realm of the gods.",
-    "summary": "Trailer for Ramayana Part 1. Released just one month apart, Whalefall and Ramayana couldn't be more different as films.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/9/2026 18:33:43",
-    "author": "Ars Technica",
-    "isFeatured": false,
-    "sourceUrl": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/"
-  },
-  {
-    "id": "BLOG-20261209-254",
-    "title": "Vinyl sales projected to exceed $1 billion domestically for second year in 2026",
-    "slug": "vinyl-sales-projected-to-exceed-1-billion-domestically-for-second-year-in-2026",
-    "content": "Streaming platforms now provide access to more than 100 million songs for roughly $13 a month to anyone with an internet connection. At the same time, sales of physical music formats are rising, with vinyl records leading the growth.\n\nVinyl records, described as 12‑inch discs that store audio in microscopic grooves, occupy more space than other formats, are relatively fragile, require more effort to play, and have become pricier because of growing demand and inflation. Nevertheless, industry estimates project domestic vinyl sales to exceed $1 billion for a second consecutive year. The article invites readers to explore the reasons behind this trend and consider whether to join the vinyl market.",
-    "summary": "Physical music sales are rising, with vinyl records gaining popularity despite their size, fragility, and higher cost. Vinyl sales are expected to top over $1 billion domestically for the second year in a row.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/9/2026 18:33:37",
-    "author": "Ars Technica",
-    "isFeatured": false,
-    "sourceUrl": "https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/"
   }
 ]
