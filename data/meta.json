@@ -1,7 +1,7 @@
 {
-  "totalPosts": 51935,
+  "totalPosts": 51943,
   "recentCount": 500,
-  "archivedCount": 51435,
+  "archivedCount": 51443,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -45,7 +45,7 @@
     {
       "name": "Entertainment",
       "slug": "entertainment",
-      "count": 1205
+      "count": 1212
     },
     {
       "name": "Business",
@@ -60,11 +60,11 @@
     {
       "name": "Space",
       "slug": "space",
-      "count": 764
+      "count": 765
     }
   ],
   "todayArticles": 120,
   "weekArticles": 1300,
-  "lastUpdated": "12/13/2026 14:23:14",
-  "generatedAt": "2026-12-13T08:54:03.307Z"
+  "lastUpdated": "12/13/2026 14:32:46",
+  "generatedAt": "2026-12-13T09:03:43.464Z"
 }
