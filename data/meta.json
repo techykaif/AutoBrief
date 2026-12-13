@@ -1,7 +1,7 @@
 {
-  "totalPosts": 51922,
+  "totalPosts": 51935,
   "recentCount": 500,
-  "archivedCount": 51422,
+  "archivedCount": 51435,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -35,7 +35,7 @@
     {
       "name": "Sports",
       "slug": "sports",
-      "count": 5067
+      "count": 5079
     },
     {
       "name": "Health",
@@ -45,7 +45,7 @@
     {
       "name": "Entertainment",
       "slug": "entertainment",
-      "count": 1204
+      "count": 1205
     },
     {
       "name": "Business",
@@ -65,6 +65,6 @@
   ],
   "todayArticles": 120,
   "weekArticles": 1300,
-  "lastUpdated": "12/13/2026 14:13:52",
-  "generatedAt": "2026-12-13T08:44:37.879Z"
+  "lastUpdated": "12/13/2026 14:23:14",
+  "generatedAt": "2026-12-13T08:54:03.307Z"
 }
