@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261217-063",
+    "title": "Perseverance Rover Uses Two Jezero Crater Rim Maps Created by 30 Scientists",
+    "slug": "perseverance-rover-uses-two-jezero-crater-rim-maps-created-by-30-scientists",
+    "content": "In August 2024, NASA’s Mars 2020 Perseverance rover began traversing the rim of Jezero crater. To support this mission, a group of more than 30 Mars 2020 scientists collaborated to create two distinct maps of the crater rim approximately one year prior to the rover’s ascent. These maps were designed to provide context for identifying targets of interest for the rover’s investigation. The effort resulted in a geologic map that highlights both bedrock and surficial cover, as well as an interpreted bedrock map that infers the units present beneath the surface materials.\n\nThe collaborative mapping process involved dividing the Jezero crater rim into 36 quadrangles, which the team informally named after Earth-based national parks or preserves to maintain organization. Teams of mappers were assigned to draw contacts, defined as boundaries between different rock types, within their individual quadrangles. A group of three Mapping Specialists then compiled these individual sections into a single file. The Mapping Lead subsequently edited the contacts to ensure consistency across all 36 quadrangles, wrote descriptions for each rock type, and finalized the geologic map.\n\nWhile the primary geologic map represents materials observed from orbit, the crater rim is heavily eroded. To address this, the team created a simplified “interpreted bedrock map” that includes nine rock units. These units record the formation of both Jezero crater itself and the Isidis basin, which is described as the last giant impact on Mars. The research also identified evidence of rock units that may be older than the Isidis basin, potentially making them the oldest in-place bedrock ever explored on any planet.\n\nThe rover’s science team is currently utilizing these maps to locate regions of interest for in situ analysis and sampling. These samples are intended for potential future return to Earth via the Mars Sample Return campaign. The detailed mapping effort is documented in a recently published research article titled “Mapping the Western Jezero Crater Rim From Orbit: Connections to Regional Geologic Units and Context for Exploration by the Mars 2020 Perseverance Rover.”\n\nThe update was written by Margaret Deahn, a Ph.D. Candidate at Purdue University, and dated December 7, 2026. The article includes a graphic displaying two versions of the Jezero Crater Rim Map: one highlighting bedrock and surficial cover, and the other showing the interpreted bedrock units. This work provides the necessary geologic context for the rover’s ongoing exploration of the crater rim.",
+    "summary": "Perseverance Rover Uses Two Jezero Crater Rim Maps Created by 30 Scientists.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/17/2026 9:32:13",
+    "author": "NASA News",
+    "isFeatured": false,
+    "sourceUrl": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/"
+  },
+  {
     "id": "BLOG-20261217-028",
     "title": "Libya High Council of State majority signs UN election deal",
     "slug": "libya-high-council-of-state-majority-signs-un-election-deal",
@@ -6485,18 +6498,5 @@
     "author": "Guardian World",
     "isFeatured": false,
     "sourceUrl": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen"
-  },
-  {
-    "id": "BLOG-20261213-155",
-    "title": "Andy Burnham says he'll confront Vladimir Putin via video at G20, urge Ukraine ceasefire",
-    "slug": "andy-burnham-says-he-ll-confront-vladimir-putin-via-video-at-g20-urge-ukraine-ce",
-    "content": "UK Prime Minister Rishi Sunak said he intends to remain in the room and call for a cease‑fire when Russian President Vladimir Putin joins the G20 summit by video link. He added that he hopes to speak directly to Putin about the conflict in Ukraine.\n\nMayor Andy Burnham echoed the plan, stating he will “face down” Putin during the video appearance and will not leave the room, aiming to confront the Russian leader about the scale of the death toll in Ukraine following recent heavy bombardment of Ukrainian cities.",
-    "summary": "Andy Burnham said he will face down Vladimir Putin via video link at the G20 summit and will stay in the room. He said he hopes to speak directly to Putin and call for a ceasefire in Ukraine after thousands were killed in recent Russian bombardments.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/14/2026 5:12:29",
-    "author": "Guardian World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/world/2026/dec/13/burnham-hopes-to-confront-putin-over-ukraine-at-g20-summit"
   }
 ]
