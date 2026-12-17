@@ -1,7 +1,7 @@
 {
-  "totalPosts": 52430,
+  "totalPosts": 52433,
   "recentCount": 500,
-  "archivedCount": 51930,
+  "archivedCount": 51933,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -30,7 +30,7 @@
     {
       "name": "Politics",
       "slug": "politics",
-      "count": 5270
+      "count": 5273
     },
     {
       "name": "Sports",
@@ -65,6 +65,6 @@
   ],
   "todayArticles": 0,
   "weekArticles": 1037,
-  "lastUpdated": "12/17/2026 6:22:10",
-  "generatedAt": "2026-12-17T00:53:00.922Z"
+  "lastUpdated": "12/17/2026 6:32:04",
+  "generatedAt": "2026-12-17T01:03:18.857Z"
 }
