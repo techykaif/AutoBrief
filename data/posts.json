@@ -1,5 +1,57 @@
 [
   {
+    "id": "BLOG-20261216-321",
+    "title": "NASA’s Hubble Catches an Exploding Star",
+    "slug": "nasa-s-hubble-catches-an-exploding-star",
+    "content": "Explore Hubble Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space? Hubble by the Numbers At the Museum FAQs Impact & Benefits Hubble’s Impact & Benefits Science Impacts Cultural Impact Technology Benefits Impact on Human Spaceflight Astro Community Impacts Science Hubble Science Science Themes Science Highlights Science Behind Discoveries Universe Uncovered Hubble’s Partners in Science Hubble & Citizen Science SI & Hubble Science Explore the Night Sky Observatory Hubble Observatory Hubble Design Mission Operations Science Operations Astronaut Missions to Hubble Hubble vs. Webb Hubble vs. Roman Team Hubble Team Career Aspirations Hubble Astronauts Multimedia Images Videos Online Activities e-Books Sonifications Podcasts 3D Hubble Models Lithographs Fact Sheets Posters Hubble on the NASA App Glossary News Hubble News Social Media Media Resources 35th Anniversary More Online Activities 2 min read NASA’s Hubble Catches an Exploding Star An image from NASA’s Hubble Space Telescope shows supernova 2023ONO with host galaxy ESO 480-G11. The exploding star is the small blue dot below the galaxy’s bright center. NASA, ESA, STScI, R. Foley (UCSC); Image Processing: A. Pagan (STScI) This new image from NASA’s Hubble Space Telescope builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant. The observation is part of General Observer Program 17410, which takes advantage of the multiwavelength coverage of Hubble’s instruments to look at exploding stars in different types of light. Called Type Ia supernovae, these exploding stars serve as reliable distance markers (or “standard candles”) that astronomers use to measure the Hubble Constant. Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is. In this program, Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light to help astronomers separate the effects of the galaxy’s dust from the true color, and in turn, true brightness, of the supernova. The goal is to make these stellar explosions more reliable tools for measuring the expansion of the universe. This image shows an edge-on view of spiral galaxy ESO 480-G11 with Type Ia supernova 2023ONO—the small blue dot below the galaxy’s bright center. Hubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color. @NASAHubble @NASAHubble @NASAHubble Media Contact : Claire Andreoli NASA’s Goddard Space Flight Center, Greenbelt, MD claire. Andreoli@nasa. Gov Share Details Last Updated Dec 16, 2026 Editor Andrea Gianopoulos Location NASA Goddard Space Flight Center Related Terms Hubble Space Telescope Astrophysics Astrophysics Division Galaxies Goddard Space Flight Center Spiral Galaxies Stars Supernovae The Universe Keep Exploring Discover More Topics From Hubble Hubble Space Telescope Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe. Discovering a Runaway Universe Our cosmos is growing, and that expansion rate is accelerating. Hubble Constant and Tension Refining the expansion rate of the universe, called the Hubble Constant, brought new mysteries. Hubble’s Galaxies Explore an assortment of galaxies with Hubble.",
+    "summary": "NASA’s Hubble Catches an Exploding Star.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/17/2026 5:42:28",
+    "author": "NASA News",
+    "isFeatured": false,
+    "sourceUrl": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/"
+  },
+  {
+    "id": "BLOG-20261216-312",
+    "title": "New AI @ Work Series Launches to Guide Enterprises in AI Integration",
+    "slug": "new-ai-work-series-launches-to-guide-enterprises-in-ai-integration",
+    "content": "Introducing AI @ Work\n\nFor more than 125 years, the publication has reported on how technology reshapes the world, with recent coverage focusing on artificial intelligence. In January, the outlet will launch a new series, AI @ Work, designed to help readers bring advanced AI into their enterprises and daily work routines.\n\nAI @ Work will feature stories from the front lines of business transformation. The series will interview leaders who have successfully integrated AI into their workplaces, provide case studies, explainers, and practical advice to support decision‑making, and examine new tools and products that can be added to existing systems. It will also include cautionary accounts of failed pilots, excessive tokenization, and runaway agents, offering readers lessons to avoid similar pitfalls.\n\nThe publication highlights its history of early AI reporting, noting first coverage of OpenAI’s mission drift, pioneering work on AI energy consumption, early identification of coding applications, data‑center backlash, world‑model importance, and China’s open‑source models. It intends to bring that same forward‑looking spirit to AI @ Work, acknowledging that AI is now mainstream and transforming enterprises of all sizes. The series will address emerging questions about budgets, compliance, productivity, security, hiring, and the nature of work itself.\n\nReaders can sign up to receive the launch announcement and stay informed about AI @ Work’s upcoming content.",
+    "summary": "The outlet is launching a new series called AI @ Work in January to help readers integrate AI into their workplaces with case studies, explainers, and advice from leaders. The series will cover new tools, products, and cautionary stories, and will feature insights from executives, economists, and educators about the future of AI in business.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/17/2026 5:42:13",
+    "author": "MIT Tech Review",
+    "isFeatured": false,
+    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153290/introducing-ai-work/"
+  },
+  {
+    "id": "BLOG-20261216-310",
+    "title": "Enterprise IT shifts to hybrid computing to keep critical systems on‑prem",
+    "slug": "enterprise-it-shifts-to-hybrid-computing-to-keep-critical-systems-on-prem",
+    "content": "For fifteen years, the prevailing philosophy in enterprise IT was a cloud‑first approach, with new workloads expected to move to public clouds unless a clear exception existed. Recent shifts in that mindset are prompting IT leaders to reconsider the placement of key business‑critical systems, favoring closer proximity to internal data centers. Gartner has identified hybrid computing as the top trend reshaping enterprise infrastructure and operations in 2026 and projects that by 2027 half of critical enterprise applications will operate outside centralized public cloud environments.\n\nThe primary drivers of this shift include the rise of artificial intelligence, data sovereignty and regulatory requirements, and a growing emphasis on cyber resilience. Ransomware and other attacks have pushed companies to prioritize business continuity, leading them to value environments where they can tightly control access and rapidly restore operations. Modern on‑prem environments differ from the isolated setups of the mid‑2010s; hybrid architectures now integrate directly with public cloud services and are often managed through the same tooling.\n\nAs organizations decide where each workload belongs—based on economics, performance, governance, and resilience—Hitachi Vantara’s chief product officer, Octavian Tanase, notes that the industry is entering a new era of infrastructure planning. He emphasizes that the most effective approach is a workload‑smart, data‑aware, resilient‑by‑design, built‑to‑be‑trusted hybrid infrastructure. The report, produced by Insights, MIT Technology Review’s custom content arm, was researched and written by humans with limited AI support under human oversight.",
+    "summary": "Enterprise IT leaders are shifting from a cloud‑first strategy to hybrid computing, with Gartner predicting that by 2027 half of critical applications will operate outside centralized public clouds. Octavian Tanase, chief product officer at Hitachi Vantara, says this move is driven by AI, data sovereignty, regulatory requirements, and cyber resilience.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/17/2026 5:42:04",
+    "author": "MIT Tech Review",
+    "isFeatured": false,
+    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/"
+  },
+  {
+    "id": "BLOG-20261216-309",
+    "title": "Cloudflare Finds Bots Outnumber Humans on the Internet for First Time",
+    "slug": "cloudflare-finds-bots-outnumber-humans-on-the-internet-for-first-time",
+    "content": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s browsing history. Cloudflare operates one of the world’s largest content delivery networks, and its position between web users and websites gives the company a unique vantage point to survey who’s looking at what online. “By virtue of having a global network and facilitating 20% of the internet’s traffic, we do just end up seeing a lot of signals of human attention,” says Lai Yi Ohlsen, head of Cloudflare Radar. The primacy of the internet’s bot army is just one of the review’s findings about how the web is changing. Read on to find out which viral trends really did go global, and what one thing actually got people to stop browsing for a few minutes. Send in the bots Cloudflare first revealed over the summer that, according to its own bot detection algorithm, about three in five HTTP requests were coming from bots rather than humans. The largest identifiable subset of those bots actually came from Google, which still operates a search engine somewhere underneath all those AI features, and uses search crawlers to index websites as it has done for decades. But its share of traffic (among web crawlers that identify themselves) fell from 37% in January to 26% in November, as bot traffic from OpenAI and Apple shot up. Cloudflare says that when it grouped the bots by their purpose, a striking trend emerged: Search crawlers have almost been overtaken by bots trawling the web for data to train AI models. Human traffic also increased, so it’s not as if people are being replaced by bots online. And in fact, as the use of AI agents increases, it’s possible that a lot of that bot traffic is being conducted on behalf of a human anyway. Instead of one person going to five websites when booking a holiday, it’ll be a thousand bots scouring the web for cheap hotels. “Bots are not just bad or good, but increasingly people are wanting them to act on behalf of humans, for things that humans would do,” says Ohlsen. More and more of those agents are operated by Anthropic: Claude overtook ChatGPT in September, and has accounted for an average of 50% of AI agent requests in the last quarter of the year so far. The real world still matters To judge from web traffic, the biggest story in the world this year was the never-ending soap opera that is the US government. Cloudflare tried to identify 2026’s biggest news moments by tracking how the volume of human HTTP requests to news websites worldwide against the same time slot varied from week to week, looking for the biggest spikes. It found that on November 4, as early results showed the Democrats taking back both the House and the Senate in the previous day’s election, traffic to news sites almost doubled—rising 94.7% above normal. Six of the other nine biggest moments were tied to the war in Iran. The conflict’s progression was reflected in people’s web visits: At first they turned to Al Jazeera and FlightRadar in search of information on travel disruption, then to sites that tracked the price of oil and gold, and then finally to travel sites like Booking. Com as flights resumed. Conversely, there was a rare lull in internet traffic on August 12, when a solar eclipse crossed much of Europe, with the line of totality passing through Iceland, Spain, and Portugal. Internet traffic dropped by 29% in Portugal, 36% in Spain, and 47% in Iceland. “That’s just purely from people going outside and looking — hopefully not directly at the sun — but not at their devices,” says Ohlsen. Cultural moments also shaped web traffic—Cloudflare was able to track the midnight release of Grand Theft Auto VI as it moved eclipse-like across time zones, causing spikes in visits to PlayStation’s download servers. And a fad for asking ChatGPT to “create a caricature of me and my job based on everything you know about me” trended in 210 locations around the world. The internet is still being reshaped Even decades into its life, the internet is still being reshaped—and not necessarily in a good way. On the plus side, Cloudflare’s data shows web access pushing into new areas, as better infrastructure and more competition arrive in remote islands or places where the state previously had a monopoly. Elon Musk’s Starlink is now one of the five largest web providers in 114 countries and territories, up from 84 at the start of 2026. But while that has democratized access, the diversity of the web has taken a hit. Cloudflare found that of the tens of thousands of networks on the internet, only around 90 carry half of all connection requests, because platforms like Amazon Web Services are gobbling up more market share. That could have some positive impacts in terms of coordination and the ease of rolling out security upgrades—Cloudflare’s data shows that a significant and growing portion of web traffic is now protected by post-quantum encryption standards. But as we’ve seen recently, it also means that a problem at one of these providers—or indeed an issue with Cloudflare itself—can take out vast chunks of the web at once.",
+    "summary": "Cloudflare's yearly review shows that bots now outnumber humans for the first time, with about 60% of HTTP requests coming from bots. The review also notes that search crawler traffic fell while AI training bots from OpenAI and Apple increased, and that human traffic rose alongside bot activity.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/17/2026 5:41:59",
+    "author": "MIT Tech Review",
+    "isFeatured": false,
+    "sourceUrl": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+  },
+  {
     "id": "BLOG-20261216-304",
     "title": "Argentina and US Sign Technology Prosperity Deal Focused on AI, Minerals, Space",
     "slug": "argentina-and-us-sign-technology-prosperity-deal-focused-on-ai-minerals-space",
@@ -6446,57 +6498,5 @@
     "author": "NPR Politics",
     "isFeatured": false,
     "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors"
-  },
-  {
-    "id": "BLOG-20261213-091",
-    "title": "Alexandria Ocasio-Cortez's Senate bid seen as unsurprising by reporters",
-    "slug": "alexandria-ocasio-cortez-s-senate-bid-seen-as-unsurprising-by-reporters",
-    "content": "NPR host Felix Contreras interviewed political reporters—including Sabrina Rodriguez of the Wall Street Journal and Holly Otterbein of Axios—about the impact of Alexandria Ocasio‑Cortez’s Senate bid. The discussion highlighted that her candidacy was not unexpected to observers following her political trajectory.",
-    "summary": "NPR's Felix Contreras interviewed political reporters about Alexandria Ocasio-Cortez's Senate bid. The discussion featured Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios and noted the bid did not come as a surprise to those watching.",
-    "category": "Politics",
-    "categorySlug": "politics",
-    "publishedAt": "12/13/2026 14:12:42",
-    "author": "NPR Politics",
-    "isFeatured": false,
-    "sourceUrl": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching"
-  },
-  {
-    "id": "BLOG-20261213-089",
-    "title": "Influencer Gaz Oakley quits vegan label, sparks backlash from vegans",
-    "slug": "influencer-gaz-oakley-quits-vegan-label-sparks-backlash-from-vegans",
-    "content": "The plant-based movement has stalled and now some proponents are asking if there’s a better way to change minds – one that might involve working with the very industry they want to abolish In May, influencer Gaz Oakley announced that he was no longer vegan. Since launching his Instagram feed, avantgardevegan, a decade earlier, the toned, twinkly-eyed chef had become a posterboy for vegan living at its most seductive, amassing 1.7 million followers who guzzled his aspirational plant-based content. When Oakley moved to rural Wales during the pandemic, he embraced a closer relationship with the origins of his food. He shared his adventures in growing vegetables, foraging and self-sufficiency – so far, so plant-based. But speaking on a wellbeing podcast, he painted a picture of a life that, though wholesome, wasn’t vegan: he kept rescue chickens for eggs, used honey in his cooking and was interested in eating “invasive species” such as crayfish, venison and pigeon. “I stopped defining myself as vegan,” he later said, “because the black and white rules no longer aligned with [the] lifestyle I was building.” The backlash from vegans ran from disappointed to a vicious sense of betrayal. Reddit comments questioned Oakley’s rationale, from the “vague, non-specific health issues that were magically cured overnight by adding ‘small amounts’ of eggs and fish” to his idea of eating “invasive species” – would this extend to feral cats or foxes? He was “a tiny photogenic moron” who had used the vegan label “to get views”. “Veganism isn’t a diet,” one commentator wrote, a view echoed by prominent activist Ed Winters (known online as Earthling Ed ) in his Substack response to the furore. By rejecting the “vegan label”, Winters argued, Oakley had fundamentally misunderstood veganism itself: “[It] is not a label for us, it’s an ethical position for the animals.”",
-    "summary": "Influencer Gaz Oakley quits vegan label, sparks backlash from vegans.",
-    "category": "Environment",
-    "categorySlug": "environment",
-    "publishedAt": "12/13/2026 14:12:35",
-    "author": "Guardian Environment",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/lifeandstyle/2026/dec/12/salmon-lice-steak-offsetting-saving-abattoirs-new-vegan-tactics"
-  },
-  {
-    "id": "BLOG-20261213-088",
-    "title": "Bandit crisis drives birds northward in Nigeria, stripping crops and worsening food insecurity",
-    "slug": "bandit-crisis-drives-birds-northward-in-nigeria-stripping-crops-and-worsening-fo",
-    "content": "As farms are abandoned due to the bandit crisis, huge flocks of birds have moved north in search of crops, pushing parts of the country into acute food insecurity In the early hours of an October morning, Jibrin Inusa, 45, strolls through the rows of rice plants on his farm in Gurdo, a farming community in Kano state, northern Nigeria. The thriving crops provide a sharp contrast with his land eight months ago. It was a Friday morning when he set out alongside his labourers to harvest the ripe crops, only to see huge flocks of birds take flight as they arrived.",
-    "summary": "Bandit crisis drives birds northward in Nigeria, stripping crops and worsening food insecurity.",
-    "category": "Environment",
-    "categorySlug": "environment",
-    "publishedAt": "12/13/2026 14:12:29",
-    "author": "Guardian Environment",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity"
-  },
-  {
-    "id": "BLOG-20261213-087",
-    "title": "Sam Green's live documentary \"Trees\" to premiere at Barbican on Dec 14",
-    "slug": "sam-green-s-live-documentary-trees-to-premiere-at-barbican-on-dec-14",
-    "content": "Oscar‑nominated director Sam Green says hugging a tree on a New York street after his brother’s death set him on a path that eventually brought him to Dame Judi Dench’s garden and a live‑cinema project. The project, titled Trees, will be presented as a live documentary performance.\n\nThe film showcases an ancient pine in Japan that grows horizontally on dozens of props, a jacaranda blooming purple on a Hollywood intersection, a tree in Venice that houses a library, a Latvian oak that has existed in five countries in a contested European region, and a tree in Judi Dench’s garden named Peter Bowles. These trees and their human connections will screen at the Barbican on 14 December for the world‑premiere live performance.",
-    "summary": "Sam Green's live documentary \"Trees\" to premiere at Barbican on Dec 14.",
-    "category": "Environment",
-    "categorySlug": "environment",
-    "publishedAt": "12/13/2026 14:12:22",
-    "author": "Guardian Environment",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/film/2026/dec/13/sam-green-on-his-live-documentary-trees"
   }
 ]
