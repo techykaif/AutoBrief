@@ -1,5 +1,57 @@
 [
   {
+    "id": "BLOG-20261213-198",
+    "title": "Google launches Nano Banana 3 image model enabling precise lighting and text edits",
+    "slug": "google-launches-nano-banana-3-image-model-enabling-precise-lighting-and-text-edi",
+    "content": "Google’s newest image model, Nano Banana 3, lets users adjust lighting, separate layers and edit text with surgical precision, according to a recent trial. The tool’s capabilities reportedly make synthetic tweaks easier to present as authentic visuals.",
+    "summary": "Google’s latest image model, Nano Banana 3, lets users adjust lighting, separate layers, and edit text with surgical precision. The tool makes it easier than ever to pass off synthetic tweaks as the real thing.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/14/2026 5:41:57",
+    "author": "Wired",
+    "isFeatured": false,
+    "sourceUrl": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+  },
+  {
+    "id": "BLOG-20261213-196",
+    "title": "Rocco Essential Fridge Review Highlights New Model’s Design and Smart Tech Limits",
+    "slug": "rocco-essential-fridge-review-highlights-new-model-s-design-and-smart-tech-limit",
+    "content": "Rocco Essential’s new, lower-priced beverage fridge offers an attractive design and improvements to basic features. However, the review notes that the unit’s smart technology fails to accurately track drinks, leaving a gap in its overall functionality.",
+    "summary": "The brand’s new, less expensive beverage fridge looks great and improves on some basics. The reviewer wishes its smart technology could more accurately track drinks.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/14/2026 5:33:09",
+    "author": "Wired",
+    "isFeatured": false,
+    "sourceUrl": "https://www.wired.com/review/rocco-essential-fridge/"
+  },
+  {
+    "id": "BLOG-20261213-194",
+    "title": "Tech parent tests DJI Osmo Pocket 4P, 3 and Insta360 Luna Ultra at ballet recital",
+    "slug": "tech-parent-tests-dji-osmo-pocket-4p-3-and-insta360-luna-ultra-at-ballet-recital",
+    "content": "From left to right: The DJI Osmo Pocket 4P, DJI Osmo Pocket 3, and Insta360 Luna Ultra. Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly lit auditorium? I'd never gotten any decent video in this room with my DJI Osmo Pocket 3, since most seats are too far away from the dancers, and too many other parents' heads are in the way. Usually, my wife gets the best footage by rushing the stage with her iPhone. But with the new zoom lenses, low-light performance, and face-tracking prowess of the new DJI Osmo Pocket 4P and Insta360 Luna Ultra, I figured one of these two c …",
+    "summary": "From left to right: The DJI Osmo Pocket 4P, DJI Osmo Pocket 3, and Insta360 Luna Ultra. Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/14/2026 5:33:00",
+    "author": "The Verge",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins"
+  },
+  {
+    "id": "BLOG-20261213-193",
+    "title": "Boox Picco E-Reader Wins Tiny Market Over Xteink",
+    "slug": "boox-picco-e-reader-wins-tiny-market-over-xteink",
+    "content": "Boox has released the Picco, a phone-sized e-reader designed to compete with Xteink’s popular pocketable devices. The new model trades the Android system found in Boox’s previous Palma for simplified software that prioritizes reading over replicating smartphone functionality. Priced at $109.99, the Picco is slightly more expensive than Xteink’s $99 X4 Pro, but Boox positions it as a more premium alternative with a focus on hardware quality and user-friendly software.\n\nThe hardware distinguishes the Picco from Xteink’s all-plastic designs through the use of an aluminum frame, anti-glare glass screen cover, and a two-tone back panel with textured grip. The device features a 3.97-inch, 800 x 480 E Ink display with a 235PPI resolution, which is slightly smaller than the X4 Pro’s screen but offers comparable sharpness. Physical controls include metal buttons for power and page-turning, along with a \"Function Switch\" slider that can toggle the backlight or invert the display for low-light reading. While the X4 Pro offers brighter maximum lighting, the Picco provides more even illumination with a warmer color temperature, though it lacks automatic brightness adjustments and scheduling features.\n\nSoftware is a key differentiator, as Boox utilizes a customized version of CrossPoint Reader rather than developing its own system from scratch. This approach addresses common complaints about the unpolished software on Xteink devices. The interface features a scrollable cover view on the home screen and includes basic applications such as reading stats, a Pomodoro timer, and a to-do list. Navigation relies on an onscreen home button and gestures, such as swiping up to return home or swiping in from the edges to access menus.\n\nInitially, transferring DRM-free ebooks required using the Boox Tiles mobile app or website to convert files to the OPUB format, a process that limited access to online bookstores and libraries. However, a firmware update released in mid-November added native EPUB support, allowing users to copy EPUB files directly to the device via Wi-Fi or USB-C. Other document formats like MOBI, TXT, and AZW3 still require conversion through the Boox Tiles services.\n\nDespite these improvements, the Picco lacks features common on larger e-readers, including on-device bookstore access, cross-device reading progress syncing, dictionaries, and text highlighting. The interface may also exhibit occasional usability quirks due to limited processing power. The device is best viewed as a portable sidekick for Kindle or Kobo users, offering a distraction-free reading experience that is easier to carry than larger e-readers.",
+    "summary": "Boox Picco E-Reader Wins Tiny Market Over Xteink.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/14/2026 5:32:54",
+    "author": "The Verge",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on"
+  },
+  {
     "id": "BLOG-20261213-192",
     "title": "Sega launches poll for fans to pick classic franchise for 2027 lineup",
     "slug": "sega-launches-poll-for-fans-to-pick-classic-franchise-for-2027-lineup",
