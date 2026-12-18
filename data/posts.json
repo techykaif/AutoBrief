@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261218-125",
+    "title": "FDA approves Galleri blood test that claims to detect over 50 cancers",
+    "slug": "fda-approves-galleri-blood-test-that-claims-to-detect-over-50-cancers",
+    "content": "The FDA has approved the Galleri test, developed by biotech company GRAIL, as the first blood test capable of screening for over 50 cancers in a single draw before symptoms appear. This development is compared to the defunct Theranos company’s claims of running multiple lab tests from one drop of blood. However, the article notes that caveats regarding the test’s effectiveness remain.",
+    "summary": "The Galleri test, developed by GRAIL, claims to screen for more than 50 cancers in a single blood draw before symptoms appear. The FDA has approved the test, but concerns about its effectiveness remain.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/18/2026 7:01:53",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-fda-blood-cancers-caveats-effectiveness.html"
+  },
+  {
     "id": "BLOG-20261218-119",
     "title": "Taking quantum computing from lab into industry",
     "slug": "taking-quantum-computing-from-lab-into-industry",
@@ -6485,18 +6498,5 @@
     "author": "France 24",
     "isFeatured": false,
     "sourceUrl": "https://www.france24.com/en/video/20261214-thousands-dress-as-santa-claus-for-charity-runs-around-the-world"
-  },
-  {
-    "id": "BLOG-20261214-041",
-    "title": "French PM Sébastien Lecornu faces four new no‑confidence votes over 2027 budget",
-    "slug": "french-pm-s-bastien-lecornu-faces-four-new-no-confidence-votes-over-2027-budget",
-    "content": "French Prime Minister Sébastien Lecornu faced four new no‑confidence votes on Monday as he pressed ahead with a plan to force a 2027 budget through a hung parliament by the end of the year.  He is under considerable pressure to adopt the spending plan before the Christmas holidays, which begin at the end of the week, and the effort comes ahead of next year’s presidential election to replace President Emmanuel Macron.  The report was filed by FRANCE 24’s James André from the French National Assembly in Paris.",
-    "summary": "French Prime Minister Sébastien Lecornu faced four new no‑confidence votes on Monday as he pushed to force a 2027 budget through a hung parliament by year‑end. He is under pressure to pass the spending plan before the Christmas holidays, ahead of next year’s presidential election to replace centre‑right President Emmanuel Macron.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/14/2026 19:42:01",
-    "author": "France 24",
-    "isFeatured": false,
-    "sourceUrl": "https://www.france24.com/en/video/20261214-french-pm-faces-new-confidence-votes-in-budget-battle"
   }
 ]
