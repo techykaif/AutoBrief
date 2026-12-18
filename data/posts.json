@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261218-463",
+    "title": "AT&T to Pay $59M to 43 States Over Data Breach Lawsuits",
+    "slug": "at-t-to-pay-59m-to-43-states-over-data-breach-lawsuits",
+    "content": "AT&T has agreed to a $59 million settlement with 43 state attorneys general to resolve lawsuits alleging the company failed to protect customer information after two major data breaches. The legal actions, led by Maryland, New York, Texas, and Illinois, claimed the breaches exposed sensitive data, including Social Security numbers and personal logs.",
+    "summary": "AT&T agreed to pay $59 million to 43 state attorneys general for alleged failures to protect customer data after two major breaches. The lawsuits, led by Maryland, New York, Texas and Illinois, alleged that the breaches exposed Social Security numbers and personal logs.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/18/2026 19:02:28",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/regulation/court-battles/6289030-att-data-breach-settlement/"
+  },
+  {
     "id": "BLOG-20261218-423",
     "title": "Researchers design compact electron spectrometer with 50‑fold energy reduction lens",
     "slug": "researchers-design-compact-electron-spectrometer-with-50-fold-energy-reduction-l",
@@ -6485,18 +6498,5 @@
     "author": "Guardian Environment",
     "isFeatured": false,
     "sourceUrl": "https://www.theguardian.com/environment/2026/dec/14/cyclone-kaani-maldives-storm-weather-tracker"
-  },
-  {
-    "id": "BLOG-20261214-116",
-    "title": "Bipartisan American Affordability and Jobs Act to Fast-Track US Pipeline Projects",
-    "slug": "bipartisan-american-affordability-and-jobs-act-to-fast-track-us-pipeline-project",
-    "content": "A new permitting law, the Bipartisan American Affordability and Jobs Act, is set to fast‑track the construction of fossil‑fuel pipelines across the United States. Climate advocates have warned that the law will make it easier to build pipelines and could revive projects that faced strong public opposition.\n\nThe Act could facilitate the Mountain Valley pipeline expansion in West Virginia, the Constitution pipeline in New York, and may even allow the Keystone XL pipeline to be resurrected along a different route. Environmental groups have expressed alarm at the potential acceleration of these controversial projects.",
-    "summary": "Bipartisan American Affordability and Jobs Act to Fast-Track US Pipeline Projects.",
-    "category": "Environment",
-    "categorySlug": "environment",
-    "publishedAt": "12/14/2026 20:14:16",
-    "author": "Guardian Environment",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/environment/2026/dec/14/baaja-law-gas-pipeline-permits"
   }
 ]
