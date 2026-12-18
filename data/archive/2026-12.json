@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261214-068",
+    "title": "Show HN: Clackety adds mechanical keyboard sounds to web pages",
+    "slug": "show-hn-clackety-adds-mechanical-keyboard-sounds-to-web-pages",
+    "content": "A developer introduced Clackety, a tool that generates mechanical keyboard sounds for web applications. The creator initially used the tool in Classy MD and plans to reuse it in other projects. While describing the feature as silly, the developer noted it helps them maintain focus while writing. The submission received 16 points and six comments on Hacker News.",
+    "summary": "Clackety is a tool that provides mechanical keyboard sounds for the web, announced in a Show HN post. The author first used it on classy.md, and the submission has 16 points and 6 comments.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/14/2026 19:52:28",
+    "author": "Hacker News",
+    "isFeatured": false,
+    "sourceUrl": "https://clackety.hunvreus.workers.dev/"
+  },
+  {
     "id": "BLOG-20261214-067",
     "title": "Brox pays doctors $500 an hour to train AI clones for pharma market research",
     "slug": "brox-pays-doctors-500-an-hour-to-train-ai-clones-for-pharma-market-research",

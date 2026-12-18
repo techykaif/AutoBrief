@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261218-275",
+    "title": "Mistral releases two open-weight models to challenge China's AI dominance",
+    "slug": "mistral-releases-two-open-weight-models-to-challenge-china-s-ai-dominance",
+    "content": "French AI startup Mistral has released two smaller, open-weight models designed to rival Chinese competitors in performance and efficiency. The company aims to use these new releases to challenge China’s dominance in the open AI sector while positioning itself at the forefront of the AI industry.",
+    "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors. The company aims to lead the AI frontier by matching performance and efficiency against these rivals.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/18/2026 11:42:02",
+    "author": "TechCrunch",
+    "isFeatured": false,
+    "sourceUrl": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+  },
+  {
     "id": "BLOG-20261218-264",
     "title": "US Congress overrides Trump veto to block release of remaining Epstein files",
     "slug": "us-congress-overrides-trump-veto-to-block-release-of-remaining-epstein-files",
@@ -6485,18 +6498,5 @@
     "author": "NASA News",
     "isFeatured": false,
     "sourceUrl": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
-  },
-  {
-    "id": "BLOG-20261214-068",
-    "title": "Show HN: Clackety adds mechanical keyboard sounds to web pages",
-    "slug": "show-hn-clackety-adds-mechanical-keyboard-sounds-to-web-pages",
-    "content": "A developer introduced Clackety, a tool that generates mechanical keyboard sounds for web applications. The creator initially used the tool in Classy MD and plans to reuse it in other projects. While describing the feature as silly, the developer noted it helps them maintain focus while writing. The submission received 16 points and six comments on Hacker News.",
-    "summary": "Clackety is a tool that provides mechanical keyboard sounds for the web, announced in a Show HN post. The author first used it on classy.md, and the submission has 16 points and 6 comments.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/14/2026 19:52:28",
-    "author": "Hacker News",
-    "isFeatured": false,
-    "sourceUrl": "https://clackety.hunvreus.workers.dev/"
   }
 ]
