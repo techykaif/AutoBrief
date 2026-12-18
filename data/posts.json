@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261218-293",
+    "title": "Whiteboard launches visual code review tool for large pull requests",
+    "slug": "whiteboard-launches-visual-code-review-tool-for-large-pull-requests",
+    "content": "Hello, we're the co-founders of Whiteboard, a tool which turns pull requests into visually rich, interactive RFCs. It's similar to internal code review tools at Anthropic [1]. Each Whiteboard starts with videos and diagrams focusing on software architecture. You can click each diagram to zoom down to the actual line-by-line diff, like you might do on a map. Since it's quite a visual tool, our website has a bunch of examples you can peruse: https://whiteboard. Build. We built Whiteboard for ourselves. Despite using AI coding and code review tools, like CodeRabbit or Greptile, we still found it difficult to pass Mitchell Hashimoto's \"whiteboard test\": could you sit down, whiteboard out your system, and defend its design decisions [2]? To solve this problem, we previously built an open-source desktop app [3] to help developers understand their AI-generated code. We discovered that a lot of folks were using it to understand their coworker's changes instead, including changes from less technical teammates like FDEs and PMs. So we rebuilt Whiteboard as a multiplayer tool in the cloud. Instead of a vanilla 'git push', your agent uses the whiteboard CLI or MCP to push up agent traces and verification evidence alongside code. Then, you can watch your agent use our APIs to sketch out an interactive walkthrough to describe its work, or you can use our hosted agent to build the walkthrough for you. There are a few rules that govern this process: 1. When agents create diagrams and animations in Whiteboard, they must link it to the code underneath 2. When making claims about requirements or design decisions, agents need to link sources of evidence, like the specific instructions you gave them in a session Developers at companies like Brilliant and Fieldguide are using Whiteboard where traditional code review processes don't scale (in our experience). Here are some examples: 1. Connecting user impact to code : you can scrub through a video of a user interacting with your app and follow the corresponding codepaths through your codebase, from frontend to backend [4] 2. Process contributions from non-technical teammates : as PMs, FDEs, and sales start shipping code, engineers use Whiteboard to understand what changed and why. 3. Stay on top of changes to your codebase as it evolves quickly : some folks use Whiteboards as living documentation. Others periodically generate a Whiteboard “digest” covering everything that's changed in their codebase since they last looked Try it out! It's a work in progress, so any feedback is appreciated. You can sign in to Whiteboard with Github and it supports all of the usual flows you're used to (commenting, approving, etc.). It supports auth via Github app or via individual token, so you can still use Whiteboard even if your team doesn't yet. To get it working on your own repo, start at our website ( https://whiteboard. Build ) or quickstart ( https://docs. Whiteboard. Build/quick-start ). Looking forward to your comments and thoughts! [1] https://www. Anthropic. Com/research/redesigning-source-contro... (specifically 'Antique') [2] https://x. Com/mitchellh/status/2100249348345057389? A=nbbrCAg... [3] https://news. Ycombinator. Com/item? Id=49833867 + https://github. Com/devdotfast/whiteboard [4] https://whiteboard. Build/#features/verification Comments URL: https://news. Ycombinator. Com/item? Id=50941287 Points: 46 # Comments: 18",
+    "summary": "The co‑founders introduced Whiteboard, a cloud‑based tool that turns pull requests into visually rich, interactive RFCs with videos, diagrams and line‑by‑line diffs. Developers at companies such as Brilliant and Fieldguide are using it, and it supports GitHub authentication, commenting and approving flows.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/18/2026 11:51:58",
+    "author": "Hacker News",
+    "isFeatured": false,
+    "sourceUrl": "https://whiteboard.build/"
+  },
+  {
     "id": "BLOG-20261218-275",
     "title": "Mistral releases two open-weight models to challenge China's AI dominance",
     "slug": "mistral-releases-two-open-weight-models-to-challenge-china-s-ai-dominance",
@@ -6485,18 +6498,5 @@
     "author": "NASA News",
     "isFeatured": false,
     "sourceUrl": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/"
-  },
-  {
-    "id": "BLOG-20261214-071",
-    "title": "APOD December 14 2026 features Wings of the Seagull Nebula",
-    "slug": "apod-december-14-2026-features-wings-of-the-seagull-nebula",
-    "content": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Wings of the Seagull Nebula Explanation: This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, and prominent in many other images of the Seagull Nebula. Dubbed Sh2-296, these wings are thought to be part of a star-forming collision between a wall of existing gas and an expanding shockwave driven by supernovas that occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the full Moon. They are colored red from the glow of hydrogen gas. These wings were likely caused by an older and now fading shockwave driven by supernova s that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller: Thor’s Helmet. Tomorrow’s picture: Open Space Date: December 14, 2026 Credit & Copyright: Yaguang Wan Authors & editors: Robert Nemiroff, Jerry Bonnell, Cecilia Chirenti, Keighley Rockcliffe A service of: ASD at NASA / GSFC, NASA Science Activation & Michigan Tech. U. Random APOD Generator Yesterday’s Image APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes Tomorrow’s Image",
-    "summary": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/14/2026 19:52:37",
-    "author": "NASA News",
-    "isFeatured": false,
-    "sourceUrl": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/"
   }
 ]
