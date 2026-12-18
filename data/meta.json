@@ -1,7 +1,7 @@
 {
-  "totalPosts": 52556,
+  "totalPosts": 52557,
   "recentCount": 500,
-  "archivedCount": 52056,
+  "archivedCount": 52057,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -55,7 +55,7 @@
     {
       "name": "Environment",
       "slug": "environment",
-      "count": 824
+      "count": 825
     },
     {
       "name": "Space",
@@ -65,6 +65,6 @@
   ],
   "todayArticles": 0,
   "weekArticles": 1031,
-  "lastUpdated": "12/18/2026 7:01:53",
-  "generatedAt": "2026-12-18T01:33:02.109Z"
+  "lastUpdated": "12/18/2026 7:21:57",
+  "generatedAt": "2026-12-18T01:53:25.960Z"
 }
