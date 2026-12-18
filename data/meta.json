@@ -1,7 +1,7 @@
 {
-  "totalPosts": 52636,
+  "totalPosts": 52637,
   "recentCount": 500,
-  "archivedCount": 52136,
+  "archivedCount": 52137,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -35,7 +35,7 @@
     {
       "name": "Sports",
       "slug": "sports",
-      "count": 5111
+      "count": 5112
     },
     {
       "name": "Health",
@@ -63,8 +63,8 @@
       "count": 772
     }
   ],
-  "todayArticles": 121,
-  "weekArticles": 1152,
-  "lastUpdated": "12/18/2026 23:42:26",
-  "generatedAt": "2026-12-18T18:14:04.063Z"
+  "todayArticles": 133,
+  "weekArticles": 1164,
+  "lastUpdated": "12/19/2026 0:32:04",
+  "generatedAt": "2026-12-18T19:03:48.825Z"
 }
