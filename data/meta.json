@@ -1,7 +1,7 @@
 {
-  "totalPosts": 52775,
+  "totalPosts": 52781,
   "recentCount": 500,
-  "archivedCount": 52275,
+  "archivedCount": 52281,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -25,12 +25,12 @@
     {
       "name": "Science",
       "slug": "science",
-      "count": 7046
+      "count": 7050
     },
     {
       "name": "Politics",
       "slug": "politics",
-      "count": 5283
+      "count": 5285
     },
     {
       "name": "Sports",
@@ -63,8 +63,8 @@
       "count": 772
     }
   ],
-  "todayArticles": 116,
-  "weekArticles": 1147,
-  "lastUpdated": "12/20/2026 5:02:52",
-  "generatedAt": "2026-12-19T23:33:50.092Z"
+  "todayArticles": 117,
+  "weekArticles": 1148,
+  "lastUpdated": "12/20/2026 5:12:25",
+  "generatedAt": "2026-12-19T23:43:19.885Z"
 }
