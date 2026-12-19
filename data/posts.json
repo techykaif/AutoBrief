@@ -1,5 +1,57 @@
 [
   {
+    "id": "BLOG-20261219-378",
+    "title": "User Alleges LinkedIn Used Fake Service Requests To Sell Premium Subscriptions",
+    "slug": "user-alleges-linkedin-used-fake-service-requests-to-sell-premium-subscriptions",
+    "content": "A user posted on Hacker News alleging that LinkedIn is using deceptive practices to sell its premium subscription. The poster, who offers professional services on their profile, stated that LinkedIn recently restricted the visibility of service request queues to premium users only, while still sending notifications with the names and details of requesters. The user claimed that once a request is made, direct contact is blocked unless a premium subscription is active.\n\nAfter receiving multiple service requests in a single week, the user purchased the highest tier of LinkedIn’s premium package. Immediately after payment, the user’s request list disappeared, and LinkedIn displayed no record of the previous requests. The user reported that attempting to downgrade or upgrade plans did not restore the list. Citing discussions on Reddit, the user compared this to a dating site tactic where blurred profiles of non-existent users are shown to encourage upgrades.\n\nThe user described the experience as fraud, noting that the promised list of contacts was never delivered. Attempts to resolve the issue through LinkedIn’s support channels were unsuccessful; the user reported that the AI chat refused to escalate to a human, and the refund process initially triggered an error requiring a phone call. The user subsequently contacted their credit card company to initiate a chargeback for fraud, providing evidence of the discrepancy.\n\nFollowing the chargeback process, LinkedIn support eventually contacted the user. After attempting to upsell additional services, LinkedIn offered a refund. The user cancelled the subscription and shared the account as a warning to others considering LinkedIn’s premium offerings.",
+    "summary": "A user claims LinkedIn displayed service requests that disappeared immediately after they paid for a premium subscription, describing the tactic as fraud. The user initiated a credit card chargeback and eventually received a refund from LinkedIn support after attempting to contact customer service.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/20/2026 2:12:11",
+    "author": "Hacker News",
+    "isFeatured": false,
+    "sourceUrl": "https://news.ycombinator.com/item?id=50968901"
+  },
+  {
+    "id": "BLOG-20261219-375",
+    "title": "France deploys heavy security for protests during Christmas shopping",
+    "slug": "france-deploys-heavy-security-for-protests-during-christmas-shopping",
+    "content": "France is deploying heavy security on Saturday to manage a new day of protests during the final weekend of Christmas shopping. Authorities are taking these measures to prevent a recurrence of the riots and looting that impacted the country two months prior.",
+    "summary": "France is deploying heavy security on Saturday to police a new day of protests. Authorities fear a repeat of the riots and looting that occurred two months ago during the last weekend of Christmas shopping.",
+    "category": "World",
+    "categorySlug": "world",
+    "publishedAt": "12/20/2026 2:12:03",
+    "author": "France 24",
+    "isFeatured": false,
+    "sourceUrl": "https://www.france24.com/en/france-faces-a-new-day-of-protests-amid-christmas-shopping-rush"
+  },
+  {
+    "id": "BLOG-20261219-372",
+    "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+    "slug": "hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire",
+    "content": "A senior Hamas official said Saturday that Israel had violated its ceasefire commitments, after Prime Minister Gadi Eisenkot said Friday that Israeli troops would be deployed in the Gaza Strip for \"a very long time\". The ceasefire agreement, reached in October 2025, calls for the disarmament of Hamas to go hand in hand with a gradual withdrawal of the Israeli army from Palestinian territory.",
+    "summary": "A senior Hamas official stated that Israel violated its ceasefire commitments after Prime Minister Gadi Eisenkot announced the long-term deployment of troops in Gaza. The October 2025 agreement requires Hamas disarmament to proceed alongside a gradual Israeli army withdrawal from Palestinian territory.",
+    "category": "World",
+    "categorySlug": "world",
+    "publishedAt": "12/20/2026 2:11:58",
+    "author": "France 24",
+    "isFeatured": false,
+    "sourceUrl": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire"
+  },
+  {
+    "id": "BLOG-20261219-371",
+    "title": "EU chief condemns Russian drone attacks on merchant ships in Romanian waters",
+    "slug": "eu-chief-condemns-russian-drone-attacks-on-merchant-ships-in-romanian-waters",
+    "content": "European Council President Antonio Costa condemned drone attacks on three merchant ships in the Black Sea off Romania’s coast as “reckless” and a serious threat to maritime security. Romanian President Nicusor Dan previously stated that Russia was “without a doubt” responsible for the strikes, which occurred on Friday.",
+    "summary": "European Council president Antonio Costa described drone attacks on three merchant ships in the Black Sea as reckless and a serious threat to maritime security. Romanian President Nicusor Dan stated that Russia was without a doubt behind the Friday strikes.",
+    "category": "World",
+    "categorySlug": "world",
+    "publishedAt": "12/20/2026 2:11:54",
+    "author": "France 24",
+    "isFeatured": false,
+    "sourceUrl": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+  },
+  {
     "id": "BLOG-20261219-369",
     "title": "Nepal and Syria call for UN probe after Israeli strike kills four Nepalese peacekeepers",
     "slug": "nepal-and-syria-call-for-un-probe-after-israeli-strike-kills-four-nepalese-peace",
@@ -6446,57 +6498,5 @@
     "author": "DW World",
     "isFeatured": false,
     "sourceUrl": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": "BLOG-20261216-029",
-    "title": "India and EU to sign historic trade deal as Modi prepares signature",
-    "slug": "india-and-eu-to-sign-historic-trade-deal-as-modi-prepares-signature",
-    "content": "Indian Prime Minister Narendra Modi is scheduled to sign a historic trade deal with the 27‑nation European Union, a pact that could transform how India and Europe conduct business. The agreement raises the question of whether Indian firms can capitalize on the new opportunities it presents.",
-    "summary": "Indian Prime Minister Narendra Modi is set to sign a historic trade deal with the 27‑nation European Union. The agreement could transform how Indian businesses and European companies trade, though firms must decide how to seize the opportunity.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/16/2026 11:02:38",
-    "author": "DW World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.dw.com/en/india-eu-trade-deal-the-real-test-begins-for-indian-firms/a-80229748?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": "BLOG-20261216-028",
-    "title": "Serbia confronts aftermath of Baric blast amid leadership transition",
-    "slug": "serbia-confronts-aftermath-of-baric-blast-amid-leadership-transition",
-    "content": "Saturday’s deadly blast in Baric exposed serious vulnerabilities within Serbia’s defense industry. The incident highlighted gaps in the country’s military infrastructure and readiness.\n\nThe tragedy also underscored the broader challenges Serbia faces, as its longtime rulers have been voted out while the newly elected leaders have yet to assume office.",
-    "summary": "Saturday's deadly blast in Baric exposed vulnerabilities in Serbia's defense industry. The country faces challenges as its longtime rulers have been voted out and new leaders have yet to take power.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/16/2026 11:02:34",
-    "author": "DW World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.dw.com/en/serbia-deals-with-aftermath-of-baric-disaster-in-a-power-vacuum/a-80230013?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": "BLOG-20261216-027",
-    "title": "EU links preferential trade access to human rights, but enforcement doubts remain",
-    "slug": "eu-links-preferential-trade-access-to-human-rights-but-enforcement-doubts-remain",
-    "content": "Brussels is tightening the connection between preferential trade access and human‑rights compliance. The European Union is moving to require that countries seeking favorable trade terms meet international human‑rights standards. However, doubts persist about whether the EU will actually penalize governments that violate those standards.",
-    "summary": "Brussels is strengthening the link between preferential trade access and human rights. Questions remain over its willingness to penalize governments that violate international standards.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/16/2026 11:02:29",
-    "author": "DW World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.dw.com/en/will-tougher-eu-trade-rules-change-southeast-asia/a-80229847?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": "BLOG-20261216-026",
-    "title": "Israel's new PM Eisenkot sparks hopes and reservations in Middle East",
-    "slug": "israel-s-new-pm-eisenkot-sparks-hopes-and-reservations-in-middle-east",
-    "content": "Israel’s newly elected government has sparked interest across the region, with Lebanon and Syria weighing the prospects.  \n\nMorocco has appointed its first ambassador, and Saudi Arabia is facing growing U.S. pressure to normalize ties.",
-    "summary": "Israel's newly elected government has prompted Lebanon and Syria to weigh the prospects of its policies. Meanwhile, Morocco has appointed its first ambassador and Saudi Arabia faces growing US pressure to normalize ties.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/16/2026 11:02:24",
-    "author": "DW World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.dw.com/en/israel-s-new-pm-eisenkot-stirs-hopes-reservations-across-the-region/a-80231995?maca=en-rss-en-world-4025-xml-mrss"
   }
 ]
