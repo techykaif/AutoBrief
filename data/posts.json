@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261219-392",
+    "title": "Poll shows only 18% of Americans satisfied with country's direction amid rising costs",
+    "slug": "poll-shows-only-18-of-americans-satisfied-with-country-s-direction-amid-rising-c",
+    "content": "Recent polling shows that only 18 percent of Americans are satisfied with the country’s direction. The data point to rising costs and eroding social trust as key factors that are fostering a sense of national decline.",
+    "summary": "Recent polling indicates that only 18 percent of Americans are satisfied with the country's direction. Rising costs and eroding social trust contribute to a sense of national decline.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/20/2026 2:22:01",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/opinion/6286833-american-dream-dead/"
+  },
+  {
     "id": "BLOG-20261219-378",
     "title": "User Alleges LinkedIn Used Fake Service Requests To Sell Premium Subscriptions",
     "slug": "user-alleges-linkedin-used-fake-service-requests-to-sell-premium-subscriptions",
@@ -6485,18 +6498,5 @@
     "author": "France 24",
     "isFeatured": false,
     "sourceUrl": "https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican"
-  },
-  {
-    "id": "BLOG-20261216-031",
-    "title": "US Struggles to Block Nvidia AI Chips from Reaching China",
-    "slug": "us-struggles-to-block-nvidia-ai-chips-from-reaching-china",
-    "content": "DW investigates how Nvidia’s advanced AI chips reach China despite U.S. export controls. The report focuses on supply‑chain weaknesses, chip smuggling routes, and Washington’s attempts to restrict remote access to the technology.",
-    "summary": "Nvidia's advanced AI chips reach China despite US export controls. DW examines supply chain weaknesses, chip smuggling, and Washington's efforts to restrict remote access.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/16/2026 11:02:43",
-    "author": "DW World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.dw.com/en/can-the-us-stop-nvidia-s-ai-chips-reaching-china/a-80187471?maca=en-rss-en-world-4025-xml-mrss"
   }
 ]
