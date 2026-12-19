@@ -1,7 +1,7 @@
 {
-  "totalPosts": 52669,
+  "totalPosts": 52678,
   "recentCount": 500,
-  "archivedCount": 52169,
+  "archivedCount": 52178,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -15,7 +15,7 @@
     {
       "name": "World",
       "slug": "world",
-      "count": 17076
+      "count": 17085
     },
     {
       "name": "Technology",
@@ -63,8 +63,8 @@
       "count": 772
     }
   ],
-  "todayArticles": 1,
-  "weekArticles": 1032,
-  "lastUpdated": "12/19/2026 7:12:01",
-  "generatedAt": "2026-12-19T01:48:46.186Z"
+  "todayArticles": 32,
+  "weekArticles": 1063,
+  "lastUpdated": "12/19/2026 12:32:34",
+  "generatedAt": "2026-12-19T07:03:41.682Z"
 }
