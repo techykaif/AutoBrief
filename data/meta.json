@@ -1,7 +1,7 @@
 {
-  "totalPosts": 52803,
+  "totalPosts": 52817,
   "recentCount": 500,
-  "archivedCount": 52303,
+  "archivedCount": 52317,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -15,7 +15,7 @@
     {
       "name": "World",
       "slug": "world",
-      "count": 17152
+      "count": 17159
     },
     {
       "name": "Technology",
@@ -25,12 +25,12 @@
     {
       "name": "Science",
       "slug": "science",
-      "count": 7052
+      "count": 7054
     },
     {
       "name": "Politics",
       "slug": "politics",
-      "count": 5292
+      "count": 5297
     },
     {
       "name": "Sports",
@@ -65,6 +65,6 @@
   ],
   "todayArticles": 43,
   "weekArticles": 1059,
-  "lastUpdated": "12/20/2026 14:14:01",
-  "generatedAt": "2026-12-20T08:45:11.414Z"
+  "lastUpdated": "12/20/2026 14:23:11",
+  "generatedAt": "2026-12-20T08:54:06.370Z"
 }
