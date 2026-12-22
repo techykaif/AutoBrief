@@ -1,7 +1,7 @@
 {
-  "totalPosts": 52995,
+  "totalPosts": 52999,
   "recentCount": 500,
-  "archivedCount": 52495,
+  "archivedCount": 52499,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -25,7 +25,7 @@
     {
       "name": "Science",
       "slug": "science",
-      "count": 7069
+      "count": 7073
     },
     {
       "name": "Politics",
@@ -65,6 +65,6 @@
   ],
   "todayArticles": 0,
   "weekArticles": 810,
-  "lastUpdated": "12/22/2026 7:23:18",
-  "generatedAt": "2026-12-22T01:54:10.750Z"
+  "lastUpdated": "12/22/2026 7:32:46",
+  "generatedAt": "2026-12-22T02:04:12.062Z"
 }
