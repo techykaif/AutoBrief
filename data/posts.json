@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261222-494",
+    "title": "FTC sues Roblox and CEO David Baszucki over alleged child safety deception",
+    "slug": "ftc-sues-roblox-and-ceo-david-baszucki-over-alleged-child-safety-deception",
+    "content": "The FTC filed a lawsuit with Pennsylvania and Utah on Monday against Roblox and its CEO, David Baszucki, for allegedly engaging in deceptive trade practices, deceiving parents about its safety features, and failing to protect kids' and teens' personal information, Reuters reports. The lawsuit says Roblox's advertised safety protections, like chat filters and COPPA compliance, are \"empty promises,\" claiming Roblox and its CEO \"made deliberate design choices that prioritized user interaction and revenue over child safety.\" Roblox is being accused of violating multiple federal and state laws, including the Children's Online Privacy Protection …",
+    "summary": "FTC sues Roblox and CEO David Baszucki over alleged child safety deception.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/23/2026 3:31:58",
+    "author": "The Verge",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit"
+  },
+  {
     "id": "BLOG-20261222-466",
     "title": "Eisenkot Orders Knesset Probe into Netanyahu's Alleged Iran Strike Plan",
     "slug": "eisenkot-orders-knesset-probe-into-netanyahu-s-alleged-iran-strike-plan",
@@ -6485,18 +6498,5 @@
     "author": "UN News",
     "isFeatured": false,
     "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169025"
-  },
-  {
-    "id": "BLOG-20261218-518",
-    "title": "Afghanistan: UNICEF warns children will die as clinics close due to funding cuts",
-    "slug": "afghanistan-unicef-warns-children-will-die-as-clinics-close-due-to-funding-cuts",
-    "content": "UNICEF warned on Friday that more children in Afghanistan will die as funding cuts force health centres to close. The warning came despite a record one million children receiving treatment for acute malnutrition this year.",
-    "summary": "UN Children’s Fund (UNICEF) warned on Friday that more children in Afghanistan will die as funding cuts force health centres to close. This warning comes even after a record one million children received treatment for acute malnutrition this year.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/18/2026 23:32:27",
-    "author": "UN News",
-    "isFeatured": false,
-    "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169027"
   }
 ]
