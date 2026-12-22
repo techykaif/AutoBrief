@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261222-429",
+    "title": "SpaceX to attempt first full recovery of Starship upper stage on Dec. 22",
+    "slug": "spacex-to-attempt-first-full-recovery-of-starship-upper-stage-on-dec-22",
+    "content": "SpaceX is attempting to complete the first full recovery of an orbital rocket on Dec. 22 by catching the Ship upper stage of the Starship megarocket at its Starbase site in South Texas. This afternoon’s maneuver, scheduled for approximately 2:45 p.m. EST, will conclude the vehicle’s 16th test flight. The company previously recovered the Super Heavy booster on Dec. 21, catching it with the launch tower's \"chopstick\" arms about 6.5 minutes after liftoff. The Ship upper stage is expected to be caught by the same mechanism roughly 22.5 hours after launch.\n\nFlight 16 has proceeded with several key successes. In addition to the booster recovery, the Ship upper stage deployed 24 next-generation Starlink satellites into low Earth orbit, marking the third such deployment for this vehicle component. SpaceX reduced the satellite count from 26 to 24 to accommodate slightly more propellant in the Super Heavy booster, a change implemented after a low-fuel alarm on the previous mission. This was the fourth successful Super Heavy catch overall and the first for the advanced V3 iteration of the booster.\n\nThe attempt follows a significant milestone achieved on Flight 15, which launched on Nov. 13. That mission featured the first-ever catch of a Starship upper stage, although the Super Heavy booster was not recovered due to a fuel issue that required a splashdown in the Gulf of Mexico. SpaceX emphasizes that full and rapid reuse of Starship is essential for its long-term objectives, which include building two massive constellations in low Earth orbit: the next-gen Starlink network, targeting 100,000 satellites, and the Starmind data-center network, which will be ten times larger with one million spacecraft.\n\nTo support these goals, SpaceX is targeting at least 30 Starship liftoffs per day by 2030, a rate equivalent to nearly 11,000 launches annually. Live coverage of the Ship recovery attempt and other developments from Flight 16 are available through Space.com’s live updates page.",
+    "summary": "SpaceX will try to catch the Ship upper stage at its Starbase site in South Texas today, about 22.5 hours after launch. The attempt follows yesterday’s successful recovery of the Super Heavy booster, completing a double‑catch for Flight 16.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/22/2026 23:12:07",
+    "author": "Space.com",
+    "isFeatured": false,
+    "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase"
+  },
+  {
     "id": "BLOG-20261222-389",
     "title": "Washington judge orders ICE to release woman arrested on Seattle airport jet bridge",
     "slug": "washington-judge-orders-ice-to-release-woman-arrested-on-seattle-airport-jet-bri",
@@ -6485,18 +6498,5 @@
     "author": "Guardian Technology",
     "isFeatured": false,
     "sourceUrl": "https://www.theguardian.com/politics/2026/dec/17/smartphone-ban-and-free-buses-among-measures-in-burnhams-10-year-plan-to-reclaim-childhood"
-  },
-  {
-    "id": "BLOG-20261218-387",
-    "title": "Britain Faces Over 100 Weekly Cyber-Attacks, ICO Warns",
-    "slug": "britain-faces-over-100-weekly-cyber-attacks-ico-warns",
-    "content": "Britain is experiencing a surge in cyber‑attacks, with the national data watchdog reporting that more than 100 hacks a week are affecting people’s personal information. The Information Commissioner’s Office (ICO) warned that 2026 could become the worst hacking year on record.\n\nThe latest breaches have targeted well‑known brands, including the supermarket Sainsbury’s, the fashion retailer New Look and the investment platform AJ Bell. These incidents illustrate the breadth of the threat across different sectors.\n\nAccording to the ICO, the number of reported hacks of personal information has reached 3,270 during the first nine months of the year. This figure is almost equal to the total for all of 2025, with three months still to be counted, indicating a steep rise in cyber‑crime activity.",
-    "summary": "The Information Commissioner’s Office reports Britain is experiencing more than 100 cyber-attacks per week that compromise personal information. The ICO says 2026 could become the worst hacking year on record, with 3,270 hacks reported in the first nine months of this year.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/18/2026 18:22:05",
-    "author": "Guardian Technology",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week"
   }
 ]
