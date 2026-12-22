@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261222-389",
+    "title": "Washington judge orders ICE to release woman arrested on Seattle airport jet bridge",
+    "slug": "washington-judge-orders-ice-to-release-woman-arrested-on-seattle-airport-jet-bri",
+    "content": "A federal judge in Washington has ordered the release of Sofia Larrondo Hernandez Mejia, a 25-year-old woman detained by Immigration and Customs Enforcement (ICE) on a Seattle airport jet bridge last month. The judge determined that ICE failed to comply with the law or the Constitution during her arrest, which occurred after the agency alleged she obstructed officers.",
+    "summary": "A federal judge in Washington ordered the release of Sofia Larrondo Hernandez Mejia, 25, who was detained by ICE on a Seattle airport jet bridge. The judge found ICE had not complied with the law or the Constitution in her arrest.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/22/2026 22:52:05",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/homenews/administration/6296635-judge-orders-ice-woman-released/"
+  },
+  {
     "id": "BLOG-20261222-365",
     "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
     "slug": "nitrogen-dioxide-pollution-from-vehicles-has-halved-across-western-europe-study",
@@ -6485,18 +6498,5 @@
     "author": "Guardian Technology",
     "isFeatured": false,
     "sourceUrl": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week"
-  },
-  {
-    "id": "BLOG-20261218-386",
-    "title": "UK Home Office used child refugees' images without consent to test AI age verification",
-    "slug": "uk-home-office-used-child-refugees-images-without-consent-to-test-ai-age-verific",
-    "content": "Home Office’s biased AI technology misidentifies hundreds of minor asylum seekers as adults, rights groups say The British government used images of children without consent to test AI technology designed to verify the ages of asylum seekers, according to an official response to concerns about the “ racist bias ” in its “flawed” system. The Home Office said 2.5m images from its internal immigration IT systems were taken “from across different demographics” for the tests.",
-    "summary": "Rights groups say the UK Home Office used images of child refugees without consent to test an AI age verification system that misidentifies minors as adults. The Home Office confirmed that 2.5 million images from its internal immigration IT systems, drawn from various demographics, were used for the tests.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/18/2026 18:22:00",
-    "author": "Guardian Technology",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification"
   }
 ]
