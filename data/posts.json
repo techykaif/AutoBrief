@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261223-289",
+    "title": "Curiosity Mars Rover Sets Record as Longest-Operating Surface Mission",
+    "slug": "curiosity-mars-rover-sets-record-as-longest-operating-surface-mission",
+    "content": "NASA’s Curiosity rover has become the longest-operating spacecraft on another world, a record achieved on Dec. 23, 2026, marking the 5,112th Martian day, or sol, of the mission. This milestone surpasses the operational duration of NASA’s Opportunity rover by one day. To commemorate the achievement, the rover captured a selfie, joining a lineage of self-portraits that began with its first in 2012.\n\nThe new selfie was taken in anticipation of the record and shows the dust-covered rover situated in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming in the background. In this location, Curiosity recently drilled a rock sample where scientists observed rice-grain-size flakes composed of crystallized sediment. The image’s distant background features the northern rim of Gale Crater peeking through a dusty haze. Curiosity has been ascending the foothills of Mount Sharp, which rises 3 miles (5 kilometers) from the crater floor, since two years after its 2012 landing. On Aug. 26, 2026, the rover set another record when its ascent reached 3,281 feet (1 kilometer).\n\nCapturing the selfie was a complex process involving multiple instruments and dates. The initial series of 57 images was taken on Dec. 11, the 5,101st sol, using the Mars Hand Lens Imager, or MAHLI, a camera located on the end of the rover’s 7-foot-long (2.5-meter-long) robotic arm. These images were stitched together on Earth. A second series of images was captured on Dec. 17, the 5,106th sol, by the Mast Camera, or Mastcam, to fill in the scenery at the top of the composite image. The color in the final images was adjusted to match lighting conditions as the human eye would perceive them on Earth.\n\nJoseph Carsten, the rover driver at NASA’s Jet Propulsion Laboratory (JPL), choreographed the arm motions for this latest selfie. Carsten, who also managed the rover’s first selfie in 2012, adapted the process to reduce wear on the rover’s arm. In recent years, JPL engineers have minimized wear on the arm’s braking mechanisms by reserving movements primarily for science activities. For this selfie, Carsten reduced the demand on the brakes to an amount similar to a day of normal science operations. Carsten noted that the self-portrait is an iconic set of images and a highlight of his career, adding that it is a testament to the people who built and operated Curiosity that it continues to collect valuable science data.\n\nJPL, managed by Caltech in Pasadena, California, built the rover and leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of the agency’s Mars Exploration Program portfolio. Malin Space Science Systems in San Diego built and operates both the MAHLI and Mastcam instruments. The rover has been operating on the Martian surface since its landing in Gale Crater in 2012, with a Martian day lasting 24 hours and 39 minutes.",
+    "summary": "Curiosity Mars rover achieved a record of 5,112 Martian days, becoming the longest‑operating surface mission on another world, on Dec. 23, 2026. The rover celebrated the milestone with a selfie taken by its MAHLI camera.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/23/2026 22:42:08",
+    "author": "NASA News",
+    "isFeatured": false,
+    "sourceUrl": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/"
+  },
+  {
     "id": "BLOG-20261223-278",
     "title": "The Waymo Wars Are Just Beginning",
     "slug": "the-waymo-wars-are-just-beginning",
@@ -6485,18 +6498,5 @@
     "author": "France 24",
     "isFeatured": false,
     "sourceUrl": "https://www.france24.com/en/foreign-fighters-in-the-russia-ukraine-war-colombian-soldiers-train-in-ukraine"
-  },
-  {
-    "id": "BLOG-20261219-192",
-    "title": "French parliament passes 2027 budget after four far‑left no‑confidence motions fail",
-    "slug": "french-parliament-passes-2027-budget-after-four-far-left-no-confidence-motions-f",
-    "content": "France’s parliament completed the passage of the 2027 state budget late on Friday after four far‑left no‑confidence motions failed to secure sufficient support. The minority government invoked a special constitutional provision to force the budget through without a vote, which prompted the no‑confidence measures.",
-    "summary": "France's parliament completed passage of the 2027 state budget late on Friday. Four far‑left no‑confidence motions failed to gain enough support after the minority government used a constitutional provision to force the budget through without a vote.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/19/2026 18:52:01",
-    "author": "France 24",
-    "isFeatured": false,
-    "sourceUrl": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail"
   }
 ]
