@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20261223-278",
+    "title": "The Waymo Wars Are Just Beginning",
+    "slug": "the-waymo-wars-are-just-beginning",
+    "content": "The Washington, DC, city council voted this fall to prohibit self-driving cars from operating on the District’s streets. This decision may indicate negative developments for the future of US robotaxis.",
+    "summary": "This fall, the Washington, DC, city council voted against letting self-driving cars on the District’s streets. That could signal bad news for the future of US robotaxis.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/23/2026 22:32:33",
+    "author": "Wired",
+    "isFeatured": false,
+    "sourceUrl": "https://www.wired.com/story/expired-tired-wired-uber-robotaxi/"
+  },
+  {
+    "id": "BLOG-20261223-276",
+    "title": "Stratospheric Airships Might Finally Be Ready for Prime Time",
+    "slug": "stratospheric-airships-might-finally-be-ready-for-prime-time",
+    "content": "A new race is underway to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet. These stratospheric airships are intended to function as “cell towers in the sky” and provide additional services.",
+    "summary": "A new race is on to deploy High-Altitude Platform Stations at altitudes exceeding 60,000 feet, where they can serve as “cell towers in the sky” and more.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/23/2026 22:32:27",
+    "author": "Wired",
+    "isFeatured": false,
+    "sourceUrl": "https://www.wired.com/story/stratospheric-airships-might-finally-be-ready/"
+  },
+  {
+    "id": "BLOG-20261223-273",
+    "title": "I tested five of the latest MacBook Neo competitors — they’re surprisingly good",
+    "slug": "i-tested-five-of-the-latest-macbook-neo-competitors-they-re-surprisingly-good",
+    "content": "Windows laptop manufacturers have developed competent competitors to the MacBook Neo over the past nine months, according to a recent review by The Verge. When the MacBook Neo was released in March, alternatives in its price range were largely criticized for being low-quality, plastic notebooks with poor screens. The original device stood out with a $599 starting price, solid performance, and high-quality hardware.\n\nThe competitive landscape has shifted significantly since then. The MacBook Neo’s starting price has increased by $100, and the student discount has been reduced to $50. These changes have allowed Windows laptop makers to step up, resulting in a new generation of rivals that are described as surprisingly good. The article notes that the competition is finally arriving, challenging the Neo’s previous dominance in this specific market segment.",
+    "summary": "The Neo now has competent rivals. | Photo: Antonio G.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/23/2026 22:32:20",
+    "author": "The Verge",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theverge.com/tech/1061321/macbook-neo-vs-windows-laptops-acer-asus-hp-dell-lenovo-8gb-review"
+  },
+  {
     "id": "BLOG-20261223-257",
     "title": "Andrew Garfield stars in biopic Artificial about OpenAI founder Sam Altman",
     "slug": "andrew-garfield-stars-in-biopic-artificial-about-openai-founder-sam-altman",
@@ -6459,44 +6498,5 @@
     "author": "France 24",
     "isFeatured": false,
     "sourceUrl": "https://www.france24.com/en/french-parliament-passes-2027-budget-as-no-confidence-measures-fail"
-  },
-  {
-    "id": "BLOG-20261219-189",
-    "title": "Orban implicated in unlawful state surveillance of former PM Peter Magyar and opposition",
-    "slug": "orban-implicated-in-unlawful-state-surveillance-of-former-pm-peter-magyar-and-op",
-    "content": "According to a recently declassified national security report, Hungary’s domestic intelligence service conducted unlawful surveillance on Peter Magyar and the opposition.  \nMagyar had unseated Viktor Orban to become prime minister.",
-    "summary": "According to a recently declassified national security report, Hungary's domestic intelligence service conducted unlawful surveillance on Peter Magyar, who unseated Viktor Orban, and the opposition. The surveillance targeted both Magyar and opposition groups.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/19/2026 18:43:04",
-    "author": "DW World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.dw.com/en/viktor-orban-weaved-a-repressive-web-of-state-surveillance-in-hungary/a-80234390?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": "BLOG-20261219-188",
-    "title": "Mass expulsion of Mahamid Arabs from Niger displaces thousands in Nigeria, Chad",
-    "slug": "mass-expulsion-of-mahamid-arabs-from-niger-displaces-thousands-in-nigeria-chad",
-    "content": "The mass expulsion of Mahamid Arabs from Niger has displaced thousands of people into neighboring Nigeria and Chad. The forced movement has sparked questions about the group’s identity and belonging, while security concerns continue to linger in the affected areas.",
-    "summary": "The mass expulsion of the Mahamid Arabs from Niger has displaced thousands across Nigeria and Chad. The situation raises questions about their identity, belonging and ongoing security concerns.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/19/2026 18:42:58",
-    "author": "DW World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.dw.com/en/niger-expulsion-of-mahamid-arabs-leaves-future-uncertain-for-all/a-80265914?maca=en-rss-en-world-4025-xml-mrss"
-  },
-  {
-    "id": "BLOG-20261219-187",
-    "title": "Immigrant detainees sue CoreCivic in New Mexico over $3 per shift wages",
-    "slug": "immigrant-detainees-sue-corecivic-in-new-mexico-over-3-per-shift-wages",
-    "content": "Immigrant detainees have filed a wage‑theft lawsuit against private prison operator CoreCivic, alleging that the company paid workers as little as $3 per shift while they performed labor at two immigration detention centers in New Mexico. The complaint, lodged Thursday in Bernalillo County state court, asserts that CoreCivic is enriching itself by failing to pay detainees in violation of the state’s minimum‑wage law.\n\nAttorneys for the plaintiffs describe the practice as “critical labor” performed nationwide by detainees, and note that CoreCivic is among the largest private prison operators in the United States.",
-    "summary": "Immigrant detainees filed a lawsuit in Bernalillo County, New Mexico, accusing CoreCivic of not paying them for labor at two immigration detention centers. The suit alleges the company paid as little as $3 per shift, violating the state minimum wage law.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/19/2026 18:42:52",
-    "author": "Guardian World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft"
   }
 ]
