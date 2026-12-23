@@ -1,7 +1,7 @@
 {
-  "totalPosts": 53230,
+  "totalPosts": 53231,
   "recentCount": 500,
-  "archivedCount": 52730,
+  "archivedCount": 52731,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -30,7 +30,7 @@
     {
       "name": "Politics",
       "slug": "politics",
-      "count": 5318
+      "count": 5319
     },
     {
       "name": "Sports",
@@ -63,8 +63,8 @@
       "count": 776
     }
   ],
-  "todayArticles": 71,
-  "weekArticles": 927,
-  "lastUpdated": "12/24/2026 3:22:06",
-  "generatedAt": "2026-12-23T21:53:53.740Z"
+  "todayArticles": 89,
+  "weekArticles": 945,
+  "lastUpdated": "12/24/2026 3:41:59",
+  "generatedAt": "2026-12-23T22:13:33.820Z"
 }

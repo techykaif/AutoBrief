@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261223-462",
+    "title": "President Trump to sign $1.4 trillion farm bill into law",
+    "slug": "president-trump-to-sign-1-4-trillion-farm-bill-into-law",
+    "content": "President Trump is scheduled to sign a five-year farm bill into law on Wednesday afternoon. The $1.4 trillion legislation reauthorizes federal farm programs and delays changes to the Supplemental Nutrition Assistance Program (SNAP) for two years. It also permits year-round sales of E15 gasoline and expands country-of-origin labeling requirements for specific products, including beef.",
+    "summary": "President Trump is set to sign a sweeping five-year farm bill on Wednesday afternoon. The $1.4 trillion legislation reauthorizes federal farm programs, delays changes to the Supplemental Nutrition Assistance Program for two years, allows year‑round sales of E15 gasoline and expands country‑of‑origin labeling for certain products such as beef.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/24/2026 3:41:59",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/homenews/administration/6299872-watch-live-donald-trump-farm-bill-signing-ceremony/"
+  },
+  {
     "id": "BLOG-20261223-422",
     "title": "Kobo Libra Colour e-reader discounted $30, now $229.99",
     "slug": "kobo-libra-colour-e-reader-discounted-30-now-229-99",
@@ -6485,18 +6498,5 @@
     "author": "Guardian World",
     "isFeatured": false,
     "sourceUrl": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence"
-  },
-  {
-    "id": "BLOG-20261219-238",
-    "title": "DC grid operator warns of rolling blackouts next summer due to data center demand",
-    "slug": "dc-grid-operator-warns-of-rolling-blackouts-next-summer-due-to-data-center-deman",
-    "content": "The operator of the Washington metropolitan area’s electric grid has warned that rolling blackouts are possible next summer due to rising data center demand. To prevent these outages, the grid operator stated it may need to cut power to data centers.",
-    "summary": "The operator of the Washington region's electric grid warned that it may need to cut power to data centers next summer. This measure is intended to prevent rolling blackouts across the metropolitan area as data center demand grows.",
-    "category": "Politics",
-    "categorySlug": "politics",
-    "publishedAt": "12/19/2026 19:12:25",
-    "author": "The Hill",
-    "isFeatured": false,
-    "sourceUrl": "https://thehill.com/policy/energy-environment/6291338-dc-rolling-blackouts-ai-data-centers-virginia-maryland/"
   }
 ]
