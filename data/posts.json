@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261223-065",
+    "title": "Scientists identify APOE2 mechanism that may explain resistance to Alzheimer's",
+    "slug": "scientists-identify-apoe2-mechanism-that-may-explain-resistance-to-alzheimer-s",
+    "content": "Researchers at the Buck Institute for Research on Aging have identified a molecular mechanism explaining why individuals with two copies of the APOE2 gene variant exhibit striking resistance to Alzheimer's disease. The study, published in Nature Communications, notes that APOE2 is associated with exceptional longevity.\n\nThe team reports that APOE2 increases levels of EIF4A1, a protein-building translation factor. This increase rebalances how neurons manufacture proteins, reining in excess synapses and reducing pathways linked to Alzheimer's pathology.",
+    "summary": "Scientists identify APOE2 mechanism that may explain resistance to Alzheimer's.",
+    "category": "Health",
+    "categorySlug": "health",
+    "publishedAt": "12/23/2026 7:42:03",
+    "author": "Medical Xpress",
+    "isFeatured": false,
+    "sourceUrl": "https://medicalxpress.com/news/2026-12-scientists-molecular-natural-defense-alzheimer.html"
+  },
+  {
     "id": "BLOG-20261223-043",
     "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
     "slug": "nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module",
@@ -6485,18 +6498,5 @@
     "author": "Guardian World",
     "isFeatured": false,
     "sourceUrl": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead"
-  },
-  {
-    "id": "BLOG-20261218-674",
-    "title": "UN warns Equatorial Guinea will send Eritrean refugee Filimon Ghirmay back to Eritrea",
-    "slug": "un-warns-equatorial-guinea-will-send-eritrean-refugee-filimon-ghirmay-back-to-er",
-    "content": "UN experts warned on Friday that Equatorial Guinea is preparing to send Eritrean national Filimon Ghirmay back to his home country. Ghirmay had sought refuge in the United States, received protection against removal and was deported to Equatorial Guinea despite that status. A U.S. judge had ruled he could not be returned to Eritrea because of the risk of persecution.  \n\nAccording to a press statement from the Office of the UN High Commissioner for Human Rights, Equatorial Guinea authorities informed Ghirmay—who previously held documents issued by the UN refugee agency—that a flight had been booked for his deportation to Eritrea on Sunday.",
-    "summary": "UN warns Equatorial Guinea will send Eritrean refugee Filimon Ghirmay back to Eritrea.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/19/2026 3:25:42",
-    "author": "Guardian World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
   }
 ]
