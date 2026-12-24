@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20261224-154",
+    "title": "Bessent announces six-month extension of US-China trade truce",
+    "slug": "bessent-announces-six-month-extension-of-us-china-trade-truce",
+    "content": "Treasury Secretary Scott Bessent and U.S. Trade Representative Jamieson Greer announced on Wednesday that the U.S.-China trade truce has been extended by six months. The joint statement indicated that the agreement, originally scheduled to expire on January 10, will now remain in effect until July 10. President Trump also confirmed the extension of the deal.",
+    "summary": "Bessent announces six-month extension of US-China trade truce.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/24/2026 14:42:15",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/homenews/administration/6300441-us-china-trade-deal-extended/"
+  },
+  {
+    "id": "BLOG-20261224-151",
+    "title": "Trump faces decision on chip export bills targeting China",
+    "slug": "trump-faces-decision-on-chip-export-bills-targeting-china",
+    "content": "President Trump faces a decision on whether to sign a package of bills aimed at restricting the export of advanced computer chips to China. This move could reshape U.S.-China relations and potentially intensify the global competition for artificial intelligence dominance.",
+    "summary": "{beacon} Technology Technology The Big Story Trump caught between Congress, China in chip fight President Trump’s decision on whether to sign a package of bills cracking down on the export of advanced computer chips to China could alter the course of U. S.-China relations, potentially escalating the fight for AI dominance.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/24/2026 14:42:06",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/newsletters/technology/6300511-trump-caught-in-chip-fight/"
+  },
+  {
+    "id": "BLOG-20261224-150",
+    "title": "President Trump says Fed is the biggest problem, not China, in Truth Social post",
+    "slug": "president-trump-says-fed-is-the-biggest-problem-not-china-in-truth-social-post",
+    "content": "President Trump posted on Truth Social on Wednesday, identifying the Federal Reserve as the “Biggest Problem” facing the country rather than China. He blamed the Fed’s “ridiculous” interest rate hikes for the nation’s debt and rising costs, asserting that the United States should have the lowest interest rates anywhere.",
+    "summary": "President Trump, on Wednesday, blamed the Federal Reserve and its “ridiculous” interest rates for the country’s debt and rising costs. “The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes!” the president wrote in Truth Social post on Wednesday.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/24/2026 14:42:02",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/homenews/administration/6300815-trump-blames-fed-interest-rates/"
+  },
+  {
     "id": "BLOG-20261224-144",
     "title": "Researchers find valemetostat reduces HTLV-1 viral load and inflammation",
     "slug": "researchers-find-valemetostat-reduces-htlv-1-viral-load-and-inflammation",
@@ -6459,44 +6498,5 @@
     "author": "NPR Politics",
     "isFeatured": false,
     "sourceUrl": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket"
-  },
-  {
-    "id": "BLOG-20261220-020",
-    "title": "Taiwan Researchers Develop Wearable System That Generates Power from Exercise",
-    "slug": "taiwan-researchers-develop-wearable-system-that-generates-power-from-exercise",
-    "content": "Researchers led by Distinguished Professor Zong-Hong Lin at National Taiwan University's Department of Biomedical Engineering have developed a wearable sensing system designed to generate electricity from physical activity. This innovation aims to power health monitoring devices using the energy produced during exercise. The findings are published in Advanced Science.",
-    "summary": "Researchers led by Distinguished Professor Zong-Hong Lin at National Taiwan University’s Department of Biomedical Engineering created a wearable sensing system that uses exercise to generate electricity for monitoring. The results were published in the journal Advanced Science.",
-    "category": "Health",
-    "categorySlug": "health",
-    "publishedAt": "12/20/2026 7:52:42",
-    "author": "Medical Xpress",
-    "isFeatured": false,
-    "sourceUrl": "https://medicalxpress.com/news/2026-12-physical-power-wearable-health.html"
-  },
-  {
-    "id": "BLOG-20261220-019",
-    "title": "Researchers develop new ways to understand binding in complex proteins",
-    "slug": "researchers-develop-new-ways-to-understand-binding-in-complex-proteins",
-    "content": "Rice University researchers have identified a key element of how amyloid plaques bind to molecules in the body. Amyloids—long chains of misfolded proteins linked to Alzheimer’s disease—clump into plaques that attach sugars, metals, and naturally occurring proteins, forming amyloid coronas. Angel Martí’s recent Biophysical Journal paper details this crucial binding component.",
-    "summary": "Amyloids, long chains of misfolded proteins associated with diseases like Alzheimer's, clump together to form plaques. These plaques can bind sugars, metals and proteins naturally found in the body, creating amyloid coronas.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/20/2026 7:52:37",
-    "author": "Phys.org",
-    "isFeatured": false,
-    "sourceUrl": "https://phys.org/news/2026-12-ways-complex-proteins.html"
-  },
-  {
-    "id": "BLOG-20261220-018",
-    "title": "Digital transformation and eco-innovation boost company productivity",
-    "slug": "digital-transformation-and-eco-innovation-boost-company-productivity",
-    "content": "Digital transformation and sustainability are becoming central to corporate strategies. Most studies on their effects on productivity have examined each factor separately. The article questions what results emerge when the combined potential of digital transformation and eco‑innovation is analyzed.",
-    "summary": "Digital transformation and sustainability are increasingly important in corporate strategies. Most research has examined their impact on productivity separately, leaving the combined effect largely unexplored.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/20/2026 7:52:32",
-    "author": "Phys.org",
-    "isFeatured": false,
-    "sourceUrl": "https://phys.org/news/2026-12-digital-eco-company-productivity.html"
   }
 ]
