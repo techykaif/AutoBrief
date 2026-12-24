@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20261224-370",
+    "title": "Baboons choose challenging tasks over easy food rewards",
+    "slug": "baboons-choose-challenging-tasks-over-easy-food-rewards",
+    "content": "Researchers observed two baboons consistently choosing more challenging tasks over easy food rewards. This behavior indicates that some monkeys may find the learning process itself inherently rewarding. The discovery highlights a potentially deeper form of animal curiosity, revealing a trait that parallels human motivations.",
+    "summary": "Two baboons repeatedly gave up easy food rewards in favor of more challenging tasks. This discovery suggests that some monkeys may find learning inherently rewarding, revealing a potentially deeper form of animal curiosity.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/25/2026 3:22:14",
+    "author": "Science Daily",
+    "isFeatured": false,
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm"
+  },
+  {
+    "id": "BLOG-20261224-369",
+    "title": "Five-Minute AI Chat Convinces One-Third of People to Abandon False Beliefs",
+    "slug": "five-minute-ai-chat-convinces-one-third-of-people-to-abandon-false-beliefs",
+    "content": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. The chatbot proved most persuasive when individuals believed they were speaking with a human expert.",
+    "summary": "A five-minute conversation with an AI chatbot convinced nearly one in three participants to abandon a false belief. The chatbot was most persuasive when participants thought they were speaking with a human expert.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/25/2026 3:22:10",
+    "author": "Science Daily",
+    "isFeatured": false,
+    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm"
+  },
+  {
+    "id": "BLOG-20261224-368",
+    "title": "Jim Al-Khalili to discuss time travel in Royal Institution Christmas lectures",
+    "slug": "jim-al-khalili-to-discuss-time-travel-in-royal-institution-christmas-lectures",
+    "content": "Jim Al-Khalili, a professor of theoretical physics, author, and broadcaster, will deliver the Royal Institution Christmas lectures this year to investigate the science of time. Science correspondent Nicola Davis recently spoke with Al-Khalili about the upcoming lectures, the complexity of understanding time, and his view that making the most of one’s available time is more important than attempting to extend it.\n\nIn this Christmas special edition of Science Weekly, Madeleine Finlay presents the discussion between Davis and Al-Khalili. The segment also references a related article in which the physicist calls tech billionaires’ efforts to live forever a waste of time.",
+    "summary": "Professor of theoretical physics Jim Al-Khalili will investigate the science of time during the Royal Institution Christmas lectures. He discusses why time is complex and argues that making the most of one's time is more important than trying to extend it.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/25/2026 3:22:05",
+    "author": "Guardian Science",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/australia-news/audio/2026/dec/25/time-travel-is-possible-heres-how-full-story-podcast"
+  },
+  {
     "id": "BLOG-20261224-357",
     "title": "Rabbit R1 receives OS3 software update in bid to revive underpowered AI gadget",
     "slug": "rabbit-r1-receives-os3-software-update-in-bid-to-revive-underpowered-ai-gadget",
@@ -6459,44 +6498,5 @@
     "author": "Hacker News",
     "isFeatured": false,
     "sourceUrl": "https://news.ycombinator.com/item?id=50975131"
-  },
-  {
-    "id": "BLOG-20261220-157",
-    "title": "AI Dominates Software Jobs, Raises Questions About Future Competitive Advantage",
-    "slug": "ai-dominates-software-jobs-raises-questions-about-future-competitive-advantage",
-    "content": "A discussion on Y Combinator's News platform explores the future of artificial intelligence, noting that AI is currently performing many software jobs effectively and impacting numerous startups. The post seeks insights into potential competitive advantages and the emerging dynamics of this new landscape. The thread has accumulated 12 points and 10 comments.",
-    "summary": "AI is currently performing all software jobs effectively and is acquiring many startups. The author asks for realistic ideas about the future, competitive advantage, and the new world dynamics that are emerging.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/20/2026 21:02:15",
-    "author": "Hacker News",
-    "isFeatured": false,
-    "sourceUrl": "https://news.ycombinator.com/item?id=50977135"
-  },
-  {
-    "id": "BLOG-20261220-156",
-    "title": "OpenAI Desktop Agent Plays Candy Crush, Answers TikTok DMs, Haggles for Doc Martens, Saves $20",
-    "slug": "openai-desktop-agent-plays-candy-crush-answers-tiktok-dms-haggles-for-doc-marten",
-    "content": "The author tested OpenAI’s desktop agent, noting it played Candy Crush, replied to TikTok DMs, and negotiated a pair of Doc Martens. The agent operated quickly, and the user earned a $20 discount.",
-    "summary": "OpenAI’s desktop agent played Candy Crush, replied to TikTok DMs, and haggled over a pair of Doc Martens. The agent was fast and earned a $20 discount.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/20/2026 21:02:10",
-    "author": "Wired",
-    "isFeatured": false,
-    "sourceUrl": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/"
-  },
-  {
-    "id": "BLOG-20261220-151",
-    "title": "OpenAI claims to solve Millennium Prize problem Birch and Swinnerton-Dyer conjecture",
-    "slug": "openai-claims-to-solve-millennium-prize-problem-birch-and-swinnerton-dyer-conjec",
-    "content": "OpenAI claims to have solved the Birch and Swinnerton-Dyer conjecture, one of seven prestigious Millennium Prize problems in mathematics. In a post on X, OpenAI scientist Dan Roberts announced a \"millennial update\" to the company’s online repository of mathematics results, stating that a solution to the long-standing challenge had been found. This claim describes a problem that has reportedly eluded top mathematicians for decades.\n\nIf verified, this achievement would contribute to a series of recent AI advancements that have significantly impacted the field. OpenAI CEO Sam Altman was pictured at the G20 Leaders' banquet in an image accompanying the report, which notes that mathematicians are currently struggling to keep pace with these rapid developments.",
-    "summary": "OpenAI scientist Dan Roberts stated on X that the company has found a solution to the Birch and Swinnerton-Dyer conjecture. This claim would add to a series of AI achievements that have upended the field of mathematics.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/20/2026 20:53:17",
-    "author": "The Verge",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
   }
 ]
