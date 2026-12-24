@@ -1,5 +1,31 @@
 [
   {
+    "id": "BLOG-20261224-044",
+    "title": "Penn State study uses satellite images to map Arctic river changes",
+    "slug": "penn-state-study-uses-satellite-images-to-map-arctic-river-changes",
+    "content": "A research team from the Penn State College of Earth and Mineral Sciences investigated Arctic rivers to address gaps in understanding how the natural landscape changes as sea ice melts. While climate scientists often gauge sea ice to forecast the future in the fast-warming Arctic, its melting is understood to raise ocean temperatures and contribute to hotter global weather and longer-range Arctic thawing. However, changes in the natural landscape surrounding that ice remain largely unknown, according to the team.",
+    "summary": "A research team from the Penn State College of Earth and Mineral Sciences investigated Arctic river patterns using satellite images. The study addresses gaps in knowledge regarding landscape changes around melting sea ice in the fast-warming Arctic.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/24/2026 7:41:58",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html"
+  },
+  {
+    "id": "BLOG-20261224-043",
+    "title": "Biologists find bobwhite quail calls are unique to each individual",
+    "slug": "biologists-find-bobwhite-quail-calls-are-unique-to-each-individual",
+    "content": "Biologists at the University of Cincinnati have discovered that the distinctive \"bob-white\" call of male quail is unique to each individual bird. This finding could assist wildlife managers in tracking the species, which is currently disappearing at an alarming rate across much of its historic range.",
+    "summary": "Biologists at the University of Cincinnati discovered that the \"bob-white\" call of the bobwhite quail is unique to each individual bird. This finding could help wildlife managers track the species, which is disappearing at an alarming rate across much of its historic range.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/24/2026 7:41:53",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html"
+  },
+  {
     "id": "BLOG-20261224-034",
     "title": "Santa Claus makes final Christmas Eve preparations in Rovaniemi, Finland",
     "slug": "santa-claus-makes-final-christmas-eve-preparations-in-rovaniemi-finland",
@@ -6472,31 +6498,5 @@
     "author": "The Verge",
     "isFeatured": false,
     "sourceUrl": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
-  },
-  {
-    "id": "BLOG-20261219-298",
-    "title": "Gadges to Make Holiday Travel Easier",
-    "slug": "gadges-to-make-holiday-travel-easier",
-    "content": "The right gadgets and accessories can make long-haul flights or roadtrips more comfortable and convenient during the holiday season. These items help reduce the stress and exhaustion associated with traveling.",
-    "summary": "Traveling can be stressful, especially during long-haul flights or roadtrips. Having the right gadgets and accessories can make any journey more comfortable and convenient.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/19/2026 23:24:12",
-    "author": "TechCrunch",
-    "isFeatured": false,
-    "sourceUrl": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/"
-  },
-  {
-    "id": "BLOG-20261219-297",
-    "title": "Google AI researcher Neel Nanda resigns, warns of 'AI Chernobyl'",
-    "slug": "google-ai-researcher-neel-nanda-resigns-warns-of-ai-chernobyl",
-    "content": "Exclusive: Neel Nanda believes industry is advancing too fast and risks losing ability to monitor how AI models operate I’m resigning from Google DeepMind. We must slow AI development – now A leading researcher in Google’s elite artificial intelligence division has resigned with a warning that the industry could trigger an “AI Chernobyl”. Neel Nanda said he believed the artificial intelligence industry was advancing too fast and risked losing the ability to monitor how AI models operate.",
-    "summary": "Google AI researcher Neel Nanda resigns, warns of 'AI Chernobyl'.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/19/2026 23:24:02",
-    "author": "Guardian Technology",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown"
   }
 ]
