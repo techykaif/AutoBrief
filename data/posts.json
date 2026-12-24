@@ -1,5 +1,57 @@
 [
   {
+    "id": "BLOG-20261224-259",
+    "title": "Robotic swimming model reveals strengths and limitations of fluid flow simulations",
+    "slug": "robotic-swimming-model-reveals-strengths-and-limitations-of-fluid-flow-simulatio",
+    "content": "Swimmers generate propulsion by creating pressure differences between the palm-facing and back-facing surfaces of their hands and forearms. Directly measuring these pressure distributions during swimming is difficult, leading researchers to use computational fluid dynamics (CFD) to estimate them. CFD employs numerical models to simulate water flow and pressure, but the accuracy of these simulations in reproducing actual pressure changes during swimming movements has not been sufficiently validated.",
+    "summary": "Swimmers propel themselves through water by generating pressure differences between the palm-facing and back-facing surfaces of their hands and forearms. However, directly measuring the pressure distributions across these surfaces during swimming is a challenge.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/24/2026 22:33:31",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-robotic-reveals-strengths-limitations-fluid.html"
+  },
+  {
+    "id": "BLOG-20261224-258",
+    "title": "China's delayed uncrewed moon mission scheduled for 2027",
+    "slug": "china-s-delayed-uncrewed-moon-mission-scheduled-for-2027",
+    "content": "Beijing's human spaceflight agency announced Thursday that China's delayed uncrewed lunar mission is now scheduled for launch in 2027. The mission is intended to advance efforts toward landing a crew on the moon, following a postponement of the original launch date.",
+    "summary": "Beijing's human spaceflight agency announced that a Chinese uncrewed lunar mission is now scheduled for next year. The mission, which aims to advance efforts to land a crew on the moon, experienced a delay from its original launch date.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/24/2026 22:33:12",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html"
+  },
+  {
+    "id": "BLOG-20261224-257",
+    "title": "Dark matter study links baryon number to cosmic antihelium puzzle",
+    "slug": "dark-matter-study-links-baryon-number-to-cosmic-antihelium-puzzle",
+    "content": "A recent study in Physical Review Letters proposes dark matter models where annihilation produces particles with baryon number. This mechanism offers a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment, addressing the cosmic antihelium puzzle.",
+    "summary": "A Physical Review Letters study proposes models where dark matter annihilates into particles carrying baryon number. This mechanism offers a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/24/2026 22:32:54",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html"
+  },
+  {
+    "id": "BLOG-20261224-256",
+    "title": "Researchers model flying-focus laser pulses to boost gamma-ray output",
+    "slug": "researchers-model-flying-focus-laser-pulses-to-boost-gamma-ray-output",
+    "content": "Researchers have developed a mathematical model to evaluate the effectiveness of flying‑focus laser pulses in Compton radiation sources. The model provides a quantitative framework for predicting how these pulses influence photon production.\n\nThe new tool is intended to aid the creation of compact, high‑power X‑ray and gamma‑ray sources used in medicine, nondestructive materials testing, and fundamental research. For instance, it can be applied when designing megascience‑class facilities, where planners must calculate the required beam brightness in advance while accounting for unavoidable laser alignment errors.",
+    "summary": "Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The model will help create compact, high‑power X‑ray and gamma‑ray sources for medicine, nondestructive materials testing and fundamental research, including designing megascience‑class facilities that must calculate beam brightness while accounting for laser alignment errors.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/24/2026 22:32:43",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html"
+  },
+  {
     "id": "BLOG-20261224-247",
     "title": "Neuroscientist Maiken Nedergaard explains brain waste clearance during sleep",
     "slug": "neuroscientist-maiken-nedergaard-explains-brain-waste-clearance-during-sleep",
@@ -6446,57 +6498,5 @@
     "author": "Guardian World",
     "isFeatured": false,
     "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/20/canada-doctor-florida"
-  },
-  {
-    "id": "BLOG-20261220-103",
-    "title": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live",
-    "slug": "arsenal-v-manchester-united-buildup-palace-bid-to-avoid-being-bottom-at-christma",
-    "content": "Manchester United’s current season is described as one of difficulty, with Sunday’s match against Arsenal serving as the central fixture for the upcoming matchday. The provided content focuses on this buildup, highlighting the significance of the upcoming encounter for both clubs.\n\nIn a historical retrospective, the text recounts a match from Valentine’s Day in 1891, when Newton Heath LYR traveled thirty miles to face Crewe Alexandra in the Football Alliance. According to the Cricket and Football Field, both teams had several near-miss scoring opportunities before Alf Farman scored for Newton Heath in the half-hour. Following the restart, Crewe applied pressure, with John Pearson and Billy Lewis noted as conspicuous players, though they faced hard luck.\n\nNewton Heath ultimately secured a 1-0 victory in that 1891 match. This result was notable as it marked the team’s first clean sheet in their seventeenth game of the season. The article frames this historical detail within the context of the modern-day Arsenal versus Manchester United buildup.",
-    "summary": "Arsenal v Manchester United buildup; Palace bid to avoid being bottom at Christmas – matchday live.",
-    "category": "Sports",
-    "categorySlug": "sports",
-    "publishedAt": "12/20/2026 14:32:55",
-    "author": "Guardian Sport",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/football/live/2026/dec/20/matchday-live-arsenal-manchester-united"
-  },
-  {
-    "id": "BLOG-20261220-099",
-    "title": "Haney targets Garcia unification bout after Paro win",
-    "slug": "haney-targets-garcia-unification-bout-after-paro-win",
-    "content": "Devin Haney says a welterweight unification bout with Ryan Garcia is the \"biggest fight in boxing\" after beating Liam Paro by unanimous decision in California.",
-    "summary": "Haney targets Garcia unification bout after Paro win.",
-    "category": "Sports",
-    "categorySlug": "sports",
-    "publishedAt": "12/20/2026 14:32:46",
-    "author": "BBC Sport",
-    "isFeatured": false,
-    "sourceUrl": "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo"
-  },
-  {
-    "id": "BLOG-20261220-097",
-    "title": "Wu Yize Defeats John Higgins 6-5 to Reach Scottish Open Final",
-    "slug": "wu-yize-defeats-john-higgins-6-5-to-reach-scottish-open-final",
-    "content": "World champion Wu Yize defeated John Higgins 6-5 in a semi-final at the Scottish Open, securing a spot in an all-China final. The match ended in a last-frame thriller, effectively ending Higgins' hopes of winning the home title.",
-    "summary": "World champion Wu Yize defeated John Higgins 6-5 in a semi-final match at the Scottish Open. The victory secures an all-China final for the tournament.",
-    "category": "Sports",
-    "categorySlug": "sports",
-    "publishedAt": "12/20/2026 14:32:37",
-    "author": "BBC Sport",
-    "isFeatured": false,
-    "sourceUrl": "https://www.bbc.co.uk/sport/snooker/articles/cqn88lygmlneo"
-  },
-  {
-    "id": "BLOG-20261220-096",
-    "title": "Real Madrid thriving in Champions League but struggling in La Liga",
-    "slug": "real-madrid-thriving-in-champions-league-but-struggling-in-la-liga",
-    "content": "Real Madrid have maintained a perfect record in the Champions League this season, yet they are struggling in La Liga. BBC Sport examines the factors behind this disparity, noting that the team appears to be two different sides depending on the competition.",
-    "summary": "Real Madrid have achieved a perfect record in the Champions League this season while performing poorly in La Liga. BBC Sport analyzes why the team appears to be two different sides across these competitions.",
-    "category": "Sports",
-    "categorySlug": "sports",
-    "publishedAt": "12/20/2026 14:32:31",
-    "author": "BBC Sport",
-    "isFeatured": false,
-    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo"
   }
 ]
