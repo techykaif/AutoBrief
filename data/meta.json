@@ -1,7 +1,7 @@
 {
-  "totalPosts": 53351,
+  "totalPosts": 53352,
   "recentCount": 500,
-  "archivedCount": 52851,
+  "archivedCount": 52852,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -50,7 +50,7 @@
     {
       "name": "Business",
       "slug": "business",
-      "count": 1112
+      "count": 1113
     },
     {
       "name": "Environment",
@@ -63,8 +63,8 @@
       "count": 776
     }
   ],
-  "todayArticles": 84,
-  "weekArticles": 948,
-  "lastUpdated": "12/25/2026 3:22:14",
-  "generatedAt": "2026-12-24T21:53:31.338Z"
+  "todayArticles": 98,
+  "weekArticles": 962,
+  "lastUpdated": "12/25/2026 3:32:04",
+  "generatedAt": "2026-12-24T22:03:12.065Z"
 }
