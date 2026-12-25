@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20261222-062",
+    "title": "Gene Kranz says NASA Mission Control must oversee lunar landings by SpaceX and Blue Origin",
+    "slug": "gene-kranz-says-nasa-mission-control-must-oversee-lunar-landings-by-spacex-and-b",
+    "content": "Gene Kranz, the former Apollo flight director who oversaw the 1969 Moon landing, addressed an audience in Houston on Monday morning. He emphasized that “Mission Control must be the NASA responsibility,” asserting that NASA should retain ultimate oversight of future lunar missions.\n\nKranz’s comments came as NASA’s Artemis program proceeds with a mixed‑ownership model. While NASA continues to own and manage the Space Launch System rocket and the Orion crew capsule, the agency has contracted two private firms—SpaceX and Blue Origin—to handle the critical task of landing astronauts on the Moon. In addition, NASA is relying on a broader network of contractors to supply services needed for a prospective Moon base, including cargo delivery, power generation and telecommunications.",
+    "summary": "Gene Kranz says NASA Mission Control must oversee lunar landings by SpaceX and Blue Origin.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/22/2026 7:13:26",
+    "author": "Ars Technica",
+    "isFeatured": false,
+    "sourceUrl": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/"
+  },
+  {
+    "id": "BLOG-20261222-061",
+    "title": "Robots deployed to build US solar farms amid labor shortage",
+    "slug": "robots-deployed-to-build-us-solar-farms-amid-labor-shortage",
+    "content": "The United States is poised to double its solar‑power installations over the next five years, a growth that many developers say is hampered by a labor shortage. To meet demand, several companies are turning to robotics for help in building new solar farms.\n\nMaximo Robotics has introduced a construction‑physical AI platform that uses large tracked robots equipped with industrial robotic arms. The robots automatically pick up and place heavy solar panels in rows, preparing them for final installation. By handling the heavy lifting, the machines allow human workers to concentrate on attaching the panels that the robots have already positioned.\n\nAccording to Chris Shelton, CEO and co‑founder of Maximo Robotics, the system can increase manual installation rates by 2.5 times per worker‑shift hour. In an interview with Ars, Shelton noted that on “hybrid production robot days” a single crew member can support a robot that installs over 600 modules per day.",
+    "summary": "Robots deployed to build US solar farms amid labor shortage.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/22/2026 7:13:20",
+    "author": "Ars Technica",
+    "isFeatured": false,
+    "sourceUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
+  },
+  {
+    "id": "BLOG-20261222-060",
+    "title": "Lilly Endowment gives Notre Dame $50.8 million for AI ethics DELTA Network",
+    "slug": "lilly-endowment-gives-notre-dame-50-8-million-for-ai-ethics-delta-network",
+    "content": "The Lilly Endowment has awarded $50.8 million to the University of Notre Dame to support the DELTA Network, an initiative focused on developing a shared, faith-based ethical framework for artificial intelligence. In December 2025, the university announced that this grant represents the largest amount ever awarded to Notre Dame by a private foundation in its history.\n\nMeghan Sullivan, a Rhodes Scholar and philosophy professor, leads the DELTA Network. Sullivan is noted for teaching popular courses that explore \"God and the Good Life,\" the sitcom The Good Place, and the science fiction works of Ted Chiang, who is best known for writing the story adapted into the film Arrival. The article poses the broader question of what remains unique about humans when AI is capable of outthinking them.",
+    "summary": "Lilly Endowment gives Notre Dame $50.8 million for AI ethics DELTA Network.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/22/2026 7:13:14",
+    "author": "Ars Technica",
+    "isFeatured": false,
+    "sourceUrl": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/"
+  },
+  {
     "id": "BLOG-20261222-059",
     "title": "Avengers: Doomsday gets lowest MCU critic score (41%) but 84% audience rating",
     "slug": "avengers-doomsday-gets-lowest-mcu-critic-score-41-but-84-audience-rating",

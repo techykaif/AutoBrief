@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20261225-279",
+    "title": "Sport provided essential connection and relief during a frightening year",
+    "slug": "sport-provided-essential-connection-and-relief-during-a-frightening-year",
+    "content": "Through transcendence and connection, sport was the light in a dark, worried world – it’s never been more important OK, thanks for that, Christmas. Off you go then. You’re sure you’ll be all right here? If we just leave you on this bench, slumped into your beard, hat askew, stinking of sherry, meat grease and trapped rage. You’ll be fine! Probably! Just going to tiptoe off over here now and cram a few more handfuls of kitchen-bin After Eights into my mouth, watch 10 minutes of a forgotten Dalton-era Bond called Tomorrow Always Fingers and think about the incredible Boxing Day deals on a wide range of insinkerator units at Appliance Panic Madhouse. And feel, just for a moment, that familiar, ritual sense of relief.",
+    "summary": "Sport served as a source of transcendence and connection, acting as a light in a dark and worried world. It was never more important than during this period of anxiety.",
+    "category": "Sports",
+    "categorySlug": "sports",
+    "publishedAt": "12/26/2026 3:22:19",
+    "author": "Guardian Sport",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/sport/2026/dec/25/frightening-year-sport-mattered-more-than-ever"
+  },
+  {
+    "id": "BLOG-20261225-278",
+    "title": "58% of Gen Z frontline workers plan to quit due to AI",
+    "slug": "58-of-gen-z-frontline-workers-plan-to-quit-due-to-ai",
+    "content": "New research from UKG and Workplace Intelligence indicates that artificial intelligence is alienating some Gen Z frontline workers, despite the generation’s reputation for technological savvy. A global survey found that 58 percent of these employees at companies utilizing AI plan to quit because the technology has made their jobs worse.",
+    "summary": "New research from UKG and Workplace Intelligence indicates that artificial intelligence is alienating some young workers despite Gen Z's tech-savvy reputation. The global survey found that 58 percent of Gen Z frontline workers at AI-using companies plan to quit because the technology has made their jobs worse.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/26/2026 3:22:12",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/"
+  },
+  {
+    "id": "BLOG-20261225-276",
+    "title": "Winter storms cause over 11,000 flight delays and 800 cancellations on Christmas Day",
+    "slug": "winter-storms-cause-over-11-000-flight-delays-and-800-cancellations-on-christmas",
+    "content": "Winter storms affecting the northern and eastern United States have disrupted Christmas Day travel, resulting in significant flight cancellations and delays on Friday. According to flight tracking site FlightAware, more than 11,000 flights were delayed, with over 800 cancelled. The data indicates that over 1,500 of these delays occurred within, into, or out of specific regions impacted by the weather.",
+    "summary": "Winter storms in the northern and eastern United States disrupted Christmas Day travel with significant flight delays and cancellations on Friday. Flight tracking site FlightAware reported more than 11,000 delayed flights and over 800 cancellations.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/26/2026 3:22:05",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/"
+  },
+  {
     "id": "BLOG-20261225-273",
     "title": "Trump's Christmas message highlights crime and GOP midterm losses",
     "slug": "trump-s-christmas-message-highlights-crime-and-gop-midterm-losses",
@@ -6459,44 +6498,5 @@
     "author": "Ars Technica",
     "isFeatured": false,
     "sourceUrl": "https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/"
-  },
-  {
-    "id": "BLOG-20261222-062",
-    "title": "Gene Kranz says NASA Mission Control must oversee lunar landings by SpaceX and Blue Origin",
-    "slug": "gene-kranz-says-nasa-mission-control-must-oversee-lunar-landings-by-spacex-and-b",
-    "content": "Gene Kranz, the former Apollo flight director who oversaw the 1969 Moon landing, addressed an audience in Houston on Monday morning. He emphasized that “Mission Control must be the NASA responsibility,” asserting that NASA should retain ultimate oversight of future lunar missions.\n\nKranz’s comments came as NASA’s Artemis program proceeds with a mixed‑ownership model. While NASA continues to own and manage the Space Launch System rocket and the Orion crew capsule, the agency has contracted two private firms—SpaceX and Blue Origin—to handle the critical task of landing astronauts on the Moon. In addition, NASA is relying on a broader network of contractors to supply services needed for a prospective Moon base, including cargo delivery, power generation and telecommunications.",
-    "summary": "Gene Kranz says NASA Mission Control must oversee lunar landings by SpaceX and Blue Origin.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/22/2026 7:13:26",
-    "author": "Ars Technica",
-    "isFeatured": false,
-    "sourceUrl": "https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/"
-  },
-  {
-    "id": "BLOG-20261222-061",
-    "title": "Robots deployed to build US solar farms amid labor shortage",
-    "slug": "robots-deployed-to-build-us-solar-farms-amid-labor-shortage",
-    "content": "The United States is poised to double its solar‑power installations over the next five years, a growth that many developers say is hampered by a labor shortage. To meet demand, several companies are turning to robotics for help in building new solar farms.\n\nMaximo Robotics has introduced a construction‑physical AI platform that uses large tracked robots equipped with industrial robotic arms. The robots automatically pick up and place heavy solar panels in rows, preparing them for final installation. By handling the heavy lifting, the machines allow human workers to concentrate on attaching the panels that the robots have already positioned.\n\nAccording to Chris Shelton, CEO and co‑founder of Maximo Robotics, the system can increase manual installation rates by 2.5 times per worker‑shift hour. In an interview with Ars, Shelton noted that on “hybrid production robot days” a single crew member can support a robot that installs over 600 modules per day.",
-    "summary": "Robots deployed to build US solar farms amid labor shortage.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/22/2026 7:13:20",
-    "author": "Ars Technica",
-    "isFeatured": false,
-    "sourceUrl": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/"
-  },
-  {
-    "id": "BLOG-20261222-060",
-    "title": "Lilly Endowment gives Notre Dame $50.8 million for AI ethics DELTA Network",
-    "slug": "lilly-endowment-gives-notre-dame-50-8-million-for-ai-ethics-delta-network",
-    "content": "The Lilly Endowment has awarded $50.8 million to the University of Notre Dame to support the DELTA Network, an initiative focused on developing a shared, faith-based ethical framework for artificial intelligence. In December 2025, the university announced that this grant represents the largest amount ever awarded to Notre Dame by a private foundation in its history.\n\nMeghan Sullivan, a Rhodes Scholar and philosophy professor, leads the DELTA Network. Sullivan is noted for teaching popular courses that explore \"God and the Good Life,\" the sitcom The Good Place, and the science fiction works of Ted Chiang, who is best known for writing the story adapted into the film Arrival. The article poses the broader question of what remains unique about humans when AI is capable of outthinking them.",
-    "summary": "Lilly Endowment gives Notre Dame $50.8 million for AI ethics DELTA Network.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/22/2026 7:13:14",
-    "author": "Ars Technica",
-    "isFeatured": false,
-    "sourceUrl": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/"
   }
 ]
