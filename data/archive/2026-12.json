@@ -1,5 +1,57 @@
 [
   {
+    "id": "BLOG-20261222-449",
+    "title": "Argentina court convicts six of Maradona’s medical team for homicide",
+    "slug": "argentina-court-convicts-six-of-maradona-s-medical-team-for-homicide",
+    "content": "A court in Argentina has found six members of Diego Maradona’s medical team guilty of homicide related to the football legend’s 2020 death. Judges determined that failings and inadequate care by the team contributed to the outcome.\n\nThree of the defendants, including the lead neurosurgeon who oversaw Maradona’s treatment, were convicted of homicide with conditional intent by omission. The remaining three were sentenced for negligent homicide after being found to have failed to act to prevent his death.",
+    "summary": "A court in Argentina convicted six members of Diego Maradona’s medical team of homicide related to his 2020 death. Three were found guilty of homicide with conditional intent by omission, including the lead neurosurgeon, while three were convicted of negligent homicide for failing to act.",
+    "category": "World",
+    "categorySlug": "world",
+    "publishedAt": "12/23/2026 3:02:09",
+    "author": "Guardian World",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
+  },
+  {
+    "id": "BLOG-20261222-440",
+    "title": "Frankie Valli receives Hollywood Walk of Fame star in 2024",
+    "slug": "frankie-valli-receives-hollywood-walk-of-fame-star-in-2024",
+    "content": "Frankie Valli received a Hollywood Walk of Fame star in 2024, recognizing his contributions as the frontman of the Four Seasons. The honor acknowledges his work with the band.",
+    "summary": "Frankie Valli was awarded a star on the Hollywood Walk of Fame in 2024. The honor recognized his work as the frontman for the band the Four Seasons.",
+    "category": "World",
+    "categorySlug": "world",
+    "publishedAt": "12/23/2026 3:02:00",
+    "author": "BBC World",
+    "isFeatured": false,
+    "sourceUrl": "https://www.bbc.co.uk/news/videos/ckn887pp9090o"
+  },
+  {
+    "id": "BLOG-20261222-429",
+    "title": "SpaceX to attempt first full recovery of Starship upper stage on Dec. 22",
+    "slug": "spacex-to-attempt-first-full-recovery-of-starship-upper-stage-on-dec-22",
+    "content": "SpaceX is attempting to complete the first full recovery of an orbital rocket on Dec. 22 by catching the Ship upper stage of the Starship megarocket at its Starbase site in South Texas. This afternoon’s maneuver, scheduled for approximately 2:45 p.m. EST, will conclude the vehicle’s 16th test flight. The company previously recovered the Super Heavy booster on Dec. 21, catching it with the launch tower's \"chopstick\" arms about 6.5 minutes after liftoff. The Ship upper stage is expected to be caught by the same mechanism roughly 22.5 hours after launch.\n\nFlight 16 has proceeded with several key successes. In addition to the booster recovery, the Ship upper stage deployed 24 next-generation Starlink satellites into low Earth orbit, marking the third such deployment for this vehicle component. SpaceX reduced the satellite count from 26 to 24 to accommodate slightly more propellant in the Super Heavy booster, a change implemented after a low-fuel alarm on the previous mission. This was the fourth successful Super Heavy catch overall and the first for the advanced V3 iteration of the booster.\n\nThe attempt follows a significant milestone achieved on Flight 15, which launched on Nov. 13. That mission featured the first-ever catch of a Starship upper stage, although the Super Heavy booster was not recovered due to a fuel issue that required a splashdown in the Gulf of Mexico. SpaceX emphasizes that full and rapid reuse of Starship is essential for its long-term objectives, which include building two massive constellations in low Earth orbit: the next-gen Starlink network, targeting 100,000 satellites, and the Starmind data-center network, which will be ten times larger with one million spacecraft.\n\nTo support these goals, SpaceX is targeting at least 30 Starship liftoffs per day by 2030, a rate equivalent to nearly 11,000 launches annually. Live coverage of the Ship recovery attempt and other developments from Flight 16 are available through Space.com’s live updates page.",
+    "summary": "SpaceX will try to catch the Ship upper stage at its Starbase site in South Texas today, about 22.5 hours after launch. The attempt follows yesterday’s successful recovery of the Super Heavy booster, completing a double‑catch for Flight 16.",
+    "category": "Space",
+    "categorySlug": "space",
+    "publishedAt": "12/22/2026 23:12:07",
+    "author": "Space.com",
+    "isFeatured": false,
+    "sourceUrl": "https://www.space.com/space-exploration/launches-spacecraft/spacex-starship-flight-16-ship-upper-stage-chopsticks-catch-starbase"
+  },
+  {
+    "id": "BLOG-20261222-389",
+    "title": "Washington judge orders ICE to release woman arrested on Seattle airport jet bridge",
+    "slug": "washington-judge-orders-ice-to-release-woman-arrested-on-seattle-airport-jet-bri",
+    "content": "A federal judge in Washington has ordered the release of Sofia Larrondo Hernandez Mejia, a 25-year-old woman detained by Immigration and Customs Enforcement (ICE) on a Seattle airport jet bridge last month. The judge determined that ICE failed to comply with the law or the Constitution during her arrest, which occurred after the agency alleged she obstructed officers.",
+    "summary": "A federal judge in Washington ordered the release of Sofia Larrondo Hernandez Mejia, 25, who was detained by ICE on a Seattle airport jet bridge. The judge found ICE had not complied with the law or the Constitution in her arrest.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "12/22/2026 22:52:05",
+    "author": "The Hill",
+    "isFeatured": false,
+    "sourceUrl": "https://thehill.com/homenews/administration/6296635-judge-orders-ice-woman-released/"
+  },
+  {
     "id": "BLOG-20261222-365",
     "title": "Nitrogen dioxide pollution from vehicles has halved across western Europe, study shows",
     "slug": "nitrogen-dioxide-pollution-from-vehicles-has-halved-across-western-europe-study",
