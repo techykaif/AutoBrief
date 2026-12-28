@@ -1,5 +1,57 @@
 [
   {
+    "id": "BLOG-20261224-331",
+    "title": "18-year-old pedestrian killed by marked police car in Bromley, south London",
+    "slug": "18-year-old-pedestrian-killed-by-marked-police-car-in-bromley-south-london",
+    "content": "An 18‑year‑old man was declared dead at the scene after being struck by a police vehicle on Hayes Lane in Bromley, south London. The Metropolitan Police said the collision occurred at about 6 p.m. on 23 December while two marked police cars were responding to an emergency call, and one of the vehicles hit the pedestrian.\n\nThe police watchdog has opened an investigation into the incident. No further details about the circumstances have been released.",
+    "summary": "An 18-year-old man was declared dead at the scene after being hit by a marked police car on Hayes Lane in Bromley. The Metropolitan Police said two marked police vehicles were responding to an emergency call at about 6 pm on 23 December, and the police watchdog has opened an investigation.",
+    "category": "World",
+    "categorySlug": "world",
+    "publishedAt": "12/25/2026 3:02:01",
+    "author": "Guardian World",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/24/pedestrian-18-dies-after-being-hit-by-marked-police-car-in-south-london"
+  },
+  {
+    "id": "BLOG-20261224-297",
+    "title": "BBC's Chris Sutton pits predictions against Everything Everything drummer Michael Spearman",
+    "slug": "bbc-s-chris-sutton-pits-predictions-against-everything-everything-drummer-michae",
+    "content": "BBC Sport football expert Chris Sutton has taken on Everything Everything drummer Michael Spearman in a new segment.  \n\nSutton will present his predictions for this weekend’s Premier League fixtures, joined by the BBC readers and an AI component.",
+    "summary": "BBC Sport football expert Chris Sutton is offering his predictions for this weekend's Premier League fixtures. He is taking on Everything Everything drummer Michael Spearman, BBC readers and AI with his forecasts.",
+    "category": "Sports",
+    "categorySlug": "sports",
+    "publishedAt": "12/24/2026 22:52:18",
+    "author": "BBC Sport",
+    "isFeatured": false,
+    "sourceUrl": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo"
+  },
+  {
+    "id": "BLOG-20261224-259",
+    "title": "Robotic swimming model reveals strengths and limitations of fluid flow simulations",
+    "slug": "robotic-swimming-model-reveals-strengths-and-limitations-of-fluid-flow-simulatio",
+    "content": "Swimmers generate propulsion by creating pressure differences between the palm-facing and back-facing surfaces of their hands and forearms. Directly measuring these pressure distributions during swimming is difficult, leading researchers to use computational fluid dynamics (CFD) to estimate them. CFD employs numerical models to simulate water flow and pressure, but the accuracy of these simulations in reproducing actual pressure changes during swimming movements has not been sufficiently validated.",
+    "summary": "Swimmers propel themselves through water by generating pressure differences between the palm-facing and back-facing surfaces of their hands and forearms. However, directly measuring the pressure distributions across these surfaces during swimming is a challenge.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/24/2026 22:33:31",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-robotic-reveals-strengths-limitations-fluid.html"
+  },
+  {
+    "id": "BLOG-20261224-258",
+    "title": "China's delayed uncrewed moon mission scheduled for 2027",
+    "slug": "china-s-delayed-uncrewed-moon-mission-scheduled-for-2027",
+    "content": "Beijing's human spaceflight agency announced Thursday that China's delayed uncrewed lunar mission is now scheduled for launch in 2027. The mission is intended to advance efforts toward landing a crew on the moon, following a postponement of the original launch date.",
+    "summary": "Beijing's human spaceflight agency announced that a Chinese uncrewed lunar mission is now scheduled for next year. The mission, which aims to advance efforts to land a crew on the moon, experienced a delay from its original launch date.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/24/2026 22:33:12",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html"
+  },
+  {
     "id": "BLOG-20261224-257",
     "title": "Dark matter study links baryon number to cosmic antihelium puzzle",
     "slug": "dark-matter-study-links-baryon-number-to-cosmic-antihelium-puzzle",
