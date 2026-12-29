@@ -1,5 +1,57 @@
 [
   {
+    "id": "BLOG-20261229-256",
+    "title": "What sets human consciousness apart from AI? - video",
+    "slug": "what-sets-human-consciousness-apart-from-ai-video",
+    "content": "Michael Pollan, an award-winning author and journalist, has released a new book titled A World Appears that explores the complex nature of consciousness. The work investigates how physical processes generate subjective experiences and examines the limits of current scientific understanding regarding this elusive phenomenon.\n\nIn an interview with Ian Sample, Pollan discusses how thoughts and feelings contribute to conscious experience. He also addresses whether insights from artificial intelligence can inform our understanding of human consciousness and argues for the necessity of defending human minds in a technology-saturated world.",
+    "summary": "Why is it like something to be ourselves and how do physical processes create our subjective experience? These questions get to the heart of the knotty problem of consciousness, and they provided the spark for the latest book from award-winning author and journalist Michael Pollan.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/30/2026 0:02:39",
+    "author": "Guardian Science",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/science/video/2026/dec/29/what-sets-human-consciousness-apart-from-ai-video"
+  },
+  {
+    "id": "BLOG-20261229-248",
+    "title": "DOGE Architects Seek Government Contracts After Spending Cuts",
+    "slug": "doge-architects-seek-government-contracts-after-spending-cuts",
+    "content": "More than a year after the Department of Government Efficiency attempted to reduce US spending by eliminating contracts, its architects are now seeking to become government contractors themselves.",
+    "summary": "More than a year after the Department of Government Efficiency attempted to reduce US spending by eliminating contracts, its architects are now seeking to become government contractors themselves.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/30/2026 0:02:24",
+    "author": "Wired",
+    "isFeatured": false,
+    "sourceUrl": "https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/"
+  },
+  {
+    "id": "BLOG-20261229-244",
+    "title": "Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared",
+    "slug": "dell-xps-13-vs-surface-laptop-two-excellent-laptops-compared",
+    "content": "The author, having reviewed multiple versions of the Dell XPS 13 and Surface Laptop, consistently ranks both models at the top of their recommendation list. The provided text introduces a comparison between these two laptops, highlighting their excellence without detailing specific technical differences.",
+    "summary": "The author has reviewed multiple versions of the XPS 13 and Surface Laptop, finding them repeatedly at the top of their recommendation list. This article provides a comparison of these two excellent laptops.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/30/2026 0:02:16",
+    "author": "Wired",
+    "isFeatured": false,
+    "sourceUrl": "https://www.wired.com/story/dell-xps-13-vs-surface-laptop/"
+  },
+  {
+    "id": "BLOG-20261229-243",
+    "title": "2026 Movie Highlights: You Can See Everything Hits $100M, New Horror Directors Debut",
+    "slug": "2026-movie-highlights-you-can-see-everything-hits-100m-new-horror-directors-debu",
+    "content": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less expected, often more challenging stuff. You Can See Everything, a two-and-a-half-hour meta documentary, broke $100 million at the box office. Two 20-something directors, Obsession 's Curry Barker (27) and Backrooms ' Kane Parsons (21), made their studio debuts with blockbuster horror films that brought Zoomers to the cinema. Christopher Nolan's Th …",
+    "summary": "You Can See Everything, a two-and-a-half-hour meta documentary, earned over $100 million at the box office. Two young directors, Curry Barker (27) and Kane Parsons (21), debuted with blockbuster horror films that attracted a large Zoomer audience.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "12/30/2026 0:02:11",
+    "author": "The Verge",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important"
+  },
+  {
     "id": "BLOG-20261229-235",
     "title": "Film Technica Releases Top Picks for Best Films of 2026",
     "slug": "film-technica-releases-top-picks-for-best-films-of-2026",
@@ -6446,57 +6498,5 @@
     "author": "Phys.org",
     "isFeatured": false,
     "sourceUrl": "https://phys.org/news/2026-12-intensely-star-galaxies-universe-billion.html"
-  },
-  {
-    "id": "BLOG-20261225-199",
-    "title": "New mouse brain map offers clearer picture of mammalian brain wiring",
-    "slug": "new-mouse-brain-map-offers-clearer-picture-of-mammalian-brain-wiring",
-    "content": "An international team, led by researchers from George Mason University, has developed a new mouse brain map. This resource aims to clarify how mammalian brains are wired, addressing a challenge that has occupied scientists for decades as they seek to understand how billions of interconnected cells generate movement, memory, thought, and behavior.",
-    "summary": "An international team led by George Mason University researchers has created a new mouse brain map. This development advances the understanding of how interconnected brain cells produce movement, memory, and behavior.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/25/2026 22:33:40",
-    "author": "Phys.org",
-    "isFeatured": false,
-    "sourceUrl": "https://phys.org/news/2026-12-mouse-brain-clearer-picture-mammalian.html"
-  },
-  {
-    "id": "BLOG-20261225-198",
-    "title": "Dietary fat breakdown product triggers chronic itching in psoriasis and eczema",
-    "slug": "dietary-fat-breakdown-product-triggers-chronic-itching-in-psoriasis-and-eczema",
-    "content": "Scientists have identified a breakdown product of a common dietary fat as a potential trigger for chronic itching in psoriasis and eczema. This molecule activates a receptor on sensory nerves, initiating a chain reaction that causes itch. Researchers found that disrupting this specific pathway significantly reduced itching in mice.",
-    "summary": "Scientists found that a breakdown product of a common dietary fat activates a receptor on sensory nerves to cause chronic itching. Disrupting this specific pathway significantly reduced itching in mice.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/25/2026 22:33:29",
-    "author": "Science Daily",
-    "isFeatured": false,
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214215235.htm"
-  },
-  {
-    "id": "BLOG-20261225-197",
-    "title": "16,000 Whales Find Feeding Paradise in East Greenland",
-    "slug": "16-000-whales-find-feeding-paradise-in-east-greenland",
-    "content": "Rising ocean temperatures and disappearing sea ice have transformed East Greenland into an unexpected feeding ground for 16,000 baleen whales. These large mammals are currently benefiting from a shifting abundance of fish in the region. However, their significant arrival may dramatically reshape the Arctic food web.",
-    "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into a feeding area for thousands of baleen whales. Their arrival could dramatically reshape the Arctic food web.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/25/2026 22:33:18",
-    "author": "Science Daily",
-    "isFeatured": false,
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm"
-  },
-  {
-    "id": "BLOG-20261225-196",
-    "title": "Study: Stopping and restarting Ozempic may reduce weight-loss effectiveness",
-    "slug": "study-stopping-and-restarting-ozempic-may-reduce-weight-loss-effectiveness",
-    "content": "A new mouse study indicates that repeatedly stopping and restarting Ozempic or Wegovy may reduce their weight-loss effectiveness. The research suggests this pattern could trigger a biological mechanism designed to protect muscle mass. Mice receiving intermittent treatment remained 20% heavier than those treated continuously, even after two months of resumed consistent use.",
-    "summary": "A new study in mice suggests that intermittently stopping and restarting Ozempic or Wegovy could undermine their weight-loss benefits. Mice treated intermittently remained 20% heavier than those treated continuously, even after two months of resumed consistent treatment.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/25/2026 22:32:17",
-    "author": "Science Daily",
-    "isFeatured": false,
-    "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218015849.htm"
   }
 ]
