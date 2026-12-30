@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20261229-392",
+    "title": "Offshore generators could convert waves into power and protect beaches",
+    "slug": "offshore-generators-could-convert-waves-into-power-and-protect-beaches",
+    "content": "Ocean waves continuously reshape Australia's coastline by moving sand, though rising sea levels are causing erosion to outpace beach formation globally. The provided text notes that by 2100, the world could lose half its sandy beaches due to these combined effects.",
+    "summary": "Ocean waves constantly reshape Australia's coast, eroding some beaches while building others up. Rising sea levels are increasing erosion, and by 2100 the world could lose half its sandy beaches.",
+    "category": "Science",
+    "categorySlug": "science",
+    "publishedAt": "12/30/2026 5:31:56",
+    "author": "Phys.org",
+    "isFeatured": false,
+    "sourceUrl": "https://phys.org/news/2026-12-offshore-generators-ocean-electricity-beaches.html"
+  },
+  {
     "id": "BLOG-20261229-377",
     "title": "Meta AI chief Alexandr Wang calls humans 'stupid' in leaked recording",
     "slug": "meta-ai-chief-alexandr-wang-calls-humans-stupid-in-leaked-recording",
@@ -6485,18 +6498,5 @@
     "author": "The Hill",
     "isFeatured": false,
     "sourceUrl": "https://thehill.com/policy/technology/6301876-ai-alienating-gen-z-workers/"
-  },
-  {
-    "id": "BLOG-20261225-276",
-    "title": "Winter storms cause over 11,000 flight delays and 800 cancellations on Christmas Day",
-    "slug": "winter-storms-cause-over-11-000-flight-delays-and-800-cancellations-on-christmas",
-    "content": "Winter storms affecting the northern and eastern United States have disrupted Christmas Day travel, resulting in significant flight cancellations and delays on Friday. According to flight tracking site FlightAware, more than 11,000 flights were delayed, with over 800 cancelled. The data indicates that over 1,500 of these delays occurred within, into, or out of specific regions impacted by the weather.",
-    "summary": "Winter storms in the northern and eastern United States disrupted Christmas Day travel with significant flight delays and cancellations on Friday. Flight tracking site FlightAware reported more than 11,000 delayed flights and over 800 cancellations.",
-    "category": "Politics",
-    "categorySlug": "politics",
-    "publishedAt": "12/26/2026 3:22:05",
-    "author": "The Hill",
-    "isFeatured": false,
-    "sourceUrl": "https://thehill.com/homenews/state-watch/6302316-winter-storms-disrupt-christmas-travel/"
   }
 ]
