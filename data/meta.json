@@ -1,7 +1,7 @@
 {
-  "totalPosts": 54071,
+  "totalPosts": 54077,
   "recentCount": 500,
-  "archivedCount": 53571,
+  "archivedCount": 53577,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -20,7 +20,7 @@
     {
       "name": "Technology",
       "slug": "technology",
-      "count": 10984
+      "count": 10990
     },
     {
       "name": "Science",
@@ -65,6 +65,6 @@
   ],
   "todayArticles": 99,
   "weekArticles": 935,
-  "lastUpdated": "12/31/2026 1:23:00",
-  "generatedAt": "2026-12-30T19:54:09.301Z"
+  "lastUpdated": "12/31/2026 1:33:14",
+  "generatedAt": "2026-12-30T20:04:58.903Z"
 }
