@@ -1,5 +1,31 @@
 [
   {
+    "id": "BLOG-20270101-042",
+    "title": "Federal planning panel votes on Trump D.C. construction projects on New Year's Eve",
+    "slug": "federal-planning-panel-votes-on-trump-d-c-construction-projects-on-new-year-s-ev",
+    "content": "The National Capital Planning Commission is convening on New Year's Eve to vote on several of President Trump's D.C. construction projects. This gathering is described as unusual, taking place on the last day of the year to address these specific development plans.",
+    "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D. C.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "1/1/2027 8:32:13",
+    "author": "NPR Politics",
+    "isFeatured": false,
+    "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects"
+  },
+  {
+    "id": "BLOG-20270101-041",
+    "title": "Planning panel approves Trump D.C. golf course plans despite federal judge block",
+    "slug": "planning-panel-approves-trump-d-c-golf-course-plans-despite-federal-judge-block",
+    "content": "A Trump-friendly planning commission approved Donald Trump’s D.C. golf course plans in a 7-to-4 vote on New Year’s Eve. Despite this approval, the controversial project remains blocked by a federal judge.",
+    "summary": "Planning panel approves Trump D.C. golf course plans despite federal judge block.",
+    "category": "Politics",
+    "categorySlug": "politics",
+    "publishedAt": "1/1/2027 8:32:09",
+    "author": "NPR Politics",
+    "isFeatured": false,
+    "sourceUrl": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+  },
+  {
     "id": "BLOG-20270101-039",
     "title": "Lifelong smoking ban for under-18s starts in UK",
     "slug": "lifelong-smoking-ban-for-under-18s-starts-in-uk",
@@ -6472,31 +6498,5 @@
     "author": "France 24",
     "isFeatured": false,
     "sourceUrl": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
-  },
-  {
-    "id": "BLOG-20261228-016",
-    "title": "Ecuador: El Niño rains cause over 100 deaths and oil spill",
-    "slug": "ecuador-el-ni-o-rains-cause-over-100-deaths-and-oil-spill",
-    "content": "Heavy rains linked to El Niño have impacted more than 373,000 people in Ecuador, caused an oil spill and resulted in over 100 deaths. In response, UN agencies mobilised emergency assistance on Sunday.",
-    "summary": "Heavy rains linked to El Niño in Ecuador have affected more than 373,000 people. The rains triggered an oil spill, left over 100 dead, and prompted UN agencies to mobilise emergency assistance on Sunday.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/28/2026 6:33:25",
-    "author": "UN News",
-    "isFeatured": false,
-    "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1169077"
-  },
-  {
-    "id": "BLOG-20261228-015",
-    "title": "Ferocious Nor'easter Set to Hit 14 States on East Coast During Holiday Travel",
-    "slug": "ferocious-nor-easter-set-to-hit-14-states-on-east-coast-during-holiday-travel",
-    "content": "A ferocious nor’easter is set to strike the U.S. east coast during the last week of the year, bringing heavy rain and strong winds. The storm is expected to disrupt travelers returning from the holiday weekend on Monday and commuters during the year’s final week, adding to a month that has already seen heavy rainfall across many coastal communities on both the eastern and western perimeters of the nation.\n\nThe weather event, projected on Sunday, will blanket a region that includes about 60 million people in at least 14 states and Washington, D.C., stretching from North Carolina to Maine. The nor’easter’s powerful winds, which blow from the north‑east, are anticipated to affect the entire 14‑state corridor and the capital, potentially causing significant travel disruptions.",
-    "summary": "Ferocious Nor'easter Set to Hit 14 States on East Coast During Holiday Travel.",
-    "category": "World",
-    "categorySlug": "world",
-    "publishedAt": "12/28/2026 6:33:19",
-    "author": "Guardian World",
-    "isFeatured": false,
-    "sourceUrl": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season"
   }
 ]
