@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20270102-045",
+    "title": "BigTime – Characterizing Large Time Service Providers",
+    "slug": "bigtime-characterizing-large-time-service-providers",
+    "content": "A Hacker News post titled \"BigTime – Characterizing Large Time Service Providers\" received 16 points and no comments. The entry includes a link to a related article from The Register, which discusses Microsoft Windows being behind the times in keeping time.",
+    "summary": "The content identifies BigTime as a provider of large time services. It includes a link to a related article about Microsoft Windows timekeeping and a link to a Hacker News discussion.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "1/2/2027 5:52:08",
+    "author": "Hacker News",
+    "isFeatured": false,
+    "sourceUrl": "https://dl.acm.org/doi/abs/10.1145/3856960"
+  },
+  {
+    "id": "BLOG-20270102-043",
+    "title": "HN user seeks print magazine recommendations to reduce screen time",
+    "slug": "hn-user-seeks-print-magazine-recommendations-to-reduce-screen-time",
+    "content": "A Hacker News user asked for print magazine recommendations to reduce screen time, noting that many current publications consist mostly of advertising. The post, which received 57 points and 89 comments, specifically requested monthly or quarterly subscriptions that readers find interesting.",
+    "summary": "A Hacker News user is asking for recommendations for monthly or quarterly print magazine subscriptions. They want to find options that are interesting and not primarily composed of advertising.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "1/2/2027 5:52:02",
+    "author": "Hacker News",
+    "isFeatured": false,
+    "sourceUrl": "https://news.ycombinator.com/item?id=51149801"
+  },
+  {
+    "id": "BLOG-20270102-041",
+    "title": "Plaud Announces Data Breach After Hacker Accessed Private Recordings",
+    "slug": "plaud-announces-data-breach-after-hacker-accessed-private-recordings",
+    "content": "Plaud has announced a data breach in which a hacker accessed private recordings, transcriptions, and AI summaries of its users. The company, a leading manufacturer of standalone AI voice recorders and notetakers, reported detecting the cybersecurity incident on December 15. Plaud offers various devices, including AI pins, credit-card-shaped recorders, and recording earbuds, and claims to have over three million users worldwide.\n\nThe breach potentially exposes sensitive information, as the unauthorized party may have obtained complete records of conversations. Plaud has recently surpassed half a billion dollars in total sales, highlighting the scale of the user base affected by this security failure.",
+    "summary": "Plaud announced a data breach after a hacker accessed its private recordings, transcriptions, and AI summaries. The company, a popular brand of AI voice recorders and notetakers with over 3 million users worldwide, sells AI pins, credit‑card‑shaped devices, and earbuds.",
+    "category": "Technology",
+    "categorySlug": "technology",
+    "publishedAt": "1/2/2027 5:51:56",
+    "author": "The Verge",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+  },
+  {
     "id": "BLOG-20270102-040",
     "title": "Tsinghua researchers model quantum vortex waves in soap film",
     "slug": "tsinghua-researchers-model-quantum-vortex-waves-in-soap-film",
@@ -6459,44 +6498,5 @@
     "author": "Guardian World",
     "isFeatured": false,
     "sourceUrl": "https://www.theguardian.com/australia-news/2026/dec/29/donald-trump-cuba-strikes-havana-australia-doesnt-support-albanese-says"
-  },
-  {
-    "id": "BLOG-20261228-240",
-    "title": "Trump says Fed is bigger enemy to US than China or Russia",
-    "slug": "trump-says-fed-is-bigger-enemy-to-us-than-china-or-russia",
-    "content": "President Trump criticized the Federal Reserve on Sunday for raising interest rates, labeling the central bank a greater threat to the United States than China or Russia. He argued that the U.S. should have the lowest interest rates in the world, noting that many nations currently pay lower rates.",
-    "summary": "President Trump on Sunday again blasted the Federal Reserve for raising interest rates, calling the central bank a greater enemy to the U. S.",
-    "category": "Politics",
-    "categorySlug": "politics",
-    "publishedAt": "12/29/2026 1:33:16",
-    "author": "The Hill",
-    "isFeatured": false,
-    "sourceUrl": "https://thehill.com/homenews/administration/6304545-trump-federal-reserve-interest-rates-china-russia/"
-  },
-  {
-    "id": "BLOG-20261228-239",
-    "title": "Trump signs Major Richard Star Take Care of America’s Veterans Act into law",
-    "slug": "trump-signs-major-richard-star-take-care-of-america-s-veterans-act-into-law",
-    "content": "President Trump signed the Major Richard Star Take Care of America’s Veterans Act into law on Monday. This bipartisan legislation extends benefits and compensation for veterans, families, and caregivers. The bill specifically permits combat-wounded and medically retired veterans to receive both retirement pay and disability compensation simultaneously without penalties.",
-    "summary": "President Trump signed a bipartisan veterans benefits package into law on Monday. The act allows combat-wounded and medically retired veterans to receive retirement pay and disability compensation simultaneously without penalties.",
-    "category": "Politics",
-    "categorySlug": "politics",
-    "publishedAt": "12/29/2026 1:33:09",
-    "author": "The Hill",
-    "isFeatured": false,
-    "sourceUrl": "https://thehill.com/homenews/administration/6304600-trump-signs-veterans-benefits-law/"
-  },
-  {
-    "id": "BLOG-20261228-238",
-    "title": "Taiwan asserts autonomy after Trump refers to island as 'China'",
-    "slug": "taiwan-asserts-autonomy-after-trump-refers-to-island-as-china",
-    "content": "Taiwan’s Ministry of Foreign Affairs criticized President Trump for referring to the island as part of China. The statement followed Trump’s refusal to sign an export control package aimed at restricting China’s access to advanced computer chips. In a Monday statement, Taiwan’s MOFA asserted that “Taiwan is Taiwan” and that the two entities are not subordinate to each other.",
-    "summary": "Taiwan's Ministry of Foreign Affairs criticized President Trump for referring to the island as part of China. The statement emphasized that Taiwan and China are not subordinate to each other.",
-    "category": "Politics",
-    "categorySlug": "politics",
-    "publishedAt": "12/29/2026 1:33:04",
-    "author": "The Hill",
-    "isFeatured": false,
-    "sourceUrl": "https://thehill.com/policy/international/6304577-taiwan-mofa-criticizes-trump/"
   }
 ]
