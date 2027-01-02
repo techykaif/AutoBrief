@@ -1,5 +1,18 @@
 [
   {
+    "id": "BLOG-20270102-118",
+    "title": "Travis Head rejects full-time Australia Test captaincy, Starc nears Sydney Test return",
+    "slug": "travis-head-rejects-full-time-australia-test-captaincy-starc-nears-sydney-test-r",
+    "content": "Opening batter Travis Head has indicated he does not wish to become Australia’s full-time Test captain, citing concerns about the additional workload associated with the role. This development emerges as the search for Pat Cummins’ eventual successor becomes a prominent topic this summer, with Head and Steve Smith currently serving as the captain’s deputies.\n\nMeanwhile, Mitchell Starc remains on track to play in the upcoming Sydney Test. The fast bowler completed nearly eight overs in the nets on Saturday, signaling his readiness for the match.",
+    "summary": "Travis Head indicated he does not want the full-time Australia Test captaincy due to concerns about the extra workload. Mitchell Starc bowled nearly eight overs in practice sessions on Saturday, keeping him on track for the Sydney Test.",
+    "category": "Sports",
+    "categorySlug": "sports",
+    "publishedAt": "1/2/2027 11:42:07",
+    "author": "Guardian Sport",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/sport/2027/jan/02/travis-head-makes-australia-test-captaincy-call"
+  },
+  {
     "id": "BLOG-20270102-117",
     "title": "Emma Raducanu beats Diane Parry in United Cup return from injury",
     "slug": "emma-raducanu-beats-diane-parry-in-united-cup-return-from-injury",
@@ -6485,18 +6498,5 @@
     "author": "Ars Technica",
     "isFeatured": false,
     "sourceUrl": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/"
-  },
-  {
-    "id": "BLOG-20261229-042",
-    "title": "Coal use falls 6% to 15% of US generation in 2026, Trump efforts fail",
-    "slug": "coal-use-falls-6-to-15-of-us-generation-in-2026-trump-efforts-fail",
-    "content": "The U.S. Energy Information Administration released its latest report on the state of the power grid, covering data through October 2026. The report shows a strong growth in demand, with overall power use up 3 percent compared to the same period a year earlier.  \n\nThe additional demand is being met by a mix of generating sources.  Despite the Trump administration’s promises to support coal, the sector’s share of overall generation fell by more than 6 percent, dropping to just 15 percent of total output.  \n\nWhen the grid’s energy mix is broken down by source, most categories have remained essentially unchanged from the previous year.  Natural gas, nuclear, hydro, and wind are within a fraction of a percent of their prior‑year levels, differences that can be attributed to rounding to the nearest integer.  The only notable shifts are solar, which is up by over 1 percent, and coal, which is down by 1.5 percent.",
-    "summary": "Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like.",
-    "category": "Technology",
-    "categorySlug": "technology",
-    "publishedAt": "12/29/2026 8:12:19",
-    "author": "Ars Technica",
-    "isFeatured": false,
-    "sourceUrl": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
   }
 ]

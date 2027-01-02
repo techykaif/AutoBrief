@@ -1,7 +1,7 @@
 {
-  "totalPosts": 54357,
+  "totalPosts": 54358,
   "recentCount": 500,
-  "archivedCount": 53857,
+  "archivedCount": 53858,
   "archiveMonths": [
     "2026-12",
     "2026-11",
@@ -35,7 +35,7 @@
     {
       "name": "Sports",
       "slug": "sports",
-      "count": 5213
+      "count": 5214
     },
     {
       "name": "Health",
@@ -65,6 +65,6 @@
   ],
   "todayArticles": 69,
   "weekArticles": 882,
-  "lastUpdated": "1/2/2027 11:33:15",
-  "generatedAt": "2027-01-02T06:04:19.495Z"
+  "lastUpdated": "1/2/2027 11:42:07",
+  "generatedAt": "2027-01-02T06:13:21.074Z"
 }
