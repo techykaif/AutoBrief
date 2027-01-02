@@ -1,5 +1,44 @@
 [
   {
+    "id": "BLOG-20270102-205",
+    "title": "Six spectacular cricket scorecards feature Glamorgan's 562-3 dec",
+    "slug": "six-spectacular-cricket-scorecards-feature-glamorgan-s-562-3-dec",
+    "content": "From epic rearguards to comical collapses, we pick half-a-dozen cards that should be hung in the Louvre Glamorgan (562-3 dec & 109) lost to Middlesex (584 & 88-0) by 10 wickets",
+    "summary": "An article highlights six notable cricket scorecards, ranging from epic rearguards to comical collapses. One featured match saw Glamorgan lose to Middlesex by 10 wickets after posting 562-3 dec.",
+    "category": "Sports",
+    "categorySlug": "sports",
+    "publishedAt": "1/2/2027 19:42:21",
+    "author": "Guardian Sport",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/sport/2027/jan/02/cricket-scorecards-joy-of-six"
+  },
+  {
+    "id": "BLOG-20270102-203",
+    "title": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live",
+    "slug": "rafael-ben-tez-makes-shock-return-as-ipswich-manager-fleetwood-say-neal-sacked-f",
+    "content": "⚽ Seven Premier League games in store, 12.30pm GMT start ⚽ Today’s games | Latest tables | Top scorers | Email Alex So if Declan Rice is a thermostat … what other Premier League footballers can we equate to household devices? Is Virgil van Dijk a dishwasher because of his ability to clean everything up and make others look neat and tidy? Is Bruno Fernandes a kettle, blowing hot and cold? Answers in the comments please.",
+    "summary": "Rafael Benítez makes shock return as Ipswich manager; Fleetwood say Neal sacked for ‘discriminatory behaviour’ – matchday live.",
+    "category": "Sports",
+    "categorySlug": "sports",
+    "publishedAt": "1/2/2027 19:42:14",
+    "author": "Guardian Sport",
+    "isFeatured": false,
+    "sourceUrl": "https://www.theguardian.com/football/live/2027/jan/02/brighton-v-manchester-united-buildup-transfer-news-and-more-matchday-live"
+  },
+  {
+    "id": "BLOG-20270102-201",
+    "title": "Luke Littler says he might not play in 2027 Premier League Darts",
+    "slug": "luke-littler-says-he-might-not-play-in-2027-premier-league-darts",
+    "content": "World number one Luke Littler has stated he \"might not\" participate in this year's Premier League Darts. The darts player indicated that he will reach a final decision regarding his participation in the coming days.",
+    "summary": "World number one Luke Littler said he might not play in the 2027 Premier League Darts. He will make his decision in the coming days.",
+    "category": "Sports",
+    "categorySlug": "sports",
+    "publishedAt": "1/2/2027 19:42:09",
+    "author": "BBC Sport",
+    "isFeatured": false,
+    "sourceUrl": "https://www.bbc.co.uk/sport/darts/articles/cm877j51n4djo"
+  },
+  {
     "id": "BLOG-20270102-188",
     "title": "Looming debt ceiling fight highlights ballooning deficit as Democrats take control",
     "slug": "looming-debt-ceiling-fight-highlights-ballooning-deficit-as-democrats-take-contr",
@@ -6459,44 +6498,5 @@
     "author": "Phys.org",
     "isFeatured": false,
     "sourceUrl": "https://phys.org/news/2026-12-stability-liquid-helium-free-superconducting.html"
-  },
-  {
-    "id": "BLOG-20261229-138",
-    "title": "Antarctic ice data shows 500-year lag between temperature and CO2 peaks",
-    "slug": "antarctic-ice-data-shows-500-year-lag-between-temperature-and-co2-peaks",
-    "content": "New research led by CNRS scientists indicates that during past major deglaciations, approximately 500 years separated the peak temperature in Antarctica from the peak in atmospheric CO₂ concentration. The findings, published in two studies in Nature Communications on December 21, suggest that natural carbon reservoirs continued to respond to initial warming for several centuries. The researchers note that these results do not question the role of CO₂ in current human-induced warming.",
-    "summary": "Research led by CNRS scientists found that roughly 500 years elapsed between peak Antarctic temperatures and atmospheric CO2 concentrations during past deglaciations. The study suggests that natural carbon reservoirs continued to respond to initial warming for several centuries.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/29/2026 15:52:43",
-    "author": "Phys.org",
-    "isFeatured": false,
-    "sourceUrl": "https://phys.org/news/2026-12-antarctic-air-reveal-year-lag.html"
-  },
-  {
-    "id": "BLOG-20261229-137",
-    "title": "Physicists Show Collective Electron Interactions Reverse Magnetic Response",
-    "slug": "physicists-show-collective-electron-interactions-reverse-magnetic-response",
-    "content": "A new study led by Professor Li Xiao of the Department of Physics at City University of Hong Kong (CityUHK) reveals that collective electron rearrangement can reverse the sign of orbital magnetic susceptibility in atomically thin moiré quantum materials. The research demonstrates that applying a weak magnetic field to these layers can trigger a magnetic response opposite to predictions made by conventional simplified theories.\n\nThese findings overturn a long-standing theoretical assumption in the scientific community. The study establishes a vital framework for interpreting future nanoscale magnetic imaging experiments, highlighting the critical role of collective electron interactions in determining magnetic properties within quantum materials.",
-    "summary": "Physicists Show Collective Electron Interactions Reverse Magnetic Response.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/29/2026 15:52:39",
-    "author": "Phys.org",
-    "isFeatured": false,
-    "sourceUrl": "https://phys.org/news/2026-12-physicists-reveal-electron-interactions-reverse.html"
-  },
-  {
-    "id": "BLOG-20261229-136",
-    "title": "New bioink balances extrusion printing stability and cellular dynamics",
-    "slug": "new-bioink-balances-extrusion-printing-stability-and-cellular-dynamics",
-    "content": "Extrusion bioprinting provides a method for creating tissue-like structures by embedding living cells in hydrogel-based bioinks. A significant challenge in this process is ensuring the bioink is mechanically stable enough to preserve printed shapes, while also remaining molecularly dynamic to support cell spreading and proliferation.",
-    "summary": "Extrusion bioprinting constructs tissue-like structures by depositing living cells in hydrogel-based bioinks. A major challenge is ensuring bioinks are mechanically stable for shape retention while remaining dynamic to support cell spreading and proliferation.",
-    "category": "Science",
-    "categorySlug": "science",
-    "publishedAt": "12/29/2026 15:52:34",
-    "author": "Phys.org",
-    "isFeatured": false,
-    "sourceUrl": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html"
   }
 ]
